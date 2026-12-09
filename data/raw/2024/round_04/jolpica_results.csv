@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2024,4,2024-04-07,1,max_verstappen,VER,red_bull,1,1,26,1,53,Finished,"{'millis': '6863566', 'time': '1:54:23.566'}","{'rank': '1', 'lap': '50', 'Time': {'time': '1:33.706'}, 'AverageSpeed': {'units': 'kph', 'speed': '223.093'}}"
+2024,4,2024-04-07,11,perez,PER,red_bull,2,2,18,2,53,Finished,"{'millis': '6876101', 'time': '+12.535'}","{'rank': '3', 'lap': '35', 'Time': {'time': '1:33.945'}, 'AverageSpeed': {'units': 'kph', 'speed': '222.525'}}"
+2024,4,2024-04-07,55,sainz,SAI,ferrari,3,3,15,4,53,Finished,"{'millis': '6884432', 'time': '+20.866'}","{'rank': '2', 'lap': '46', 'Time': {'time': '1:33.841'}, 'AverageSpeed': {'units': 'kph', 'speed': '222.772'}}"
+2024,4,2024-04-07,16,leclerc,LEC,ferrari,4,4,12,8,53,Finished,"{'millis': '6890088', 'time': '+26.522'}","{'rank': '9', 'lap': '53', 'Time': {'time': '1:35.044'}, 'AverageSpeed': {'units': 'kph', 'speed': '219.952'}}"
+2024,4,2024-04-07,4,norris,NOR,mclaren,5,5,10,3,53,Finished,"{'millis': '6893266', 'time': '+29.700'}","{'rank': '10', 'lap': '51', 'Time': {'time': '1:35.186'}}"
+2024,4,2024-04-07,14,alonso,ALO,aston_martin,6,6,8,5,53,Finished,"{'millis': '6907838', 'time': '+44.272'}","{'rank': '6', 'lap': '53', 'Time': {'time': '1:34.726'}, 'AverageSpeed': {'units': 'kph', 'speed': '220.691'}}"
+2024,4,2024-04-07,63,russell,RUS,mercedes,7,7,6,9,53,Finished,"{'millis': '6909517', 'time': '+45.951'}","{'rank': '5', 'lap': '39', 'Time': {'time': '1:34.404'}, 'AverageSpeed': {'units': 'kph', 'speed': '221.444'}}"
+2024,4,2024-04-07,81,piastri,PIA,mclaren,8,8,4,6,53,Finished,"{'millis': '6911091', 'time': '+47.525'}","{'rank': '7', 'lap': '35', 'Time': {'time': '1:34.802'}}"
+2024,4,2024-04-07,44,hamilton,HAM,mercedes,9,9,2,7,53,Finished,"{'millis': '6912192', 'time': '+48.626'}","{'rank': '4', 'lap': '41', 'Time': {'time': '1:33.952'}, 'AverageSpeed': {'units': 'kph', 'speed': '222.509'}}"
+2024,4,2024-04-07,22,tsunoda,TSU,rb,10,10,1,10,52,Lapped,"{'millis': '6865168', 'time': '+1.602'}","{'rank': '14', 'lap': '51', 'Time': {'time': '1:36.342'}, 'AverageSpeed': {'units': 'kph', 'speed': '216.989'}}"
+2024,4,2024-04-07,27,hulkenberg,HUL,haas,11,11,0,12,52,Lapped,"{'millis': '6870734', 'time': '+7.168'}","{'rank': '11', 'lap': '52', 'Time': {'time': '1:35.325'}, 'AverageSpeed': {'units': 'kph', 'speed': '219.304'}}"
+2024,4,2024-04-07,18,stroll,STR,aston_martin,12,12,0,16,52,Lapped,"{'millis': '6874799', 'time': '+11.233'}","{'rank': '12', 'lap': '41', 'Time': {'time': '1:35.798'}, 'AverageSpeed': {'units': 'kph', 'speed': '218.221'}}"
+2024,4,2024-04-07,20,kevin_magnussen,MAG,haas,13,13,0,18,52,Lapped,"{'millis': '6881485', 'time': '+17.919'}","{'rank': '17', 'lap': '24', 'Time': {'time': '1:36.654'}, 'AverageSpeed': {'units': 'kph', 'speed': '216.289'}}"
+2024,4,2024-04-07,77,bottas,BOT,sauber,14,14,0,13,52,Lapped,"{'millis': '6882459', 'time': '+18.893'}","{'rank': '15', 'lap': '25', 'Time': {'time': '1:36.608'}, 'AverageSpeed': {'units': 'kph', 'speed': '216.392'}}"
+2024,4,2024-04-07,31,ocon,OCO,alpine,15,15,0,15,52,Lapped,"{'millis': '6904718', 'time': '+41.152'}","{'rank': '13', 'lap': '52', 'Time': {'time': '1:36.232'}, 'AverageSpeed': {'units': 'kph', 'speed': '217.237'}}"
+2024,4,2024-04-07,10,gasly,GAS,alpine,16,16,0,17,52,Lapped,"{'millis': '6918632', 'time': '+55.066'}","{'rank': '16', 'lap': '48', 'Time': {'time': '1:36.642'}, 'AverageSpeed': {'units': 'kph', 'speed': '216.315'}}"
+2024,4,2024-04-07,2,sargeant,SAR,williams,17,17,0,19,52,Lapped,"{'millis': '6936331', 'time': '+1:12.765'}","{'rank': '8', 'lap': '43', 'Time': {'time': '1:34.900'}, 'AverageSpeed': {'units': 'kph', 'speed': '220.286'}}"
+2024,4,2024-04-07,24,zhou,ZHO,sauber,18,R,0,20,12,Retired,,"{'rank': '18', 'lap': '9', 'Time': {'time': '1:37.160'}, 'AverageSpeed': {'units': 'kph', 'speed': '215.162'}}"
+2024,4,2024-04-07,3,ricciardo,RIC,rb,19,R,0,11,0,Retired,,
+2024,4,2024-04-07,23,albon,ALB,williams,20,R,0,14,0,Retired,,

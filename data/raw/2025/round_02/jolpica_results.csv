@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2025,2,2025-03-23,81,piastri,PIA,mclaren,1,1,25,1,56,Finished,"{'millis': '5455026', 'time': '1:30:55.026'}","{'rank': '3', 'lap': '53', 'Time': {'time': '1:35.520'}}"
+2025,2,2025-03-23,4,norris,NOR,mclaren,2,2,18,3,56,Finished,"{'millis': '5464774', 'time': '+9.748'}","{'rank': '1', 'lap': '53', 'Time': {'time': '1:35.454'}}"
+2025,2,2025-03-23,63,russell,RUS,mercedes,3,3,15,2,56,Finished,"{'millis': '5466123', 'time': '+11.097'}","{'rank': '5', 'lap': '55', 'Time': {'time': '1:35.816'}}"
+2025,2,2025-03-23,1,max_verstappen,VER,red_bull,4,4,12,4,56,Finished,"{'millis': '5471682', 'time': '+16.656'}","{'rank': '2', 'lap': '56', 'Time': {'time': '1:35.488'}}"
+2025,2,2025-03-23,31,ocon,OCO,haas,5,5,10,11,56,Finished,"{'millis': '5504995', 'time': '+49.969'}","{'rank': '4', 'lap': '56', 'Time': {'time': '1:35.740'}}"
+2025,2,2025-03-23,12,antonelli,ANT,mercedes,6,6,8,8,56,Finished,"{'millis': '5508774', 'time': '+53.748'}","{'rank': '11', 'lap': '56', 'Time': {'time': '1:36.046'}}"
+2025,2,2025-03-23,23,albon,ALB,williams,7,7,6,10,56,Finished,"{'millis': '5511347', 'time': '+56.321'}","{'rank': '12', 'lap': '52', 'Time': {'time': '1:36.254'}}"
+2025,2,2025-03-23,87,bearman,BEA,haas,8,8,4,17,56,Finished,"{'millis': '5516329', 'time': '+1:01.303'}","{'rank': '13', 'lap': '52', 'Time': {'time': '1:36.363'}}"
+2025,2,2025-03-23,18,stroll,STR,aston_martin,9,9,2,14,56,Finished,"{'millis': '5525230', 'time': '+1:10.204'}","{'rank': '10', 'lap': '39', 'Time': {'time': '1:36.044'}}"
+2025,2,2025-03-23,55,sainz,SAI,williams,10,10,1,15,56,Finished,"{'millis': '5531413', 'time': '+1:16.387'}","{'rank': '15', 'lap': '50', 'Time': {'time': '1:36.779'}}"
+2025,2,2025-03-23,6,hadjar,HAD,rb,11,11,0,7,56,Finished,"{'millis': '5533901', 'time': '+1:18.875'}","{'rank': '6', 'lap': '35', 'Time': {'time': '1:35.868'}}"
+2025,2,2025-03-23,30,lawson,LAW,red_bull,12,12,0,20,56,Finished,"{'millis': '5536173', 'time': '+1:21.147'}","{'rank': '9', 'lap': '32', 'Time': {'time': '1:35.985'}}"
+2025,2,2025-03-23,7,doohan,DOO,alpine,13,13,0,18,56,Finished,"{'millis': '5543427', 'time': '+1:28.401'}","{'rank': '14', 'lap': '52', 'Time': {'time': '1:36.424'}}"
+2025,2,2025-03-23,5,bortoleto,BOR,sauber,14,14,0,19,55,Lapped,"{'millis': '5465782', 'time': '+10.756'}","{'rank': '8', 'lap': '28', 'Time': {'time': '1:35.874'}}"
+2025,2,2025-03-23,27,hulkenberg,HUL,sauber,15,15,0,12,55,Lapped,"{'millis': '5475252', 'time': '+20.226'}","{'rank': '16', 'lap': '35', 'Time': {'time': '1:37.275'}}"
+2025,2,2025-03-23,22,tsunoda,TSU,rb,16,16,0,9,55,Lapped,"{'millis': '5478537', 'time': '+23.511'}","{'rank': '7', 'lap': '49', 'Time': {'time': '1:35.871'}}"
+2025,2,2025-03-23,14,alonso,ALO,aston_martin,17,R,0,13,4,Retired,,"{'rank': '17', 'lap': '3', 'Time': {'time': '1:39.256'}}"
+2025,2,2025-03-23,16,leclerc,LEC,ferrari,18,D,0,6,0,Disqualified,,
+2025,2,2025-03-23,44,hamilton,HAM,ferrari,19,D,0,5,0,Disqualified,,
+2025,2,2025-03-23,10,gasly,GAS,alpine,20,D,0,16,0,Disqualified,,

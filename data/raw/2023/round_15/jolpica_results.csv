@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2023,15,2023-09-17,55,sainz,SAI,ferrari,1,1,25,1,62,Finished,"{'millis': '6397418', 'time': '1:46:37.418'}","{'rank': '7', 'lap': '47', 'Time': {'time': '1:37.666'}, 'AverageSpeed': {'units': 'kph', 'speed': '182.089'}}"
+2023,15,2023-09-17,4,norris,NOR,mclaren,2,2,18,4,62,Finished,"{'millis': '6398230', 'time': '+0.812'}","{'rank': '8', 'lap': '46', 'Time': {'time': '1:38.046'}, 'AverageSpeed': {'units': 'kph', 'speed': '181.384'}}"
+2023,15,2023-09-17,44,hamilton,HAM,mercedes,3,3,16,5,62,Finished,"{'millis': '6398687', 'time': '+1.269'}","{'rank': '1', 'lap': '47', 'Time': {'time': '1:35.867'}, 'AverageSpeed': {'units': 'kph', 'speed': '185.507'}}"
+2023,15,2023-09-17,16,leclerc,LEC,ferrari,4,4,12,3,62,Finished,"{'millis': '6418595', 'time': '+21.177'}","{'rank': '11', 'lap': '46', 'Time': {'time': '1:38.275'}, 'AverageSpeed': {'units': 'kph', 'speed': '180.961'}}"
+2023,15,2023-09-17,1,max_verstappen,VER,red_bull,5,5,10,11,62,Finished,"{'millis': '6418859', 'time': '+21.441'}","{'rank': '4', 'lap': '61', 'Time': {'time': '1:36.575'}, 'AverageSpeed': {'units': 'kph', 'speed': '184.147'}}"
+2023,15,2023-09-17,10,gasly,GAS,alpine,6,6,8,12,62,Finished,"{'millis': '6435859', 'time': '+38.441'}","{'rank': '12', 'lap': '46', 'Time': {'time': '1:38.277'}, 'AverageSpeed': {'units': 'kph', 'speed': '180.957'}}"
+2023,15,2023-09-17,81,piastri,PIA,mclaren,7,7,6,17,62,Finished,"{'millis': '6438897', 'time': '+41.479'}","{'rank': '13', 'lap': '46', 'Time': {'time': '1:38.492'}, 'AverageSpeed': {'units': 'kph', 'speed': '180.562'}}"
+2023,15,2023-09-17,11,perez,PER,red_bull,8,8,4,13,62,Finished,"{'millis': '6456952', 'time': '+59.534'}","{'rank': '5', 'lap': '61', 'Time': {'time': '1:37.108'}, 'AverageSpeed': {'units': 'kph', 'speed': '183.136'}}"
+2023,15,2023-09-17,40,lawson,LAW,alphatauri,9,9,2,10,62,Finished,"{'millis': '6463336', 'time': '+1:05.918'}","{'rank': '15', 'lap': '47', 'Time': {'time': '1:39.028'}, 'AverageSpeed': {'units': 'kph', 'speed': '179.585'}}"
+2023,15,2023-09-17,20,kevin_magnussen,MAG,haas,10,10,1,6,62,Finished,"{'millis': '6469534', 'time': '+1:12.116'}","{'rank': '10', 'lap': '48', 'Time': {'time': '1:38.107'}, 'AverageSpeed': {'units': 'kph', 'speed': '181.271'}}"
+2023,15,2023-09-17,23,albon,ALB,williams,11,11,0,14,62,Finished,"{'millis': '6470835', 'time': '+1:13.417'}","{'rank': '6', 'lap': '46', 'Time': {'time': '1:37.342'}, 'AverageSpeed': {'units': 'kph', 'speed': '182.696'}}"
+2023,15,2023-09-17,24,zhou,ZHO,alfa,12,12,0,19,62,Finished,"{'millis': '6481067', 'time': '+1:23.649'}","{'rank': '16', 'lap': '46', 'Time': {'time': '1:39.316'}, 'AverageSpeed': {'units': 'kph', 'speed': '179.064'}}"
+2023,15,2023-09-17,27,hulkenberg,HUL,haas,13,13,0,9,62,Finished,"{'millis': '6483619', 'time': '+1:26.201'}","{'rank': '17', 'lap': '50', 'Time': {'time': '1:39.923'}, 'AverageSpeed': {'units': 'kph', 'speed': '177.977'}}"
+2023,15,2023-09-17,2,sargeant,SAR,williams,14,14,0,18,62,Finished,"{'millis': '6484307', 'time': '+1:26.889'}","{'rank': '14', 'lap': '45', 'Time': {'time': '1:38.531'}, 'AverageSpeed': {'units': 'kph', 'speed': '180.491'}}"
+2023,15,2023-09-17,14,alonso,ALO,aston_martin,15,15,0,7,62,Finished,"{'millis': '6485021', 'time': '+1:27.603'}","{'rank': '3', 'lap': '47', 'Time': {'time': '1:36.456'}, 'AverageSpeed': {'units': 'kph', 'speed': '184.374'}}"
+2023,15,2023-09-17,63,russell,RUS,mercedes,16,16,0,2,61,Retired,"{'millis': '6298932', 'time': ''}","{'rank': '2', 'lap': '46', 'Time': {'time': '1:36.273'}, 'AverageSpeed': {'units': 'kph', 'speed': '184.724'}}"
+2023,15,2023-09-17,77,bottas,BOT,alfa,17,R,0,16,51,Retired,,"{'rank': '9', 'lap': '51', 'Time': {'time': '1:38.075'}, 'AverageSpeed': {'units': 'kph', 'speed': '181.330'}}"
+2023,15,2023-09-17,31,ocon,OCO,alpine,18,R,0,8,42,Retired,,"{'rank': '18', 'lap': '33', 'Time': {'time': '1:39.930'}, 'AverageSpeed': {'units': 'kph', 'speed': '177.964'}}"
+2023,15,2023-09-17,22,tsunoda,TSU,alphatauri,19,R,0,15,0,Retired,,
+2023,15,2023-09-17,18,stroll,STR,aston_martin,20,W,0,0,0,Withdrew,,

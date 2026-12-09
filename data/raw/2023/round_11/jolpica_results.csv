@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2023,11,2023-07-23,1,max_verstappen,VER,red_bull,1,1,26,2,70,Finished,"{'millis': '5888634', 'time': '1:38:08.634'}","{'rank': '1', 'lap': '53', 'Time': {'time': '1:20.504'}, 'AverageSpeed': {'units': 'kph', 'speed': '195.910'}}"
+2023,11,2023-07-23,4,norris,NOR,mclaren,2,2,18,3,70,Finished,"{'millis': '5922365', 'time': '+33.731'}","{'rank': '4', 'lap': '50', 'Time': {'time': '1:22.178'}, 'AverageSpeed': {'units': 'kph', 'speed': '191.919'}}"
+2023,11,2023-07-23,11,perez,PER,red_bull,3,3,15,9,70,Finished,"{'millis': '5926237', 'time': '+37.603'}","{'rank': '5', 'lap': '53', 'Time': {'time': '1:22.295'}, 'AverageSpeed': {'units': 'kph', 'speed': '191.647'}}"
+2023,11,2023-07-23,44,hamilton,HAM,mercedes,4,4,12,1,70,Finished,"{'millis': '5927768', 'time': '+39.134'}","{'rank': '2', 'lap': '54', 'Time': {'time': '1:21.601'}, 'AverageSpeed': {'units': 'kph', 'speed': '193.277'}}"
+2023,11,2023-07-23,81,piastri,PIA,mclaren,5,5,10,4,70,Finished,"{'millis': '5951206', 'time': '+1:02.572'}","{'rank': '8', 'lap': '45', 'Time': {'time': '1:22.736'}, 'AverageSpeed': {'units': 'kph', 'speed': '190.625'}}"
+2023,11,2023-07-23,63,russell,RUS,mercedes,6,6,8,18,70,Finished,"{'millis': '5954459', 'time': '+1:05.825'}","{'rank': '3', 'lap': '48', 'Time': {'time': '1:22.158'}, 'AverageSpeed': {'units': 'kph', 'speed': '191.966'}}"
+2023,11,2023-07-23,16,leclerc,LEC,ferrari,7,7,6,6,70,Finished,"{'millis': '5958951', 'time': '+1:10.317'}","{'rank': '6', 'lap': '50', 'Time': {'time': '1:22.469'}, 'AverageSpeed': {'units': 'kph', 'speed': '191.242'}}"
+2023,11,2023-07-23,55,sainz,SAI,ferrari,8,8,4,11,70,Finished,"{'millis': '5959707', 'time': '+1:11.073'}","{'rank': '7', 'lap': '54', 'Time': {'time': '1:22.584'}, 'AverageSpeed': {'units': 'kph', 'speed': '190.976'}}"
+2023,11,2023-07-23,14,alonso,ALO,aston_martin,9,9,2,8,70,Finished,"{'millis': '5964343', 'time': '+1:15.709'}","{'rank': '9', 'lap': '51', 'Time': {'time': '1:22.745'}, 'AverageSpeed': {'units': 'kph', 'speed': '190.604'}}"
+2023,11,2023-07-23,18,stroll,STR,aston_martin,10,10,1,14,69,Lapped,"{'millis': '5903249', 'time': '+14.615'}","{'rank': '11', 'lap': '54', 'Time': {'time': '1:23.425'}, 'AverageSpeed': {'units': 'kph', 'speed': '189.051'}}"
+2023,11,2023-07-23,23,albon,ALB,williams,11,11,0,16,69,Lapped,"{'millis': '5917721', 'time': '+29.087'}","{'rank': '18', 'lap': '54', 'Time': {'time': '1:24.051'}, 'AverageSpeed': {'units': 'kph', 'speed': '187.643'}}"
+2023,11,2023-07-23,77,bottas,BOT,alfa,12,12,0,7,69,Lapped,"{'millis': '5918713', 'time': '+30.079'}","{'rank': '14', 'lap': '42', 'Time': {'time': '1:23.651'}, 'AverageSpeed': {'units': 'kph', 'speed': '188.540'}}"
+2023,11,2023-07-23,3,ricciardo,RIC,alphatauri,13,13,0,13,69,Lapped,"{'millis': '5924891', 'time': '+36.257'}","{'rank': '17', 'lap': '67', 'Time': {'time': '1:23.934'}, 'AverageSpeed': {'units': 'kph', 'speed': '187.904'}}"
+2023,11,2023-07-23,27,hulkenberg,HUL,haas,14,14,0,10,69,Lapped,"{'millis': '5939932', 'time': '+51.298'}","{'rank': '13', 'lap': '42', 'Time': {'time': '1:23.573'}, 'AverageSpeed': {'units': 'kph', 'speed': '188.716'}}"
+2023,11,2023-07-23,22,tsunoda,TSU,alphatauri,15,15,0,17,69,Lapped,"{'millis': '5940177', 'time': '+51.543'}","{'rank': '10', 'lap': '68', 'Time': {'time': '1:23.269'}, 'AverageSpeed': {'units': 'kph', 'speed': '189.405'}}"
+2023,11,2023-07-23,24,zhou,ZHO,alfa,16,16,0,5,69,Lapped,"{'millis': '5949125', 'time': '+1:00.491'}","{'rank': '15', 'lap': '12', 'Time': {'time': '1:23.743'}, 'AverageSpeed': {'units': 'kph', 'speed': '188.333'}}"
+2023,11,2023-07-23,20,kevin_magnussen,MAG,haas,17,17,0,19,69,Lapped,"{'millis': '5970985', 'time': '+1:22.351'}","{'rank': '16', 'lap': '54', 'Time': {'time': '1:23.864'}, 'AverageSpeed': {'units': 'kph', 'speed': '188.061'}}"
+2023,11,2023-07-23,2,sargeant,SAR,williams,18,18,0,20,67,Retired,"{'millis': '5789224', 'time': ''}","{'rank': '12', 'lap': '36', 'Time': {'time': '1:23.496'}, 'AverageSpeed': {'units': 'kph', 'speed': '188.890'}}"
+2023,11,2023-07-23,31,ocon,OCO,alpine,19,R,0,12,2,Retired,,
+2023,11,2023-07-23,10,gasly,GAS,alpine,20,R,0,15,1,Retired,,

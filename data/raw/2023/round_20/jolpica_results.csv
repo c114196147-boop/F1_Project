@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2023,20,2023-11-05,1,max_verstappen,VER,red_bull,1,1,25,1,71,Finished,"{'millis': '7008894', 'time': '1:56:48.894'}","{'rank': '2', 'lap': '68', 'Time': {'time': '1:13.422'}, 'AverageSpeed': {'units': 'kph', 'speed': '211.277'}}"
+2023,20,2023-11-05,4,norris,NOR,mclaren,2,2,19,6,71,Finished,"{'millis': '7017171', 'time': '+8.277'}","{'rank': '1', 'lap': '61', 'Time': {'time': '1:12.486'}, 'AverageSpeed': {'units': 'kph', 'speed': '214.005'}}"
+2023,20,2023-11-05,14,alonso,ALO,aston_martin,3,3,15,4,71,Finished,"{'millis': '7043049', 'time': '+34.155'}","{'rank': '10', 'lap': '54', 'Time': {'time': '1:14.442'}, 'AverageSpeed': {'units': 'kph', 'speed': '208.382'}}"
+2023,20,2023-11-05,11,perez,PER,red_bull,4,4,12,9,71,Finished,"{'millis': '7043102', 'time': '+34.208'}","{'rank': '5', 'lap': '55', 'Time': {'time': '1:14.124'}, 'AverageSpeed': {'units': 'kph', 'speed': '209.276'}}"
+2023,20,2023-11-05,18,stroll,STR,aston_martin,5,5,10,3,71,Finished,"{'millis': '7049739', 'time': '+40.845'}","{'rank': '4', 'lap': '67', 'Time': {'time': '1:14.007'}, 'AverageSpeed': {'units': 'kph', 'speed': '209.607'}}"
+2023,20,2023-11-05,55,sainz,SAI,ferrari,6,6,8,7,71,Finished,"{'millis': '7059082', 'time': '+50.188'}","{'rank': '9', 'lap': '59', 'Time': {'time': '1:14.406'}, 'AverageSpeed': {'units': 'kph', 'speed': '208.483'}}"
+2023,20,2023-11-05,10,gasly,GAS,alpine,7,7,6,15,71,Finished,"{'millis': '7064987', 'time': '+56.093'}","{'rank': '11', 'lap': '48', 'Time': {'time': '1:14.521'}, 'AverageSpeed': {'units': 'kph', 'speed': '208.161'}}"
+2023,20,2023-11-05,44,hamilton,HAM,mercedes,8,8,4,5,71,Finished,"{'millis': '7071753', 'time': '+1:02.859'}","{'rank': '12', 'lap': '59', 'Time': {'time': '1:14.739'}, 'AverageSpeed': {'units': 'kph', 'speed': '207.554'}}"
+2023,20,2023-11-05,22,tsunoda,TSU,alphatauri,9,9,2,16,71,Finished,"{'millis': '7078774', 'time': '+1:09.880'}","{'rank': '7', 'lap': '64', 'Time': {'time': '1:14.231'}, 'AverageSpeed': {'units': 'kph', 'speed': '208.974'}}"
+2023,20,2023-11-05,31,ocon,OCO,alpine,10,10,1,14,70,Lapped,"{'millis': '7018735', 'time': '+9.841'}","{'rank': '6', 'lap': '53', 'Time': {'time': '1:14.206'}, 'AverageSpeed': {'units': 'kph', 'speed': '209.045'}}"
+2023,20,2023-11-05,2,sargeant,SAR,williams,11,11,0,19,70,Lapped,"{'millis': '7035102', 'time': '+26.208'}","{'rank': '16', 'lap': '51', 'Time': {'time': '1:15.738'}, 'AverageSpeed': {'units': 'kph', 'speed': '204.816'}}"
+2023,20,2023-11-05,27,hulkenberg,HUL,haas,12,12,0,11,70,Lapped,"{'millis': '7038854', 'time': '+29.960'}","{'rank': '14', 'lap': '66', 'Time': {'time': '1:15.036'}, 'AverageSpeed': {'units': 'kph', 'speed': '206.732'}}"
+2023,20,2023-11-05,3,ricciardo,RIC,alphatauri,13,13,0,17,70,Lapped,"{'millis': '7078855', 'time': '+1:09.961'}","{'rank': '3', 'lap': '68', 'Time': {'time': '1:13.866'}, 'AverageSpeed': {'units': 'kph', 'speed': '210.007'}}"
+2023,20,2023-11-05,81,piastri,PIA,mclaren,14,14,0,10,69,Lapped,"{'millis': '7012530', 'time': '+3.636'}","{'rank': '8', 'lap': '66', 'Time': {'time': '1:14.310'}, 'AverageSpeed': {'units': 'kph', 'speed': '208.752'}}"
+2023,20,2023-11-05,63,russell,RUS,mercedes,15,R,0,8,57,Retired,,"{'rank': '13', 'lap': '55', 'Time': {'time': '1:14.934'}, 'AverageSpeed': {'units': 'kph', 'speed': '207.014'}}"
+2023,20,2023-11-05,77,bottas,BOT,alfa,16,R,0,18,39,Retired,,"{'rank': '15', 'lap': '20', 'Time': {'time': '1:15.731'}, 'AverageSpeed': {'units': 'kph', 'speed': '204.835'}}"
+2023,20,2023-11-05,24,zhou,ZHO,alfa,17,R,0,20,22,Retired,,"{'rank': '17', 'lap': '17', 'Time': {'time': '1:16.232'}, 'AverageSpeed': {'units': 'kph', 'speed': '203.489'}}"
+2023,20,2023-11-05,20,kevin_magnussen,MAG,haas,18,R,0,12,0,Retired,,
+2023,20,2023-11-05,23,albon,ALB,williams,19,R,0,13,0,Retired,,
+2023,20,2023-11-05,16,leclerc,LEC,ferrari,20,W,0,2,0,Did not start,,

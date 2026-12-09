@@ -1,0 +1,182 @@
+[
+  {
+    "Pos.": "1",
+    "No.": "1",
+    "Driver": "Max Verstappen VER",
+    "Team": "Red Bull Racing Honda RBPT",
+    "Laps": "71",
+    "Time / Retired": "1:56:48.894",
+    "Pts.": "25"
+  },
+  {
+    "Pos.": "2",
+    "No.": "4",
+    "Driver": "Lando Norris NOR",
+    "Team": "McLaren Mercedes",
+    "Laps": "71",
+    "Time / Retired": "+8.277s",
+    "Pts.": "19"
+  },
+  {
+    "Pos.": "3",
+    "No.": "14",
+    "Driver": "Fernando Alonso ALO",
+    "Team": "Aston Martin Aramco Mercedes",
+    "Laps": "71",
+    "Time / Retired": "+34.155s",
+    "Pts.": "15"
+  },
+  {
+    "Pos.": "4",
+    "No.": "11",
+    "Driver": "Sergio Perez PER",
+    "Team": "Red Bull Racing Honda RBPT",
+    "Laps": "71",
+    "Time / Retired": "+34.208s",
+    "Pts.": "12"
+  },
+  {
+    "Pos.": "5",
+    "No.": "18",
+    "Driver": "Lance Stroll STR",
+    "Team": "Aston Martin Aramco Mercedes",
+    "Laps": "71",
+    "Time / Retired": "+40.845s",
+    "Pts.": "10"
+  },
+  {
+    "Pos.": "6",
+    "No.": "55",
+    "Driver": "Carlos Sainz SAI",
+    "Team": "Ferrari",
+    "Laps": "71",
+    "Time / Retired": "+50.188s",
+    "Pts.": "8"
+  },
+  {
+    "Pos.": "7",
+    "No.": "10",
+    "Driver": "Pierre Gasly GAS",
+    "Team": "Alpine Renault",
+    "Laps": "71",
+    "Time / Retired": "+56.093s",
+    "Pts.": "6"
+  },
+  {
+    "Pos.": "8",
+    "No.": "44",
+    "Driver": "Lewis Hamilton HAM",
+    "Team": "Mercedes",
+    "Laps": "71",
+    "Time / Retired": "+62.859s",
+    "Pts.": "4"
+  },
+  {
+    "Pos.": "9",
+    "No.": "22",
+    "Driver": "Yuki Tsunoda TSU",
+    "Team": "AlphaTauri Honda RBPT",
+    "Laps": "71",
+    "Time / Retired": "+69.880s",
+    "Pts.": "2"
+  },
+  {
+    "Pos.": "10",
+    "No.": "31",
+    "Driver": "Esteban Ocon OCO",
+    "Team": "Alpine Renault",
+    "Laps": "70",
+    "Time / Retired": "+1 lap",
+    "Pts.": "1"
+  },
+  {
+    "Pos.": "11",
+    "No.": "2",
+    "Driver": "Logan Sargeant SAR",
+    "Team": "Williams Mercedes",
+    "Laps": "70",
+    "Time / Retired": "+1 lap",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "12",
+    "No.": "27",
+    "Driver": "Nico Hulkenberg HUL",
+    "Team": "Haas Ferrari",
+    "Laps": "70",
+    "Time / Retired": "+1 lap",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "13",
+    "No.": "3",
+    "Driver": "Daniel Ricciardo RIC",
+    "Team": "AlphaTauri Honda RBPT",
+    "Laps": "70",
+    "Time / Retired": "+1 lap",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "14",
+    "No.": "81",
+    "Driver": "Oscar Piastri PIA",
+    "Team": "McLaren Mercedes",
+    "Laps": "69",
+    "Time / Retired": "+2 laps",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "63",
+    "Driver": "George Russell RUS",
+    "Team": "Mercedes",
+    "Laps": "57",
+    "Time / Retired": "DNF",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "77",
+    "Driver": "Valtteri Bottas BOT",
+    "Team": "Alfa Romeo Ferrari",
+    "Laps": "39",
+    "Time / Retired": "DNF",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "24",
+    "Driver": "Zhou Guanyu ZHO",
+    "Team": "Alfa Romeo Ferrari",
+    "Laps": "22",
+    "Time / Retired": "DNF",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "20",
+    "Driver": "Kevin Magnussen MAG",
+    "Team": "Haas Ferrari",
+    "Laps": "0",
+    "Time / Retired": "DNF",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "23",
+    "Driver": "Alexander Albon ALB",
+    "Team": "Williams Mercedes",
+    "Laps": "0",
+    "Time / Retired": "DNF",
+    "Pts.": "0"
+  },
+  {
+    "Pos.": "NC",
+    "No.": "16",
+    "Driver": "Charles Leclerc LEC",
+    "Team": "Ferrari",
+    "Laps": "0",
+    "Time / Retired": "DNS",
+    "Pts.": "0"
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#253442" stroke-width="1"/></pattern><linearGradient id="bg"><stop stop-color="#080c13"/><stop offset="1" stop-color="#111c27"/></linearGradient></defs>
+<rect width="1200" height="340" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#grid)" opacity=".55"/>
+<path d="M850 0H915L740 340H675ZM938 0H968L793 340H763ZM1020 0H1033L858 340H845Z" fill="#ff4054" opacity=".20"/>
+<path d="M0 0H450L430 5H0Z" fill="#ff4054"/><path d="M450 0H1200V5H430Z" fill="#56e4e8"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="52" fill="#56e4e8" font-size="19" font-weight="700" letter-spacing="4">GROUP 05  /  MOTORSPORT INTELLIGENCE</text>
+<text x="42" y="151" fill="#f3f6fa" font-size="86" font-weight="900" font-style="italic" letter-spacing="-4">BEYOND THE</text><text x="42" y="239" fill="#ff4054" font-size="92" font-weight="900" font-style="italic" letter-spacing="-4">MACHINE.</text>
+<text x="49" y="286" fill="#b8c5d1" font-size="20" letter-spacing="3">F1 DATA WAREHOUSE  /  2023—2025</text><path d="M49 308H715" stroke="#405260"/>
+<text x="1145" y="100" text-anchor="end" font-size="16" letter-spacing="2" fill="#aebdc9">HISTORICAL DATA</text><text x="1145" y="166" text-anchor="end" font-size="58" font-weight="800" fill="#f3f6fa">70</text><text x="1145" y="193" text-anchor="end" font-size="16" fill="#56e4e8" letter-spacing="2">GRAND PRIX</text><text x="1145" y="282" text-anchor="end" font-size="28" font-weight="700" fill="#f3f6fa">V7.8</text><text x="1145" y="307" text-anchor="end" font-size="13" fill="#aebdc9" letter-spacing="2">RESEARCH EDITION</text></g></svg>
