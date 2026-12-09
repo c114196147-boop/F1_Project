@@ -1,0 +1,594 @@
+[
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 1,
+    "driver_id": "max_verstappen",
+    "driver_code": "VER",
+    "team_id": "red_bull",
+    "position": "1",
+    "positionText": "1",
+    "points": "26",
+    "grid": "1",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5116938",
+      "time": "1:25:16.938"
+    },
+    "FastestLap": {
+      "rank": "1",
+      "lap": "42",
+      "Time": {
+        "time": "1:30.275"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.922"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 4,
+    "driver_id": "norris",
+    "driver_code": "NOR",
+    "team_id": "mclaren",
+    "position": "2",
+    "positionText": "2",
+    "points": "18",
+    "grid": "2",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5120736",
+      "time": "+3.798"
+    },
+    "FastestLap": {
+      "rank": "2",
+      "lap": "43",
+      "Time": {
+        "time": "1:30.543"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.226"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 44,
+    "driver_id": "hamilton",
+    "driver_code": "HAM",
+    "team_id": "mercedes",
+    "position": "3",
+    "positionText": "3",
+    "points": "15",
+    "grid": "7",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5123721",
+      "time": "+6.783"
+    },
+    "FastestLap": {
+      "rank": "3",
+      "lap": "43",
+      "Time": {
+        "time": "1:30.545"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.221"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 81,
+    "driver_id": "piastri",
+    "driver_code": "PIA",
+    "team_id": "mclaren",
+    "position": "4",
+    "positionText": "4",
+    "points": "12",
+    "grid": "3",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5124714",
+      "time": "+7.776"
+    },
+    "FastestLap": {
+      "rank": "4",
+      "lap": "41",
+      "Time": {
+        "time": "1:30.850"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "233.435"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 63,
+    "driver_id": "russell",
+    "driver_code": "RUS",
+    "team_id": "mercedes",
+    "position": "5",
+    "positionText": "5",
+    "points": "10",
+    "grid": "6",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5128144",
+      "time": "+11.206"
+    },
+    "FastestLap": {
+      "rank": "6",
+      "lap": "41",
+      "Time": {
+        "time": "1:31.124"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.733"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 11,
+    "driver_id": "perez",
+    "driver_code": "PER",
+    "team_id": "red_bull",
+    "position": "6",
+    "positionText": "6",
+    "points": "8",
+    "grid": "15",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5129820",
+      "time": "+12.882"
+    },
+    "FastestLap": {
+      "rank": "5",
+      "lap": "51",
+      "Time": {
+        "time": "1:30.914"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "233.271"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 14,
+    "driver_id": "alonso",
+    "driver_code": "ALO",
+    "team_id": "aston_martin",
+    "position": "7",
+    "positionText": "7",
+    "points": "6",
+    "grid": "9",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5134131",
+      "time": "+17.193"
+    },
+    "FastestLap": {
+      "rank": "9",
+      "lap": "48",
+      "Time": {
+        "time": "1:31.338"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.188"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 23,
+    "driver_id": "albon",
+    "driver_code": "ALB",
+    "team_id": "williams",
+    "position": "8",
+    "positionText": "8",
+    "points": "4",
+    "grid": "8",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5134816",
+      "time": "+17.878"
+    },
+    "FastestLap": {
+      "rank": "8",
+      "lap": "41",
+      "Time": {
+        "time": "1:31.273"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.353"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 16,
+    "driver_id": "leclerc",
+    "driver_code": "LEC",
+    "team_id": "ferrari",
+    "position": "9",
+    "positionText": "9",
+    "points": "2",
+    "grid": "4",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5135627",
+      "time": "+18.689"
+    },
+    "FastestLap": {
+      "rank": "7",
+      "lap": "48",
+      "Time": {
+        "time": "1:31.255"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.399"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 55,
+    "driver_id": "sainz",
+    "driver_code": "SAI",
+    "team_id": "ferrari",
+    "position": "10",
+    "positionText": "10",
+    "points": "1",
+    "grid": "5",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5136386",
+      "time": "+19.448"
+    },
+    "FastestLap": {
+      "rank": "10",
+      "lap": "51",
+      "Time": {
+        "time": "1:31.366"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.116"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 2,
+    "driver_id": "sargeant",
+    "driver_code": "SAR",
+    "team_id": "williams",
+    "position": "11",
+    "positionText": "11",
+    "points": "0",
+    "grid": "14",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5140570",
+      "time": "+23.632"
+    },
+    "FastestLap": {
+      "rank": "13",
+      "lap": "42",
+      "Time": {
+        "time": "1:31.699"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.274"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 77,
+    "driver_id": "bottas",
+    "driver_code": "BOT",
+    "team_id": "alfa",
+    "position": "12",
+    "positionText": "12",
+    "points": "0",
+    "grid": "20",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5142768",
+      "time": "+25.830"
+    },
+    "FastestLap": {
+      "rank": "16",
+      "lap": "52",
+      "Time": {
+        "time": "1:31.852"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "230.888"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 27,
+    "driver_id": "hulkenberg",
+    "driver_code": "HUL",
+    "team_id": "haas",
+    "position": "13",
+    "positionText": "13",
+    "points": "0",
+    "grid": "11",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5143601",
+      "time": "+26.663"
+    },
+    "FastestLap": {
+      "rank": "15",
+      "lap": "52",
+      "Time": {
+        "time": "1:31.776"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.080"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 18,
+    "driver_id": "stroll",
+    "driver_code": "STR",
+    "team_id": "aston_martin",
+    "position": "14",
+    "positionText": "14",
+    "points": "0",
+    "grid": "12",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5144421",
+      "time": "+27.483"
+    },
+    "FastestLap": {
+      "rank": "11",
+      "lap": "42",
+      "Time": {
+        "time": "1:31.508"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.756"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 24,
+    "driver_id": "zhou",
+    "driver_code": "ZHO",
+    "team_id": "alfa",
+    "position": "15",
+    "positionText": "15",
+    "points": "0",
+    "grid": "17",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5146758",
+      "time": "+29.820"
+    },
+    "FastestLap": {
+      "rank": "14",
+      "lap": "48",
+      "Time": {
+        "time": "1:31.769"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.097"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 22,
+    "driver_id": "tsunoda",
+    "driver_code": "TSU",
+    "team_id": "alphatauri",
+    "position": "16",
+    "positionText": "16",
+    "points": "0",
+    "grid": "16",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5148163",
+      "time": "+31.225"
+    },
+    "FastestLap": {
+      "rank": "17",
+      "lap": "48",
+      "Time": {
+        "time": "1:32.084"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "230.307"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 21,
+    "driver_id": "de_vries",
+    "driver_code": "DEV",
+    "team_id": "alphatauri",
+    "position": "17",
+    "positionText": "17",
+    "points": "0",
+    "grid": "18",
+    "laps": "52",
+    "status": "Finished",
+    "Time": {
+      "millis": "5150066",
+      "time": "+33.128"
+    },
+    "FastestLap": {
+      "rank": "18",
+      "lap": "48",
+      "Time": {
+        "time": "1:32.353"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "229.636"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 10,
+    "driver_id": "gasly",
+    "driver_code": "GAS",
+    "team_id": "alpine",
+    "position": "18",
+    "positionText": "18",
+    "points": "0",
+    "grid": "10",
+    "laps": "46",
+    "status": "Retired",
+    "Time": {
+      "millis": "4655589",
+      "time": ""
+    },
+    "FastestLap": {
+      "rank": "12",
+      "lap": "42",
+      "Time": {
+        "time": "1:31.539"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.678"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 20,
+    "driver_id": "kevin_magnussen",
+    "driver_code": "MAG",
+    "team_id": "haas",
+    "position": "19",
+    "positionText": "R",
+    "points": "0",
+    "grid": "19",
+    "laps": "31",
+    "status": "Retired",
+    "FastestLap": {
+      "rank": "19",
+      "lap": "29",
+      "Time": {
+        "time": "1:33.356"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "227.169"
+      }
+    }
+  },
+  {
+    "year": 2023,
+    "round": 10,
+    "date": "2023-07-09",
+    "driver_number": 31,
+    "driver_id": "ocon",
+    "driver_code": "OCO",
+    "team_id": "alpine",
+    "position": "20",
+    "positionText": "R",
+    "points": "0",
+    "grid": "13",
+    "laps": "9",
+    "status": "Retired",
+    "FastestLap": {
+      "rank": "20",
+      "lap": "4",
+      "Time": {
+        "time": "1:33.941"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "225.754"
+      }
+    }
+  }
+]

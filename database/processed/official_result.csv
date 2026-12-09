@@ -1,0 +1,1398 @@
+﻿Pos.,driver_number,Driver,Team,Laps,Time / Retired,official_points,year,round,race_id
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,1:33:56.736,25,2023,1,2023-01
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,57.0,+11.987s,18,2023,1,2023-01
+3,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+38.637s,15,2023,1,2023-01
+4,55,Carlos Sainz SAI,Ferrari,57.0,+48.052s,12,2023,1,2023-01
+5,44,Lewis Hamilton HAM,Mercedes,57.0,+50.977s,10,2023,1,2023-01
+6,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+54.502s,8,2023,1,2023-01
+7,63,George Russell RUS,Mercedes,57.0,+55.873s,6,2023,1,2023-01
+8,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,57.0,+72.647s,4,2023,1,2023-01
+9,10,Pierre Gasly GAS,Alpine Renault,57.0,+73.753s,2,2023,1,2023-01
+10,23,Alexander Albon ALB,Williams Mercedes,57.0,+89.774s,1,2023,1,2023-01
+11,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,57.0,+90.870s,0,2023,1,2023-01
+12,2,Logan Sargeant SAR,Williams Mercedes,56.0,+1 lap,0,2023,1,2023-01
+13,20,Kevin Magnussen MAG,Haas Ferrari,56.0,+1 lap,0,2023,1,2023-01
+14,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,56.0,+1 lap,0,2023,1,2023-01
+15,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+1 lap,0,2023,1,2023-01
+16,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,56.0,+1 lap,0,2023,1,2023-01
+17,4,Lando Norris NOR,McLaren Mercedes,55.0,+2 laps,0,2023,1,2023-01
+NC,31,Esteban Ocon OCO,Alpine Renault,41.0,DNF,0,2023,1,2023-01
+NC,16,Charles Leclerc LEC,Ferrari,39.0,DNF,0,2023,1,2023-01
+NC,81,Oscar Piastri PIA,McLaren Mercedes,13.0,DNF,0,2023,1,2023-01
+1,11,Sergio Perez PER,Red Bull Racing Honda RBPT,50.0,1:21:14.894,25,2023,2,2023-02
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,50.0,+5.355s,19,2023,2,2023-02
+3,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,50.0,+20.728s,15,2023,2,2023-02
+4,63,George Russell RUS,Mercedes,50.0,+25.866s,12,2023,2,2023-02
+5,44,Lewis Hamilton HAM,Mercedes,50.0,+31.065s,10,2023,2,2023-02
+6,55,Carlos Sainz SAI,Ferrari,50.0,+35.876s,8,2023,2,2023-02
+7,16,Charles Leclerc LEC,Ferrari,50.0,+43.162s,6,2023,2,2023-02
+8,31,Esteban Ocon OCO,Alpine Renault,50.0,+52.832s,4,2023,2,2023-02
+9,10,Pierre Gasly GAS,Alpine Renault,50.0,+54.747s,2,2023,2,2023-02
+10,20,Kevin Magnussen MAG,Haas Ferrari,50.0,+64.826s,1,2023,2,2023-02
+11,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,50.0,+67.494s,0,2023,2,2023-02
+12,27,Nico Hulkenberg HUL,Haas Ferrari,50.0,+70.588s,0,2023,2,2023-02
+13,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,50.0,+76.060s,0,2023,2,2023-02
+14,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,50.0,+77.478s,0,2023,2,2023-02
+15,81,Oscar Piastri PIA,McLaren Mercedes,50.0,+85.021s,0,2023,2,2023-02
+16,2,Logan Sargeant SAR,Williams Mercedes,50.0,+86.293s,0,2023,2,2023-02
+17,4,Lando Norris NOR,McLaren Mercedes,50.0,+86.445s,0,2023,2,2023-02
+18,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,49.0,+1 lap,0,2023,2,2023-02
+NC,23,Alexander Albon ALB,Williams Mercedes,27.0,DNF,0,2023,2,2023-02
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,16.0,DNF,0,2023,2,2023-02
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,58.0,2:32:38.371,25,2023,3,2023-03
+2,44,Lewis Hamilton HAM,Mercedes,58.0,+0.179s,18,2023,3,2023-03
+3,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,58.0,+0.769s,15,2023,3,2023-03
+4,18,Lance Stroll STR,Aston Martin Aramco Mercedes,58.0,+3.082s,12,2023,3,2023-03
+5,11,Sergio Perez PER,Red Bull Racing Honda RBPT,58.0,+3.320s,11,2023,3,2023-03
+6,4,Lando Norris NOR,McLaren Mercedes,58.0,+3.701s,8,2023,3,2023-03
+7,27,Nico Hulkenberg HUL,Haas Ferrari,58.0,+4.939s,6,2023,3,2023-03
+8,81,Oscar Piastri PIA,McLaren Mercedes,58.0,+5.382s,4,2023,3,2023-03
+9,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,58.0,+5.713s,2,2023,3,2023-03
+10,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,58.0,+6.052s,1,2023,3,2023-03
+11,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,58.0,+6.513s,0,2023,3,2023-03
+12,55,Carlos Sainz SAI,Ferrari,58.0,+6.594s,0,2023,3,2023-03
+13,10,Pierre Gasly GAS,Alpine Renault,56.0,DNF,0,2023,3,2023-03
+14,31,Esteban Ocon OCO,Alpine Renault,56.0,DNF,0,2023,3,2023-03
+15,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,56.0,DNF,0,2023,3,2023-03
+16,2,Logan Sargeant SAR,Williams Mercedes,56.0,DNF,0,2023,3,2023-03
+17,20,Kevin Magnussen MAG,Haas Ferrari,52.0,DNF,0,2023,3,2023-03
+NC,63,George Russell RUS,Mercedes,17.0,DNF,0,2023,3,2023-03
+NC,23,Alexander Albon ALB,Williams Mercedes,6.0,DNF,0,2023,3,2023-03
+NC,16,Charles Leclerc LEC,Ferrari,0.0,DNF,0,2023,3,2023-03
+1,11,Sergio Perez PER,Red Bull Racing Honda RBPT,51.0,1:32:42.436,25,2023,4,2023-04
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,51.0,+2.137s,18,2023,4,2023-04
+3,16,Charles Leclerc LEC,Ferrari,51.0,+21.217s,15,2023,4,2023-04
+4,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,51.0,+22.024s,12,2023,4,2023-04
+5,55,Carlos Sainz SAI,Ferrari,51.0,+45.491s,10,2023,4,2023-04
+6,44,Lewis Hamilton HAM,Mercedes,51.0,+46.145s,8,2023,4,2023-04
+7,18,Lance Stroll STR,Aston Martin Aramco Mercedes,51.0,+51.617s,6,2023,4,2023-04
+8,63,George Russell RUS,Mercedes,51.0,+74.240s,5,2023,4,2023-04
+9,4,Lando Norris NOR,McLaren Mercedes,51.0,+80.376s,2,2023,4,2023-04
+10,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,51.0,+83.862s,1,2023,4,2023-04
+11,81,Oscar Piastri PIA,McLaren Mercedes,51.0,+86.501s,0,2023,4,2023-04
+12,23,Alexander Albon ALB,Williams Mercedes,51.0,+88.623s,0,2023,4,2023-04
+13,20,Kevin Magnussen MAG,Haas Ferrari,51.0,+89.729s,0,2023,4,2023-04
+14,10,Pierre Gasly GAS,Alpine Renault,51.0,+91.332s,0,2023,4,2023-04
+15,31,Esteban Ocon OCO,Alpine Renault,51.0,+97.794s,0,2023,4,2023-04
+16,2,Logan Sargeant SAR,Williams Mercedes,51.0,+100.943s,0,2023,4,2023-04
+17,27,Nico Hulkenberg HUL,Haas Ferrari,50.0,+1 lap,0,2023,4,2023-04
+18,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,50.0,+1 lap,0,2023,4,2023-04
+NC,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,36.0,DNF,0,2023,4,2023-04
+NC,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,9.0,DNF,0,2023,4,2023-04
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,1:27:38.241,26,2023,5,2023-05
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,57.0,+5.384s,18,2023,5,2023-05
+3,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+26.305s,15,2023,5,2023-05
+4,63,George Russell RUS,Mercedes,57.0,+33.229s,12,2023,5,2023-05
+5,55,Carlos Sainz SAI,Ferrari,57.0,+42.511s,10,2023,5,2023-05
+6,44,Lewis Hamilton HAM,Mercedes,57.0,+51.249s,8,2023,5,2023-05
+7,16,Charles Leclerc LEC,Ferrari,57.0,+52.988s,6,2023,5,2023-05
+8,10,Pierre Gasly GAS,Alpine Renault,57.0,+55.670s,4,2023,5,2023-05
+9,31,Esteban Ocon OCO,Alpine Renault,57.0,+58.123s,2,2023,5,2023-05
+10,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+62.945s,1,2023,5,2023-05
+11,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,57.0,+64.309s,0,2023,5,2023-05
+12,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+64.754s,0,2023,5,2023-05
+13,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,57.0,+71.637s,0,2023,5,2023-05
+14,23,Alexander Albon ALB,Williams Mercedes,57.0,+72.861s,0,2023,5,2023-05
+15,27,Nico Hulkenberg HUL,Haas Ferrari,57.0,+74.950s,0,2023,5,2023-05
+16,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,57.0,+78.440s,0,2023,5,2023-05
+17,4,Lando Norris NOR,McLaren Mercedes,57.0,+87.717s,0,2023,5,2023-05
+18,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,57.0,+88.949s,0,2023,5,2023-05
+19,81,Oscar Piastri PIA,McLaren Mercedes,56.0,+1 lap,0,2023,5,2023-05
+20,2,Logan Sargeant SAR,Williams Mercedes,56.0,+1 lap,0,2023,5,2023-05
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,78.0,1:48:51.980,25,2023,6,2023-06
+2,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,78.0,+27.921s,18,2023,6,2023-06
+3,31,Esteban Ocon OCO,Alpine Renault,78.0,+36.990s,15,2023,6,2023-06
+4,44,Lewis Hamilton HAM,Mercedes,78.0,+39.062s,13,2023,6,2023-06
+5,63,George Russell RUS,Mercedes,78.0,+56.284s,10,2023,6,2023-06
+6,16,Charles Leclerc LEC,Ferrari,78.0,+61.890s,8,2023,6,2023-06
+7,10,Pierre Gasly GAS,Alpine Renault,78.0,+62.362s,6,2023,6,2023-06
+8,55,Carlos Sainz SAI,Ferrari,78.0,+63.391s,4,2023,6,2023-06
+9,4,Lando Norris NOR,McLaren Mercedes,77.0,+1 lap,2,2023,6,2023-06
+10,81,Oscar Piastri PIA,McLaren Mercedes,77.0,+1 lap,1,2023,6,2023-06
+11,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,77.0,+1 lap,0,2023,6,2023-06
+12,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,77.0,+1 lap,0,2023,6,2023-06
+13,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,77.0,+1 lap,0,2023,6,2023-06
+14,23,Alexander Albon ALB,Williams Mercedes,77.0,+1 lap,0,2023,6,2023-06
+15,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,76.0,+2 laps,0,2023,6,2023-06
+16,11,Sergio Perez PER,Red Bull Racing Honda RBPT,76.0,+2 laps,0,2023,6,2023-06
+17,27,Nico Hulkenberg HUL,Haas Ferrari,76.0,+2 laps,0,2023,6,2023-06
+18,2,Logan Sargeant SAR,Williams Mercedes,76.0,+2 laps,0,2023,6,2023-06
+19,20,Kevin Magnussen MAG,Haas Ferrari,70.0,DNF,0,2023,6,2023-06
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,53.0,DNF,0,2023,6,2023-06
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,66.0,1:27:57.940,26,2023,7,2023-07
+2,44,Lewis Hamilton HAM,Mercedes,66.0,+24.090s,18,2023,7,2023-07
+3,63,George Russell RUS,Mercedes,66.0,+32.389s,15,2023,7,2023-07
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,66.0,+35.812s,12,2023,7,2023-07
+5,55,Carlos Sainz SAI,Ferrari,66.0,+45.698s,10,2023,7,2023-07
+6,18,Lance Stroll STR,Aston Martin Aramco Mercedes,66.0,+63.320s,8,2023,7,2023-07
+7,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,66.0,+64.127s,6,2023,7,2023-07
+8,31,Esteban Ocon OCO,Alpine Renault,66.0,+69.242s,4,2023,7,2023-07
+9,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,66.0,+71.878s,2,2023,7,2023-07
+10,10,Pierre Gasly GAS,Alpine Renault,66.0,+73.530s,1,2023,7,2023-07
+11,16,Charles Leclerc LEC,Ferrari,66.0,+74.419s,0,2023,7,2023-07
+12,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,66.0,+75.416s,0,2023,7,2023-07
+13,81,Oscar Piastri PIA,McLaren Mercedes,65.0,+1 lap,0,2023,7,2023-07
+14,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,65.0,+1 lap,0,2023,7,2023-07
+15,27,Nico Hulkenberg HUL,Haas Ferrari,65.0,+1 lap,0,2023,7,2023-07
+16,23,Alexander Albon ALB,Williams Mercedes,65.0,+1 lap,0,2023,7,2023-07
+17,4,Lando Norris NOR,McLaren Mercedes,65.0,+1 lap,0,2023,7,2023-07
+18,20,Kevin Magnussen MAG,Haas Ferrari,65.0,+1 lap,0,2023,7,2023-07
+19,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,65.0,+1 lap,0,2023,7,2023-07
+20,2,Logan Sargeant SAR,Williams Mercedes,65.0,+1 lap,0,2023,7,2023-07
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,70.0,1:33:58.348,25,2023,8,2023-08
+2,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,70.0,+9.570s,18,2023,8,2023-08
+3,44,Lewis Hamilton HAM,Mercedes,70.0,+14.168s,15,2023,8,2023-08
+4,16,Charles Leclerc LEC,Ferrari,70.0,+18.648s,12,2023,8,2023-08
+5,55,Carlos Sainz SAI,Ferrari,70.0,+21.540s,10,2023,8,2023-08
+6,11,Sergio Perez PER,Red Bull Racing Honda RBPT,70.0,+51.028s,9,2023,8,2023-08
+7,23,Alexander Albon ALB,Williams Mercedes,70.0,+60.813s,6,2023,8,2023-08
+8,31,Esteban Ocon OCO,Alpine Renault,70.0,+61.692s,4,2023,8,2023-08
+9,18,Lance Stroll STR,Aston Martin Aramco Mercedes,70.0,+64.402s,2,2023,8,2023-08
+10,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,70.0,+64.432s,1,2023,8,2023-08
+11,81,Oscar Piastri PIA,McLaren Mercedes,70.0,+65.101s,0,2023,8,2023-08
+12,10,Pierre Gasly GAS,Alpine Renault,70.0,+65.249s,0,2023,8,2023-08
+13,4,Lando Norris NOR,McLaren Mercedes,70.0,+68.363s,0,2023,8,2023-08
+14,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,70.0,+73.423s,0,2023,8,2023-08
+15,27,Nico Hulkenberg HUL,Haas Ferrari,69.0,+1 lap,0,2023,8,2023-08
+16,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,69.0,+1 lap,0,2023,8,2023-08
+17,20,Kevin Magnussen MAG,Haas Ferrari,69.0,+1 lap,0,2023,8,2023-08
+18,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,69.0,+1 lap,0,2023,8,2023-08
+NC,63,George Russell RUS,Mercedes,53.0,DNF,0,2023,8,2023-08
+NC,2,Logan Sargeant SAR,Williams Mercedes,6.0,DNF,0,2023,8,2023-08
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,71.0,1:25:33.607,26,2023,9,2023-09
+2,16,Charles Leclerc LEC,Ferrari,71.0,+5.155s,18,2023,9,2023-09
+3,11,Sergio Perez PER,Red Bull Racing Honda RBPT,71.0,+17.188s,15,2023,9,2023-09
+4,4,Lando Norris NOR,McLaren Mercedes,71.0,+26.327s,12,2023,9,2023-09
+5,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,71.0,+30.317s,10,2023,9,2023-09
+6,55,Carlos Sainz SAI,Ferrari,71.0,+31.377s,8,2023,9,2023-09
+7,63,George Russell RUS,Mercedes,71.0,+48.403s,6,2023,9,2023-09
+8,44,Lewis Hamilton HAM,Mercedes,71.0,+49.196s,4,2023,9,2023-09
+9,18,Lance Stroll STR,Aston Martin Aramco Mercedes,71.0,+59.043s,2,2023,9,2023-09
+10,10,Pierre Gasly GAS,Alpine Renault,71.0,+67.667s,1,2023,9,2023-09
+11,23,Alexander Albon ALB,Williams Mercedes,71.0,+79.767s,0,2023,9,2023-09
+12,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,70.0,+1 lap,0,2023,9,2023-09
+13,2,Logan Sargeant SAR,Williams Mercedes,70.0,+1 lap,0,2023,9,2023-09
+14,31,Esteban Ocon OCO,Alpine Renault,70.0,+1 lap,0,2023,9,2023-09
+15,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,70.0,+1 lap,0,2023,9,2023-09
+16,81,Oscar Piastri PIA,McLaren Mercedes,70.0,+1 lap,0,2023,9,2023-09
+17,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,70.0,+1 lap,0,2023,9,2023-09
+18,20,Kevin Magnussen MAG,Haas Ferrari,70.0,+1 lap,0,2023,9,2023-09
+19,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,70.0,+1 lap,0,2023,9,2023-09
+NC,27,Nico Hulkenberg HUL,Haas Ferrari,12.0,DNF,0,2023,9,2023-09
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,52.0,1:25:16.938,26,2023,10,2023-10
+2,4,Lando Norris NOR,McLaren Mercedes,52.0,+3.798s,18,2023,10,2023-10
+3,44,Lewis Hamilton HAM,Mercedes,52.0,+6.783s,15,2023,10,2023-10
+4,81,Oscar Piastri PIA,McLaren Mercedes,52.0,+7.776s,12,2023,10,2023-10
+5,63,George Russell RUS,Mercedes,52.0,+11.206s,10,2023,10,2023-10
+6,11,Sergio Perez PER,Red Bull Racing Honda RBPT,52.0,+12.882s,8,2023,10,2023-10
+7,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,52.0,+17.193s,6,2023,10,2023-10
+8,23,Alexander Albon ALB,Williams Mercedes,52.0,+17.878s,4,2023,10,2023-10
+9,16,Charles Leclerc LEC,Ferrari,52.0,+18.689s,2,2023,10,2023-10
+10,55,Carlos Sainz SAI,Ferrari,52.0,+19.448s,1,2023,10,2023-10
+11,2,Logan Sargeant SAR,Williams Mercedes,52.0,+23.632s,0,2023,10,2023-10
+12,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,52.0,+25.830s,0,2023,10,2023-10
+13,27,Nico Hulkenberg HUL,Haas Ferrari,52.0,+26.663s,0,2023,10,2023-10
+14,18,Lance Stroll STR,Aston Martin Aramco Mercedes,52.0,+27.483s,0,2023,10,2023-10
+15,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,52.0,+29.820s,0,2023,10,2023-10
+16,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,52.0,+31.225s,0,2023,10,2023-10
+17,21,Nyck De Vries DEV,AlphaTauri Honda RBPT,52.0,+33.128s,0,2023,10,2023-10
+18,10,Pierre Gasly GAS,Alpine Renault,46.0,DNF,0,2023,10,2023-10
+NC,20,Kevin Magnussen MAG,Haas Ferrari,31.0,DNF,0,2023,10,2023-10
+NC,31,Esteban Ocon OCO,Alpine Renault,9.0,DNF,0,2023,10,2023-10
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,70.0,1:38:08.634,26,2023,11,2023-11
+2,4,Lando Norris NOR,McLaren Mercedes,70.0,+33.731s,18,2023,11,2023-11
+3,11,Sergio Perez PER,Red Bull Racing Honda RBPT,70.0,+37.603s,15,2023,11,2023-11
+4,44,Lewis Hamilton HAM,Mercedes,70.0,+39.134s,12,2023,11,2023-11
+5,81,Oscar Piastri PIA,McLaren Mercedes,70.0,+62.572s,10,2023,11,2023-11
+6,63,George Russell RUS,Mercedes,70.0,+65.825s,8,2023,11,2023-11
+7,16,Charles Leclerc LEC,Ferrari,70.0,+70.317s,6,2023,11,2023-11
+8,55,Carlos Sainz SAI,Ferrari,70.0,+71.073s,4,2023,11,2023-11
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,70.0,+75.709s,2,2023,11,2023-11
+10,18,Lance Stroll STR,Aston Martin Aramco Mercedes,69.0,+1 lap,1,2023,11,2023-11
+11,23,Alexander Albon ALB,Williams Mercedes,69.0,+1 lap,0,2023,11,2023-11
+12,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,69.0,+1 lap,0,2023,11,2023-11
+13,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,69.0,+1 lap,0,2023,11,2023-11
+14,27,Nico Hulkenberg HUL,Haas Ferrari,69.0,+1 lap,0,2023,11,2023-11
+15,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,69.0,+1 lap,0,2023,11,2023-11
+16,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,69.0,+1 lap,0,2023,11,2023-11
+17,20,Kevin Magnussen MAG,Haas Ferrari,69.0,+1 lap,0,2023,11,2023-11
+18,2,Logan Sargeant SAR,Williams Mercedes,67.0,DNF,0,2023,11,2023-11
+NC,31,Esteban Ocon OCO,Alpine Renault,2.0,DNF,0,2023,11,2023-11
+NC,10,Pierre Gasly GAS,Alpine Renault,1.0,DNF,0,2023,11,2023-11
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,44.0,1:22:30.450,25,2023,12,2023-12
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,44.0,+22.305s,18,2023,12,2023-12
+3,16,Charles Leclerc LEC,Ferrari,44.0,+32.259s,15,2023,12,2023-12
+4,44,Lewis Hamilton HAM,Mercedes,44.0,+49.671s,13,2023,12,2023-12
+5,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,44.0,+56.184s,10,2023,12,2023-12
+6,63,George Russell RUS,Mercedes,44.0,+63.101s,8,2023,12,2023-12
+7,4,Lando Norris NOR,McLaren Mercedes,44.0,+73.719s,6,2023,12,2023-12
+8,31,Esteban Ocon OCO,Alpine Renault,44.0,+74.719s,4,2023,12,2023-12
+9,18,Lance Stroll STR,Aston Martin Aramco Mercedes,44.0,+79.340s,2,2023,12,2023-12
+10,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,44.0,+80.221s,1,2023,12,2023-12
+11,10,Pierre Gasly GAS,Alpine Renault,44.0,+83.084s,0,2023,12,2023-12
+12,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,44.0,+85.191s,0,2023,12,2023-12
+13,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,44.0,+95.441s,0,2023,12,2023-12
+14,23,Alexander Albon ALB,Williams Mercedes,44.0,+96.184s,0,2023,12,2023-12
+15,20,Kevin Magnussen MAG,Haas Ferrari,44.0,+101.754s,0,2023,12,2023-12
+16,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,44.0,+103.071s,0,2023,12,2023-12
+17,2,Logan Sargeant SAR,Williams Mercedes,44.0,+104.476s,0,2023,12,2023-12
+18,27,Nico Hulkenberg HUL,Haas Ferrari,44.0,+110.450s,0,2023,12,2023-12
+NC,55,Carlos Sainz SAI,Ferrari,23.0,DNF,0,2023,12,2023-12
+NC,81,Oscar Piastri PIA,McLaren Mercedes,0.0,DNF,0,2023,12,2023-12
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,72.0,2:24:04.411,25,2023,13,2023-13
+2,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,72.0,+3.744s,19,2023,13,2023-13
+3,10,Pierre Gasly GAS,Alpine Renault,72.0,+7.058s,15,2023,13,2023-13
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,72.0,+10.068s,12,2023,13,2023-13
+5,55,Carlos Sainz SAI,Ferrari,72.0,+12.541s,10,2023,13,2023-13
+6,44,Lewis Hamilton HAM,Mercedes,72.0,+13.209s,8,2023,13,2023-13
+7,4,Lando Norris NOR,McLaren Mercedes,72.0,+13.232s,6,2023,13,2023-13
+8,23,Alexander Albon ALB,Williams Mercedes,72.0,+15.155s,4,2023,13,2023-13
+9,81,Oscar Piastri PIA,McLaren Mercedes,72.0,+16.580s,2,2023,13,2023-13
+10,31,Esteban Ocon OCO,Alpine Renault,72.0,+18.346s,1,2023,13,2023-13
+11,18,Lance Stroll STR,Aston Martin Aramco Mercedes,72.0,+20.087s,0,2023,13,2023-13
+12,27,Nico Hulkenberg HUL,Haas Ferrari,72.0,+20.840s,0,2023,13,2023-13
+13,40,Liam Lawson LAW,AlphaTauri Honda RBPT,72.0,+26.147s,0,2023,13,2023-13
+14,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,72.0,+27.388s,0,2023,13,2023-13
+15,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,72.0,+29.893s,0,2023,13,2023-13
+16,20,Kevin Magnussen MAG,Haas Ferrari,72.0,+31.410s,0,2023,13,2023-13
+17,63,George Russell RUS,Mercedes,72.0,+55.754s,0,2023,13,2023-13
+NC,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,62.0,DNF,0,2023,13,2023-13
+NC,16,Charles Leclerc LEC,Ferrari,41.0,DNF,0,2023,13,2023-13
+NC,2,Logan Sargeant SAR,Williams Mercedes,14.0,DNF,0,2023,13,2023-13
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,51.0,1:13:41.143,25,2023,14,2023-14
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,51.0,+6.064s,18,2023,14,2023-14
+3,55,Carlos Sainz SAI,Ferrari,51.0,+11.193s,15,2023,14,2023-14
+4,16,Charles Leclerc LEC,Ferrari,51.0,+11.377s,12,2023,14,2023-14
+5,63,George Russell RUS,Mercedes,51.0,+23.028s,10,2023,14,2023-14
+6,44,Lewis Hamilton HAM,Mercedes,51.0,+42.679s,8,2023,14,2023-14
+7,23,Alexander Albon ALB,Williams Mercedes,51.0,+45.106s,6,2023,14,2023-14
+8,4,Lando Norris NOR,McLaren Mercedes,51.0,+45.449s,4,2023,14,2023-14
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,51.0,+46.294s,2,2023,14,2023-14
+10,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,51.0,+64.056s,1,2023,14,2023-14
+11,40,Liam Lawson LAW,AlphaTauri Honda RBPT,51.0,+70.638s,0,2023,14,2023-14
+12,81,Oscar Piastri PIA,McLaren Mercedes,51.0,+73.074s,0,2023,14,2023-14
+13,2,Logan Sargeant SAR,Williams Mercedes,51.0,+78.557s,0,2023,14,2023-14
+14,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,51.0,+80.164s,0,2023,14,2023-14
+15,10,Pierre Gasly GAS,Alpine Renault,51.0,+82.510s,0,2023,14,2023-14
+16,18,Lance Stroll STR,Aston Martin Aramco Mercedes,51.0,+87.266s,0,2023,14,2023-14
+17,27,Nico Hulkenberg HUL,Haas Ferrari,50.0,+1 lap,0,2023,14,2023-14
+18,20,Kevin Magnussen MAG,Haas Ferrari,50.0,+1 lap,0,2023,14,2023-14
+NC,31,Esteban Ocon OCO,Alpine Renault,39.0,DNF,0,2023,14,2023-14
+NC,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,0.0,DNS,0,2023,14,2023-14
+1,55,Carlos Sainz SAI,Ferrari,62.0,1:46:37.418,25,2023,15,2023-15
+2,4,Lando Norris NOR,McLaren Mercedes,62.0,+0.812s,18,2023,15,2023-15
+3,44,Lewis Hamilton HAM,Mercedes,62.0,+1.269s,16,2023,15,2023-15
+4,16,Charles Leclerc LEC,Ferrari,62.0,+21.177s,12,2023,15,2023-15
+5,1,Max Verstappen VER,Red Bull Racing Honda RBPT,62.0,+21.441s,10,2023,15,2023-15
+6,10,Pierre Gasly GAS,Alpine Renault,62.0,+38.441s,8,2023,15,2023-15
+7,81,Oscar Piastri PIA,McLaren Mercedes,62.0,+41.479s,6,2023,15,2023-15
+8,11,Sergio Perez PER,Red Bull Racing Honda RBPT,62.0,+59.534s,4,2023,15,2023-15
+9,40,Liam Lawson LAW,AlphaTauri Honda RBPT,62.0,+65.918s,2,2023,15,2023-15
+10,20,Kevin Magnussen MAG,Haas Ferrari,62.0,+72.116s,1,2023,15,2023-15
+11,23,Alexander Albon ALB,Williams Mercedes,62.0,+73.417s,0,2023,15,2023-15
+12,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,62.0,+83.649s,0,2023,15,2023-15
+13,27,Nico Hulkenberg HUL,Haas Ferrari,62.0,+86.201s,0,2023,15,2023-15
+14,2,Logan Sargeant SAR,Williams Mercedes,62.0,+86.889s,0,2023,15,2023-15
+15,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,62.0,+87.603s,0,2023,15,2023-15
+16,63,George Russell RUS,Mercedes,61.0,DNF,0,2023,15,2023-15
+NC,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,51.0,DNF,0,2023,15,2023-15
+NC,31,Esteban Ocon OCO,Alpine Renault,42.0,DNF,0,2023,15,2023-15
+NC,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,0.0,DNF,0,2023,15,2023-15
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,53.0,1:30:58.421,26,2023,16,2023-16
+2,4,Lando Norris NOR,McLaren Mercedes,53.0,+19.387s,18,2023,16,2023-16
+3,81,Oscar Piastri PIA,McLaren Mercedes,53.0,+36.494s,15,2023,16,2023-16
+4,16,Charles Leclerc LEC,Ferrari,53.0,+43.998s,12,2023,16,2023-16
+5,44,Lewis Hamilton HAM,Mercedes,53.0,+49.376s,10,2023,16,2023-16
+6,55,Carlos Sainz SAI,Ferrari,53.0,+50.221s,8,2023,16,2023-16
+7,63,George Russell RUS,Mercedes,53.0,+57.659s,6,2023,16,2023-16
+8,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,53.0,+74.725s,4,2023,16,2023-16
+9,31,Esteban Ocon OCO,Alpine Renault,53.0,+79.678s,2,2023,16,2023-16
+10,10,Pierre Gasly GAS,Alpine Renault,53.0,+83.155s,1,2023,16,2023-16
+11,40,Liam Lawson LAW,AlphaTauri Honda RBPT,52.0,+1 lap,0,2023,16,2023-16
+12,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,52.0,+1 lap,0,2023,16,2023-16
+13,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,52.0,+1 lap,0,2023,16,2023-16
+14,27,Nico Hulkenberg HUL,Haas Ferrari,52.0,+1 lap,0,2023,16,2023-16
+15,20,Kevin Magnussen MAG,Haas Ferrari,52.0,+1 lap,0,2023,16,2023-16
+NC,23,Alexander Albon ALB,Williams Mercedes,26.0,DNF,0,2023,16,2023-16
+NC,2,Logan Sargeant SAR,Williams Mercedes,22.0,DNF,0,2023,16,2023-16
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,20.0,DNF,0,2023,16,2023-16
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,15.0,DNF,0,2023,16,2023-16
+NC,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,7.0,DNF,0,2023,16,2023-16
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,1:27:39.168,26,2023,17,2023-17
+2,81,Oscar Piastri PIA,McLaren Mercedes,57.0,+4.833s,18,2023,17,2023-17
+3,4,Lando Norris NOR,McLaren Mercedes,57.0,+5.969s,15,2023,17,2023-17
+4,63,George Russell RUS,Mercedes,57.0,+34.119s,12,2023,17,2023-17
+5,16,Charles Leclerc LEC,Ferrari,57.0,+38.976s,10,2023,17,2023-17
+6,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+49.032s,8,2023,17,2023-17
+7,31,Esteban Ocon OCO,Alpine Renault,57.0,+62.390s,6,2023,17,2023-17
+8,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,57.0,+66.563s,4,2023,17,2023-17
+9,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,57.0,+76.127s,2,2023,17,2023-17
+10,11,Sergio Perez PER,Red Bull Racing Honda RBPT,57.0,+80.181s,1,2023,17,2023-17
+11,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+81.652s,0,2023,17,2023-17
+12,10,Pierre Gasly GAS,Alpine Renault,57.0,+82.300s,0,2023,17,2023-17
+13,23,Alexander Albon ALB,Williams Mercedes,57.0,+91.014s,0,2023,17,2023-17
+14,20,Kevin Magnussen MAG,Haas Ferrari,56.0,+1 lap,0,2023,17,2023-17
+15,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,56.0,+1 lap,0,2023,17,2023-17
+16,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+1 lap,0,2023,17,2023-17
+17,40,Liam Lawson LAW,AlphaTauri Honda RBPT,56.0,+1 lap,0,2023,17,2023-17
+NC,2,Logan Sargeant SAR,Williams Mercedes,40.0,DNF,0,2023,17,2023-17
+NC,44,Lewis Hamilton HAM,Mercedes,0.0,DNF,0,2023,17,2023-17
+NC,55,Carlos Sainz SAI,Ferrari,0.0,DNS,0,2023,17,2023-17
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,56.0,1:35:21.362,25,2023,18,2023-18
+DQ,44,Lewis Hamilton HAM,Mercedes,56.0,+2.225s,0,2023,18,2023-18
+2,4,Lando Norris NOR,McLaren Mercedes,56.0,+10.730s,18,2023,18,2023-18
+3,55,Carlos Sainz SAI,Ferrari,56.0,+15.134s,15,2023,18,2023-18
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,56.0,+18.460s,12,2023,18,2023-18
+DQ,16,Charles Leclerc LEC,Ferrari,56.0,+24.662s,0,2023,18,2023-18
+5,63,George Russell RUS,Mercedes,56.0,+24.999s,10,2023,18,2023-18
+6,10,Pierre Gasly GAS,Alpine Renault,56.0,+47.996s,8,2023,18,2023-18
+7,18,Lance Stroll STR,Aston Martin Aramco Mercedes,56.0,+48.696s,6,2023,18,2023-18
+8,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,56.0,+74.385s,5,2023,18,2023-18
+9,23,Alexander Albon ALB,Williams Mercedes,56.0,+86.714s,2,2023,18,2023-18
+10,2,Logan Sargeant SAR,Williams Mercedes,56.0,+87.998s,1,2023,18,2023-18
+11,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+89.904s,0,2023,18,2023-18
+12,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,56.0,+98.601s,0,2023,18,2023-18
+13,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,55.0,+1 lap,0,2023,18,2023-18
+14,20,Kevin Magnussen MAG,Haas Ferrari,55.0,+1 lap,0,2023,18,2023-18
+15,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,55.0,+1 lap,0,2023,18,2023-18
+NC,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,49.0,DNF,0,2023,18,2023-18
+NC,81,Oscar Piastri PIA,McLaren Mercedes,10.0,DNF,0,2023,18,2023-18
+NC,31,Esteban Ocon OCO,Alpine Renault,6.0,DNF,0,2023,18,2023-18
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,71.0,2:02:30.814,25,2023,19,2023-19
+2,44,Lewis Hamilton HAM,Mercedes,71.0,+13.875s,19,2023,19,2023-19
+3,16,Charles Leclerc LEC,Ferrari,71.0,+23.124s,15,2023,19,2023-19
+4,55,Carlos Sainz SAI,Ferrari,71.0,+27.154s,12,2023,19,2023-19
+5,4,Lando Norris NOR,McLaren Mercedes,71.0,+33.266s,10,2023,19,2023-19
+6,63,George Russell RUS,Mercedes,71.0,+41.020s,8,2023,19,2023-19
+7,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,71.0,+41.570s,6,2023,19,2023-19
+8,81,Oscar Piastri PIA,McLaren Mercedes,71.0,+43.104s,4,2023,19,2023-19
+9,23,Alexander Albon ALB,Williams Mercedes,71.0,+48.573s,2,2023,19,2023-19
+10,31,Esteban Ocon OCO,Alpine Renault,71.0,+62.879s,1,2023,19,2023-19
+11,10,Pierre Gasly GAS,Alpine Renault,71.0,+66.208s,0,2023,19,2023-19
+12,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,71.0,+78.982s,0,2023,19,2023-19
+13,27,Nico Hulkenberg HUL,Haas Ferrari,71.0,+80.309s,0,2023,19,2023-19
+14,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,71.0,+81.676s,0,2023,19,2023-19
+15,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,71.0,+85.597s,0,2023,19,2023-19
+16,2,Logan Sargeant SAR,Williams Mercedes,70.0,DNF,0,2023,19,2023-19
+17,18,Lance Stroll STR,Aston Martin Aramco Mercedes,66.0,DNF,0,2023,19,2023-19
+NC,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,47.0,DNF,0,2023,19,2023-19
+NC,20,Kevin Magnussen MAG,Haas Ferrari,31.0,DNF,0,2023,19,2023-19
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,1.0,DNF,0,2023,19,2023-19
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,71.0,1:56:48.894,25,2023,20,2023-20
+2,4,Lando Norris NOR,McLaren Mercedes,71.0,+8.277s,19,2023,20,2023-20
+3,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,71.0,+34.155s,15,2023,20,2023-20
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,71.0,+34.208s,12,2023,20,2023-20
+5,18,Lance Stroll STR,Aston Martin Aramco Mercedes,71.0,+40.845s,10,2023,20,2023-20
+6,55,Carlos Sainz SAI,Ferrari,71.0,+50.188s,8,2023,20,2023-20
+7,10,Pierre Gasly GAS,Alpine Renault,71.0,+56.093s,6,2023,20,2023-20
+8,44,Lewis Hamilton HAM,Mercedes,71.0,+62.859s,4,2023,20,2023-20
+9,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,71.0,+69.880s,2,2023,20,2023-20
+10,31,Esteban Ocon OCO,Alpine Renault,70.0,+1 lap,1,2023,20,2023-20
+11,2,Logan Sargeant SAR,Williams Mercedes,70.0,+1 lap,0,2023,20,2023-20
+12,27,Nico Hulkenberg HUL,Haas Ferrari,70.0,+1 lap,0,2023,20,2023-20
+13,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,70.0,+1 lap,0,2023,20,2023-20
+14,81,Oscar Piastri PIA,McLaren Mercedes,69.0,+2 laps,0,2023,20,2023-20
+NC,63,George Russell RUS,Mercedes,57.0,DNF,0,2023,20,2023-20
+NC,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,39.0,DNF,0,2023,20,2023-20
+NC,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,22.0,DNF,0,2023,20,2023-20
+NC,20,Kevin Magnussen MAG,Haas Ferrari,0.0,DNF,0,2023,20,2023-20
+NC,23,Alexander Albon ALB,Williams Mercedes,0.0,DNF,0,2023,20,2023-20
+NC,16,Charles Leclerc LEC,Ferrari,0.0,DNS,0,2023,20,2023-20
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,50.0,1:29:08.289,25,2023,21,2023-21
+2,16,Charles Leclerc LEC,Ferrari,50.0,+2.070s,18,2023,21,2023-21
+3,11,Sergio Perez PER,Red Bull Racing Honda RBPT,50.0,+2.241s,15,2023,21,2023-21
+4,31,Esteban Ocon OCO,Alpine Renault,50.0,+18.665s,12,2023,21,2023-21
+5,18,Lance Stroll STR,Aston Martin Aramco Mercedes,50.0,+20.067s,10,2023,21,2023-21
+6,55,Carlos Sainz SAI,Ferrari,50.0,+20.834s,8,2023,21,2023-21
+7,44,Lewis Hamilton HAM,Mercedes,50.0,+21.755s,6,2023,21,2023-21
+8,63,George Russell RUS,Mercedes,50.0,+23.091s,4,2023,21,2023-21
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,50.0,+25.964s,2,2023,21,2023-21
+10,81,Oscar Piastri PIA,McLaren Mercedes,50.0,+29.496s,2,2023,21,2023-21
+11,10,Pierre Gasly GAS,Alpine Renault,50.0,+34.270s,0,2023,21,2023-21
+12,23,Alexander Albon ALB,Williams Mercedes,50.0,+43.398s,0,2023,21,2023-21
+13,20,Kevin Magnussen MAG,Haas Ferrari,50.0,+44.825s,0,2023,21,2023-21
+14,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,50.0,+48.525s,0,2023,21,2023-21
+15,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,50.0,+50.162s,0,2023,21,2023-21
+16,2,Logan Sargeant SAR,Williams Mercedes,50.0,+50.882s,0,2023,21,2023-21
+17,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,50.0,+85.350s,0,2023,21,2023-21
+18,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,46.0,DNF,0,2023,21,2023-21
+19,27,Nico Hulkenberg HUL,Haas Ferrari,45.0,DNF,0,2023,21,2023-21
+NC,4,Lando Norris NOR,McLaren Mercedes,2.0,DNF,0,2023,21,2023-21
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,58.0,1:27:02.624,26,2023,22,2023-22
+2,16,Charles Leclerc LEC,Ferrari,58.0,+17.993s,18,2023,22,2023-22
+3,63,George Russell RUS,Mercedes,58.0,+20.328s,15,2023,22,2023-22
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,58.0,+21.453s,12,2023,22,2023-22
+5,4,Lando Norris NOR,McLaren Mercedes,58.0,+24.284s,10,2023,22,2023-22
+6,81,Oscar Piastri PIA,McLaren Mercedes,58.0,+31.487s,8,2023,22,2023-22
+7,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,58.0,+39.512s,6,2023,22,2023-22
+8,22,Yuki Tsunoda TSU,AlphaTauri Honda RBPT,58.0,+43.088s,4,2023,22,2023-22
+9,44,Lewis Hamilton HAM,Mercedes,58.0,+44.424s,2,2023,22,2023-22
+10,18,Lance Stroll STR,Aston Martin Aramco Mercedes,58.0,+55.632s,1,2023,22,2023-22
+11,3,Daniel Ricciardo RIC,AlphaTauri Honda RBPT,58.0,+56.229s,0,2023,22,2023-22
+12,31,Esteban Ocon OCO,Alpine Renault,58.0,+66.373s,0,2023,22,2023-22
+13,10,Pierre Gasly GAS,Alpine Renault,58.0,+70.360s,0,2023,22,2023-22
+14,23,Alexander Albon ALB,Williams Mercedes,58.0,+73.184s,0,2023,22,2023-22
+15,27,Nico Hulkenberg HUL,Haas Ferrari,58.0,+83.696s,0,2023,22,2023-22
+16,2,Logan Sargeant SAR,Williams Mercedes,58.0,+87.791s,0,2023,22,2023-22
+17,24,Zhou Guanyu ZHO,Alfa Romeo Ferrari,58.0,+89.422s,0,2023,22,2023-22
+18,55,Carlos Sainz SAI,Ferrari,57.0,DNF,0,2023,22,2023-22
+19,77,Valtteri Bottas BOT,Alfa Romeo Ferrari,57.0,+1 lap,0,2023,22,2023-22
+20,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+1 lap,0,2023,22,2023-22
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,1:31:44.742,26,2024,1,2024-01
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,57.0,+22.457s,18,2024,1,2024-01
+3,55,Carlos Sainz SAI,Ferrari,57.0,+25.110s,15,2024,1,2024-01
+4,16,Charles Leclerc LEC,Ferrari,57.0,+39.669s,12,2024,1,2024-01
+5,63,George Russell RUS,Mercedes,57.0,+46.788s,10,2024,1,2024-01
+6,4,Lando Norris NOR,McLaren Mercedes,57.0,+48.458s,8,2024,1,2024-01
+7,44,Lewis Hamilton HAM,Mercedes,57.0,+50.324s,6,2024,1,2024-01
+8,81,Oscar Piastri PIA,McLaren Mercedes,57.0,+56.082s,4,2024,1,2024-01
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+74.887s,2,2024,1,2024-01
+10,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+93.216s,1,2024,1,2024-01
+11,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,56.0,+1 lap,0,2024,1,2024-01
+12,20,Kevin Magnussen MAG,Haas Ferrari,56.0,+1 lap,0,2024,1,2024-01
+13,3,Daniel Ricciardo RIC,RB Honda RBPT,56.0,+1 lap,0,2024,1,2024-01
+14,22,Yuki Tsunoda TSU,RB Honda RBPT,56.0,+1 lap,0,2024,1,2024-01
+15,23,Alexander Albon ALB,Williams Mercedes,56.0,+1 lap,0,2024,1,2024-01
+16,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+1 lap,0,2024,1,2024-01
+17,31,Esteban Ocon OCO,Alpine Renault,56.0,+1 lap,0,2024,1,2024-01
+18,10,Pierre Gasly GAS,Alpine Renault,56.0,+1 lap,0,2024,1,2024-01
+19,77,Valtteri Bottas BOT,Kick Sauber Ferrari,56.0,+1 lap,0,2024,1,2024-01
+20,2,Logan Sargeant SAR,Williams Mercedes,55.0,+2 laps,0,2024,1,2024-01
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,50.0,1:20:43.273,25,2024,2,2024-02
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,50.0,+13.643s,18,2024,2,2024-02
+3,16,Charles Leclerc LEC,Ferrari,50.0,+18.639s,16,2024,2,2024-02
+4,81,Oscar Piastri PIA,McLaren Mercedes,50.0,+32.007s,12,2024,2,2024-02
+5,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,50.0,+35.759s,10,2024,2,2024-02
+6,63,George Russell RUS,Mercedes,50.0,+39.936s,8,2024,2,2024-02
+7,38,Oliver Bearman BEA,Ferrari,50.0,+42.679s,6,2024,2,2024-02
+8,4,Lando Norris NOR,McLaren Mercedes,50.0,+45.708s,4,2024,2,2024-02
+9,44,Lewis Hamilton HAM,Mercedes,50.0,+47.391s,2,2024,2,2024-02
+10,27,Nico Hulkenberg HUL,Haas Ferrari,50.0,+76.996s,1,2024,2,2024-02
+11,23,Alexander Albon ALB,Williams Mercedes,50.0,+88.354s,0,2024,2,2024-02
+12,20,Kevin Magnussen MAG,Haas Ferrari,50.0,+105.737s,0,2024,2,2024-02
+13,31,Esteban Ocon OCO,Alpine Renault,49.0,+1 lap,0,2024,2,2024-02
+14,2,Logan Sargeant SAR,Williams Mercedes,49.0,+1 lap,0,2024,2,2024-02
+15,22,Yuki Tsunoda TSU,RB Honda RBPT,49.0,+1 lap,0,2024,2,2024-02
+16,3,Daniel Ricciardo RIC,RB Honda RBPT,49.0,+1 lap,0,2024,2,2024-02
+17,77,Valtteri Bottas BOT,Kick Sauber Ferrari,49.0,+1 lap,0,2024,2,2024-02
+18,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,49.0,+1 lap,0,2024,2,2024-02
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,5.0,DNF,0,2024,2,2024-02
+NC,10,Pierre Gasly GAS,Alpine Renault,1.0,DNF,0,2024,2,2024-02
+1,55,Carlos Sainz SAI,Ferrari,58.0,1:20:26.843,25,2024,3,2024-03
+2,16,Charles Leclerc LEC,Ferrari,58.0,+2.366s,19,2024,3,2024-03
+3,4,Lando Norris NOR,McLaren Mercedes,58.0,+5.904s,15,2024,3,2024-03
+4,81,Oscar Piastri PIA,McLaren Mercedes,58.0,+35.770s,12,2024,3,2024-03
+5,11,Sergio Perez PER,Red Bull Racing Honda RBPT,58.0,+56.309s,10,2024,3,2024-03
+6,18,Lance Stroll STR,Aston Martin Aramco Mercedes,58.0,+93.222s,8,2024,3,2024-03
+7,22,Yuki Tsunoda TSU,RB Honda RBPT,58.0,+95.601s,6,2024,3,2024-03
+8,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,58.0,+100.992s,4,2024,3,2024-03
+9,27,Nico Hulkenberg HUL,Haas Ferrari,58.0,+104.553s,2,2024,3,2024-03
+10,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+1 lap,1,2024,3,2024-03
+11,23,Alexander Albon ALB,Williams Mercedes,57.0,+1 lap,0,2024,3,2024-03
+12,3,Daniel Ricciardo RIC,RB Honda RBPT,57.0,+1 lap,0,2024,3,2024-03
+13,10,Pierre Gasly GAS,Alpine Renault,57.0,+1 lap,0,2024,3,2024-03
+14,77,Valtteri Bottas BOT,Kick Sauber Ferrari,57.0,+1 lap,0,2024,3,2024-03
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,57.0,+1 lap,0,2024,3,2024-03
+16,31,Esteban Ocon OCO,Alpine Renault,57.0,+1 lap,0,2024,3,2024-03
+17,63,George Russell RUS,Mercedes,56.0,DNF,0,2024,3,2024-03
+NC,44,Lewis Hamilton HAM,Mercedes,15.0,DNF,0,2024,3,2024-03
+NC,1,Max Verstappen VER,Red Bull Racing Honda RBPT,3.0,DNF,0,2024,3,2024-03
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,53.0,1:54:23.566,26,2024,4,2024-04
+2,11,Sergio Perez PER,Red Bull Racing Honda RBPT,53.0,+12.535s,18,2024,4,2024-04
+3,55,Carlos Sainz SAI,Ferrari,53.0,+20.866s,15,2024,4,2024-04
+4,16,Charles Leclerc LEC,Ferrari,53.0,+26.522s,12,2024,4,2024-04
+5,4,Lando Norris NOR,McLaren Mercedes,53.0,+29.700s,10,2024,4,2024-04
+6,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,53.0,+44.272s,8,2024,4,2024-04
+7,63,George Russell RUS,Mercedes,53.0,+45.951s,6,2024,4,2024-04
+8,81,Oscar Piastri PIA,McLaren Mercedes,53.0,+47.525s,4,2024,4,2024-04
+9,44,Lewis Hamilton HAM,Mercedes,53.0,+48.626s,2,2024,4,2024-04
+10,22,Yuki Tsunoda TSU,RB Honda RBPT,52.0,+1 lap,1,2024,4,2024-04
+11,27,Nico Hulkenberg HUL,Haas Ferrari,52.0,+1 lap,0,2024,4,2024-04
+12,18,Lance Stroll STR,Aston Martin Aramco Mercedes,52.0,+1 lap,0,2024,4,2024-04
+13,20,Kevin Magnussen MAG,Haas Ferrari,52.0,+1 lap,0,2024,4,2024-04
+14,77,Valtteri Bottas BOT,Kick Sauber Ferrari,52.0,+1 lap,0,2024,4,2024-04
+15,31,Esteban Ocon OCO,Alpine Renault,52.0,+1 lap,0,2024,4,2024-04
+16,10,Pierre Gasly GAS,Alpine Renault,52.0,+1 lap,0,2024,4,2024-04
+17,2,Logan Sargeant SAR,Williams Mercedes,52.0,+1 lap,0,2024,4,2024-04
+NC,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,12.0,DNF,0,2024,4,2024-04
+NC,3,Daniel Ricciardo RIC,RB Honda RBPT,0.0,DNF,0,2024,4,2024-04
+NC,23,Alexander Albon ALB,Williams Mercedes,0.0,DNF,0,2024,4,2024-04
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,56.0,1:40:52.554,25,2024,5,2024-05
+2,4,Lando Norris NOR,McLaren Mercedes,56.0,+13.773s,18,2024,5,2024-05
+3,11,Sergio Perez PER,Red Bull Racing Honda RBPT,56.0,+19.160s,15,2024,5,2024-05
+4,16,Charles Leclerc LEC,Ferrari,56.0,+23.623s,12,2024,5,2024-05
+5,55,Carlos Sainz SAI,Ferrari,56.0,+33.983s,10,2024,5,2024-05
+6,63,George Russell RUS,Mercedes,56.0,+38.724s,8,2024,5,2024-05
+7,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,56.0,+43.414s,7,2024,5,2024-05
+8,81,Oscar Piastri PIA,McLaren Mercedes,56.0,+56.198s,4,2024,5,2024-05
+9,44,Lewis Hamilton HAM,Mercedes,56.0,+57.986s,2,2024,5,2024-05
+10,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+60.476s,1,2024,5,2024-05
+11,31,Esteban Ocon OCO,Alpine Renault,56.0,+62.812s,0,2024,5,2024-05
+12,23,Alexander Albon ALB,Williams Mercedes,56.0,+65.506s,0,2024,5,2024-05
+13,10,Pierre Gasly GAS,Alpine Renault,56.0,+69.223s,0,2024,5,2024-05
+14,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,56.0,+71.689s,0,2024,5,2024-05
+15,18,Lance Stroll STR,Aston Martin Aramco Mercedes,56.0,+82.786s,0,2024,5,2024-05
+16,20,Kevin Magnussen MAG,Haas Ferrari,56.0,+87.533s,0,2024,5,2024-05
+17,2,Logan Sargeant SAR,Williams Mercedes,56.0,+95.110s,0,2024,5,2024-05
+NC,3,Daniel Ricciardo RIC,RB Honda RBPT,33.0,DNF,0,2024,5,2024-05
+NC,22,Yuki Tsunoda TSU,RB Honda RBPT,26.0,DNF,0,2024,5,2024-05
+NC,77,Valtteri Bottas BOT,Kick Sauber Ferrari,19.0,DNF,0,2024,5,2024-05
+1,4,Lando Norris NOR,McLaren Mercedes,57.0,1:30:49.876,25,2024,6,2024-06
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,+7.612s,18,2024,6,2024-06
+3,16,Charles Leclerc LEC,Ferrari,57.0,+9.920s,15,2024,6,2024-06
+4,11,Sergio Perez PER,Red Bull Racing Honda RBPT,57.0,+14.650s,12,2024,6,2024-06
+5,55,Carlos Sainz SAI,Ferrari,57.0,+16.407s,10,2024,6,2024-06
+6,44,Lewis Hamilton HAM,Mercedes,57.0,+16.585s,8,2024,6,2024-06
+7,22,Yuki Tsunoda TSU,RB Honda RBPT,57.0,+26.185s,6,2024,6,2024-06
+8,63,George Russell RUS,Mercedes,57.0,+34.789s,4,2024,6,2024-06
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+37.107s,2,2024,6,2024-06
+10,31,Esteban Ocon OCO,Alpine Renault,57.0,+39.746s,1,2024,6,2024-06
+11,27,Nico Hulkenberg HUL,Haas Ferrari,57.0,+40.789s,0,2024,6,2024-06
+12,10,Pierre Gasly GAS,Alpine Renault,57.0,+44.958s,0,2024,6,2024-06
+13,81,Oscar Piastri PIA,McLaren Mercedes,57.0,+49.756s,0,2024,6,2024-06
+14,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,57.0,+49.979s,0,2024,6,2024-06
+15,3,Daniel Ricciardo RIC,RB Honda RBPT,57.0,+50.956s,0,2024,6,2024-06
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,57.0,+52.356s,0,2024,6,2024-06
+17,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+55.173s,0,2024,6,2024-06
+18,23,Alexander Albon ALB,Williams Mercedes,57.0,+76.091s,0,2024,6,2024-06
+19,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+84.683s,0,2024,6,2024-06
+NC,2,Logan Sargeant SAR,Williams Mercedes,27.0,DNF,0,2024,6,2024-06
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,63.0,1:25:25.252,25,2024,7,2024-07
+2,4,Lando Norris NOR,McLaren Mercedes,63.0,+0.725s,18,2024,7,2024-07
+3,16,Charles Leclerc LEC,Ferrari,63.0,+7.916s,15,2024,7,2024-07
+4,81,Oscar Piastri PIA,McLaren Mercedes,63.0,+14.132s,12,2024,7,2024-07
+5,55,Carlos Sainz SAI,Ferrari,63.0,+22.325s,10,2024,7,2024-07
+6,44,Lewis Hamilton HAM,Mercedes,63.0,+35.104s,8,2024,7,2024-07
+7,63,George Russell RUS,Mercedes,63.0,+47.154s,7,2024,7,2024-07
+8,11,Sergio Perez PER,Red Bull Racing Honda RBPT,63.0,+54.776s,4,2024,7,2024-07
+9,18,Lance Stroll STR,Aston Martin Aramco Mercedes,63.0,+79.556s,2,2024,7,2024-07
+10,22,Yuki Tsunoda TSU,RB Honda RBPT,62.0,+1 lap,1,2024,7,2024-07
+11,27,Nico Hulkenberg HUL,Haas Ferrari,62.0,+1 lap,0,2024,7,2024-07
+12,20,Kevin Magnussen MAG,Haas Ferrari,62.0,+1 lap,0,2024,7,2024-07
+13,3,Daniel Ricciardo RIC,RB Honda RBPT,62.0,+1 lap,0,2024,7,2024-07
+14,31,Esteban Ocon OCO,Alpine Renault,62.0,+1 lap,0,2024,7,2024-07
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,62.0,+1 lap,0,2024,7,2024-07
+16,10,Pierre Gasly GAS,Alpine Renault,62.0,+1 lap,0,2024,7,2024-07
+17,2,Logan Sargeant SAR,Williams Mercedes,62.0,+1 lap,0,2024,7,2024-07
+18,77,Valtteri Bottas BOT,Kick Sauber Ferrari,62.0,+1 lap,0,2024,7,2024-07
+19,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,62.0,+1 lap,0,2024,7,2024-07
+NC,23,Alexander Albon ALB,Williams Mercedes,51.0,DNF,0,2024,7,2024-07
+1,16,Charles Leclerc LEC,Ferrari,78.0,2:23:15.554,25,2024,8,2024-08
+2,81,Oscar Piastri PIA,McLaren Mercedes,78.0,+7.152s,18,2024,8,2024-08
+3,55,Carlos Sainz SAI,Ferrari,78.0,+7.585s,15,2024,8,2024-08
+4,4,Lando Norris NOR,McLaren Mercedes,78.0,+8.650s,12,2024,8,2024-08
+5,63,George Russell RUS,Mercedes,78.0,+13.309s,10,2024,8,2024-08
+6,1,Max Verstappen VER,Red Bull Racing Honda RBPT,78.0,+13.853s,8,2024,8,2024-08
+7,44,Lewis Hamilton HAM,Mercedes,78.0,+14.908s,7,2024,8,2024-08
+8,22,Yuki Tsunoda TSU,RB Honda RBPT,77.0,+1 lap,4,2024,8,2024-08
+9,23,Alexander Albon ALB,Williams Mercedes,77.0,+1 lap,2,2024,8,2024-08
+10,10,Pierre Gasly GAS,Alpine Renault,77.0,+1 lap,1,2024,8,2024-08
+11,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,76.0,+2 laps,0,2024,8,2024-08
+12,3,Daniel Ricciardo RIC,RB Honda RBPT,76.0,+2 laps,0,2024,8,2024-08
+13,77,Valtteri Bottas BOT,Kick Sauber Ferrari,76.0,+2 laps,0,2024,8,2024-08
+14,18,Lance Stroll STR,Aston Martin Aramco Mercedes,76.0,+2 laps,0,2024,8,2024-08
+15,2,Logan Sargeant SAR,Williams Mercedes,76.0,+2 laps,0,2024,8,2024-08
+16,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,76.0,+2 laps,0,2024,8,2024-08
+NC,31,Esteban Ocon OCO,Alpine Renault,0.0,DNF,0,2024,8,2024-08
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,0.0,DNF,0,2024,8,2024-08
+NC,27,Nico Hulkenberg HUL,Haas Ferrari,0.0,DNF,0,2024,8,2024-08
+NC,20,Kevin Magnussen MAG,Haas Ferrari,0.0,DNF,0,2024,8,2024-08
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,70.0,1:45:47.927,25,2024,9,2024-09
+2,4,Lando Norris NOR,McLaren Mercedes,70.0,+3.879s,18,2024,9,2024-09
+3,63,George Russell RUS,Mercedes,70.0,+4.317s,15,2024,9,2024-09
+4,44,Lewis Hamilton HAM,Mercedes,70.0,+4.915s,13,2024,9,2024-09
+5,81,Oscar Piastri PIA,McLaren Mercedes,70.0,+10.199s,10,2024,9,2024-09
+6,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,70.0,+17.510s,8,2024,9,2024-09
+7,18,Lance Stroll STR,Aston Martin Aramco Mercedes,70.0,+23.625s,6,2024,9,2024-09
+8,3,Daniel Ricciardo RIC,RB Honda RBPT,70.0,+28.672s,4,2024,9,2024-09
+9,10,Pierre Gasly GAS,Alpine Renault,70.0,+30.021s,2,2024,9,2024-09
+10,31,Esteban Ocon OCO,Alpine Renault,70.0,+30.313s,1,2024,9,2024-09
+11,27,Nico Hulkenberg HUL,Haas Ferrari,70.0,+30.824s,0,2024,9,2024-09
+12,20,Kevin Magnussen MAG,Haas Ferrari,70.0,+31.253s,0,2024,9,2024-09
+13,77,Valtteri Bottas BOT,Kick Sauber Ferrari,70.0,+40.487s,0,2024,9,2024-09
+14,22,Yuki Tsunoda TSU,RB Honda RBPT,70.0,+52.694s,0,2024,9,2024-09
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,69.0,+1 lap,0,2024,9,2024-09
+NC,55,Carlos Sainz SAI,Ferrari,52.0,DNF,0,2024,9,2024-09
+NC,23,Alexander Albon ALB,Williams Mercedes,52.0,DNF,0,2024,9,2024-09
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,51.0,DNF,0,2024,9,2024-09
+NC,16,Charles Leclerc LEC,Ferrari,40.0,DNF,0,2024,9,2024-09
+NC,2,Logan Sargeant SAR,Williams Mercedes,23.0,DNF,0,2024,9,2024-09
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,66.0,1:28:20.227,25,2024,10,2024-10
+2,4,Lando Norris NOR,McLaren Mercedes,66.0,+2.219s,19,2024,10,2024-10
+3,44,Lewis Hamilton HAM,Mercedes,66.0,+17.790s,15,2024,10,2024-10
+4,63,George Russell RUS,Mercedes,66.0,+22.320s,12,2024,10,2024-10
+5,16,Charles Leclerc LEC,Ferrari,66.0,+22.709s,10,2024,10,2024-10
+6,55,Carlos Sainz SAI,Ferrari,66.0,+31.028s,8,2024,10,2024-10
+7,81,Oscar Piastri PIA,McLaren Mercedes,66.0,+33.760s,6,2024,10,2024-10
+8,11,Sergio Perez PER,Red Bull Racing Honda RBPT,66.0,+59.524s,4,2024,10,2024-10
+9,10,Pierre Gasly GAS,Alpine Renault,66.0,+62.025s,2,2024,10,2024-10
+10,31,Esteban Ocon OCO,Alpine Renault,66.0,+71.889s,1,2024,10,2024-10
+11,27,Nico Hulkenberg HUL,Haas Ferrari,66.0,+79.215s,0,2024,10,2024-10
+12,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,65.0,+1 lap,0,2024,10,2024-10
+13,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,65.0,+1 lap,0,2024,10,2024-10
+14,18,Lance Stroll STR,Aston Martin Aramco Mercedes,65.0,+1 lap,0,2024,10,2024-10
+15,3,Daniel Ricciardo RIC,RB Honda RBPT,65.0,+1 lap,0,2024,10,2024-10
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,65.0,+1 lap,0,2024,10,2024-10
+17,20,Kevin Magnussen MAG,Haas Ferrari,65.0,+1 lap,0,2024,10,2024-10
+18,23,Alexander Albon ALB,Williams Mercedes,65.0,+1 lap,0,2024,10,2024-10
+19,22,Yuki Tsunoda TSU,RB Honda RBPT,65.0,+1 lap,0,2024,10,2024-10
+20,2,Logan Sargeant SAR,Williams Mercedes,64.0,+2 laps,0,2024,10,2024-10
+1,63,George Russell RUS,Mercedes,71.0,1:24:22.798,25,2024,11,2024-11
+2,81,Oscar Piastri PIA,McLaren Mercedes,71.0,+1.906s,18,2024,11,2024-11
+3,55,Carlos Sainz SAI,Ferrari,71.0,+4.533s,15,2024,11,2024-11
+4,44,Lewis Hamilton HAM,Mercedes,71.0,+23.142s,12,2024,11,2024-11
+5,1,Max Verstappen VER,Red Bull Racing Honda RBPT,71.0,+37.253s,10,2024,11,2024-11
+6,27,Nico Hulkenberg HUL,Haas Ferrari,71.0,+54.088s,8,2024,11,2024-11
+7,11,Sergio Perez PER,Red Bull Racing Honda RBPT,71.0,+54.672s,6,2024,11,2024-11
+8,20,Kevin Magnussen MAG,Haas Ferrari,71.0,+60.355s,4,2024,11,2024-11
+9,3,Daniel Ricciardo RIC,RB Honda RBPT,71.0,+61.169s,2,2024,11,2024-11
+10,10,Pierre Gasly GAS,Alpine Renault,71.0,+61.766s,1,2024,11,2024-11
+11,16,Charles Leclerc LEC,Ferrari,71.0,+67.056s,0,2024,11,2024-11
+12,31,Esteban Ocon OCO,Alpine Renault,71.0,+68.325s,0,2024,11,2024-11
+13,18,Lance Stroll STR,Aston Martin Aramco Mercedes,70.0,+1 lap,0,2024,11,2024-11
+14,22,Yuki Tsunoda TSU,RB Honda RBPT,70.0,+1 lap,0,2024,11,2024-11
+15,23,Alexander Albon ALB,Williams Mercedes,70.0,+1 lap,0,2024,11,2024-11
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,70.0,+1 lap,0,2024,11,2024-11
+17,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,70.0,+1 lap,0,2024,11,2024-11
+18,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,70.0,+1 lap,0,2024,11,2024-11
+19,2,Logan Sargeant SAR,Williams Mercedes,69.0,+2 laps,0,2024,11,2024-11
+20,4,Lando Norris NOR,McLaren Mercedes,64.0,+7 laps,0,2024,11,2024-11
+1,44,Lewis Hamilton HAM,Mercedes,52.0,1:22:27.059,25,2024,12,2024-12
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,52.0,+1.465s,18,2024,12,2024-12
+3,4,Lando Norris NOR,McLaren Mercedes,52.0,+7.547s,15,2024,12,2024-12
+4,81,Oscar Piastri PIA,McLaren Mercedes,52.0,+12.429s,12,2024,12,2024-12
+5,55,Carlos Sainz SAI,Ferrari,52.0,+47.318s,11,2024,12,2024-12
+6,27,Nico Hulkenberg HUL,Haas Ferrari,52.0,+55.722s,8,2024,12,2024-12
+7,18,Lance Stroll STR,Aston Martin Aramco Mercedes,52.0,+56.569s,6,2024,12,2024-12
+8,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,52.0,+63.577s,4,2024,12,2024-12
+9,23,Alexander Albon ALB,Williams Mercedes,52.0,+68.387s,2,2024,12,2024-12
+10,22,Yuki Tsunoda TSU,RB Honda RBPT,52.0,+79.303s,1,2024,12,2024-12
+11,2,Logan Sargeant SAR,Williams Mercedes,52.0,+88.960s,0,2024,12,2024-12
+12,20,Kevin Magnussen MAG,Haas Ferrari,52.0,+90.153s,0,2024,12,2024-12
+13,3,Daniel Ricciardo RIC,RB Honda RBPT,51.0,+1 lap,0,2024,12,2024-12
+14,16,Charles Leclerc LEC,Ferrari,51.0,+1 lap,0,2024,12,2024-12
+15,77,Valtteri Bottas BOT,Kick Sauber Ferrari,51.0,+1 lap,0,2024,12,2024-12
+16,31,Esteban Ocon OCO,Alpine Renault,50.0,+2 laps,0,2024,12,2024-12
+17,11,Sergio Perez PER,Red Bull Racing Honda RBPT,50.0,+2 laps,0,2024,12,2024-12
+18,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,50.0,+2 laps,0,2024,12,2024-12
+NC,63,George Russell RUS,Mercedes,33.0,DNF,0,2024,12,2024-12
+NC,10,Pierre Gasly GAS,Alpine Renault,0.0,DNS,0,2024,12,2024-12
+1,81,Oscar Piastri PIA,McLaren Mercedes,70.0,1:38:01.989,25,2024,13,2024-13
+2,4,Lando Norris NOR,McLaren Mercedes,70.0,+2.141s,18,2024,13,2024-13
+3,44,Lewis Hamilton HAM,Mercedes,70.0,+14.880s,15,2024,13,2024-13
+4,16,Charles Leclerc LEC,Ferrari,70.0,+19.686s,12,2024,13,2024-13
+5,1,Max Verstappen VER,Red Bull Racing Honda RBPT,70.0,+21.349s,10,2024,13,2024-13
+6,55,Carlos Sainz SAI,Ferrari,70.0,+23.073s,8,2024,13,2024-13
+7,11,Sergio Perez PER,Red Bull Racing Honda RBPT,70.0,+39.792s,6,2024,13,2024-13
+8,63,George Russell RUS,Mercedes,70.0,+42.368s,5,2024,13,2024-13
+9,22,Yuki Tsunoda TSU,RB Honda RBPT,70.0,+77.259s,2,2024,13,2024-13
+10,18,Lance Stroll STR,Aston Martin Aramco Mercedes,70.0,+77.976s,1,2024,13,2024-13
+11,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,70.0,+82.460s,0,2024,13,2024-13
+12,3,Daniel Ricciardo RIC,RB Honda RBPT,69.0,+1 lap,0,2024,13,2024-13
+13,27,Nico Hulkenberg HUL,Haas Ferrari,69.0,+1 lap,0,2024,13,2024-13
+14,23,Alexander Albon ALB,Williams Mercedes,69.0,+1 lap,0,2024,13,2024-13
+15,20,Kevin Magnussen MAG,Haas Ferrari,69.0,+1 lap,0,2024,13,2024-13
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,69.0,+1 lap,0,2024,13,2024-13
+17,2,Logan Sargeant SAR,Williams Mercedes,69.0,+1 lap,0,2024,13,2024-13
+18,31,Esteban Ocon OCO,Alpine Renault,69.0,+1 lap,0,2024,13,2024-13
+19,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,69.0,+1 lap,0,2024,13,2024-13
+NC,10,Pierre Gasly GAS,Alpine Renault,33.0,DNF,0,2024,13,2024-13
+DQ,63,George Russell RUS,Mercedes,44.0,1:19:57.040,0,2024,14,2024-14
+1,44,Lewis Hamilton HAM,Mercedes,44.0,+0.526s,25,2024,14,2024-14
+2,81,Oscar Piastri PIA,McLaren Mercedes,44.0,+1.173s,18,2024,14,2024-14
+3,16,Charles Leclerc LEC,Ferrari,44.0,+8.549s,15,2024,14,2024-14
+4,1,Max Verstappen VER,Red Bull Racing Honda RBPT,44.0,+9.226s,12,2024,14,2024-14
+5,4,Lando Norris NOR,McLaren Mercedes,44.0,+9.850s,10,2024,14,2024-14
+6,55,Carlos Sainz SAI,Ferrari,44.0,+19.795s,8,2024,14,2024-14
+7,11,Sergio Perez PER,Red Bull Racing Honda RBPT,44.0,+43.195s,7,2024,14,2024-14
+8,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,44.0,+49.963s,4,2024,14,2024-14
+9,31,Esteban Ocon OCO,Alpine Renault,44.0,+52.552s,2,2024,14,2024-14
+10,3,Daniel Ricciardo RIC,RB Honda RBPT,44.0,+54.926s,1,2024,14,2024-14
+11,18,Lance Stroll STR,Aston Martin Aramco Mercedes,44.0,+63.011s,0,2024,14,2024-14
+12,23,Alexander Albon ALB,Williams Mercedes,44.0,+63.651s,0,2024,14,2024-14
+13,10,Pierre Gasly GAS,Alpine Renault,44.0,+64.365s,0,2024,14,2024-14
+14,20,Kevin Magnussen MAG,Haas Ferrari,44.0,+66.631s,0,2024,14,2024-14
+15,77,Valtteri Bottas BOT,Kick Sauber Ferrari,44.0,+70.638s,0,2024,14,2024-14
+16,22,Yuki Tsunoda TSU,RB Honda RBPT,44.0,+76.737s,0,2024,14,2024-14
+17,2,Logan Sargeant SAR,Williams Mercedes,44.0,+86.057s,0,2024,14,2024-14
+18,27,Nico Hulkenberg HUL,Haas Ferrari,44.0,+88.833s,0,2024,14,2024-14
+NC,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,5.0,DNF,0,2024,14,2024-14
+1,4,Lando Norris NOR,McLaren Mercedes,72.0,1:30:45.519,26,2024,15,2024-15
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,72.0,+22.896s,18,2024,15,2024-15
+3,16,Charles Leclerc LEC,Ferrari,72.0,+25.439s,15,2024,15,2024-15
+4,81,Oscar Piastri PIA,McLaren Mercedes,72.0,+27.337s,12,2024,15,2024-15
+5,55,Carlos Sainz SAI,Ferrari,72.0,+32.137s,10,2024,15,2024-15
+6,11,Sergio Perez PER,Red Bull Racing Honda RBPT,72.0,+39.542s,8,2024,15,2024-15
+7,63,George Russell RUS,Mercedes,72.0,+44.617s,6,2024,15,2024-15
+8,44,Lewis Hamilton HAM,Mercedes,72.0,+49.599s,4,2024,15,2024-15
+9,10,Pierre Gasly GAS,Alpine Renault,71.0,+1 lap,2,2024,15,2024-15
+10,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,71.0,+1 lap,1,2024,15,2024-15
+11,27,Nico Hulkenberg HUL,Haas Ferrari,71.0,+1 lap,0,2024,15,2024-15
+12,3,Daniel Ricciardo RIC,RB Honda RBPT,71.0,+1 lap,0,2024,15,2024-15
+13,18,Lance Stroll STR,Aston Martin Aramco Mercedes,71.0,+1 lap,0,2024,15,2024-15
+14,23,Alexander Albon ALB,Williams Mercedes,71.0,+1 lap,0,2024,15,2024-15
+15,31,Esteban Ocon OCO,Alpine Renault,71.0,+1 lap,0,2024,15,2024-15
+16,2,Logan Sargeant SAR,Williams Mercedes,71.0,+1 lap,0,2024,15,2024-15
+17,22,Yuki Tsunoda TSU,RB Honda RBPT,71.0,+1 lap,0,2024,15,2024-15
+18,20,Kevin Magnussen MAG,Haas Ferrari,71.0,+1 lap,0,2024,15,2024-15
+19,77,Valtteri Bottas BOT,Kick Sauber Ferrari,70.0,+2 laps,0,2024,15,2024-15
+20,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,70.0,+2 laps,0,2024,15,2024-15
+1,16,Charles Leclerc LEC,Ferrari,53.0,1:14:40.727,25,2024,16,2024-16
+2,81,Oscar Piastri PIA,McLaren Mercedes,53.0,+2.664s,18,2024,16,2024-16
+3,4,Lando Norris NOR,McLaren Mercedes,53.0,+6.153s,16,2024,16,2024-16
+4,55,Carlos Sainz SAI,Ferrari,53.0,+15.621s,12,2024,16,2024-16
+5,44,Lewis Hamilton HAM,Mercedes,53.0,+22.820s,10,2024,16,2024-16
+6,1,Max Verstappen VER,Red Bull Racing Honda RBPT,53.0,+37.932s,8,2024,16,2024-16
+7,63,George Russell RUS,Mercedes,53.0,+39.715s,6,2024,16,2024-16
+8,11,Sergio Perez PER,Red Bull Racing Honda RBPT,53.0,+54.148s,4,2024,16,2024-16
+9,23,Alexander Albon ALB,Williams Mercedes,53.0,+67.456s,2,2024,16,2024-16
+10,20,Kevin Magnussen MAG,Haas Ferrari,53.0,+68.302s,1,2024,16,2024-16
+11,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,53.0,+68.495s,0,2024,16,2024-16
+12,43,Franco Colapinto COL,Williams Mercedes,53.0,+81.308s,0,2024,16,2024-16
+13,3,Daniel Ricciardo RIC,RB Honda RBPT,53.0,+93.452s,0,2024,16,2024-16
+14,31,Esteban Ocon OCO,Alpine Renault,52.0,+1 lap,0,2024,16,2024-16
+15,10,Pierre Gasly GAS,Alpine Renault,52.0,+1 lap,0,2024,16,2024-16
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,52.0,+1 lap,0,2024,16,2024-16
+17,27,Nico Hulkenberg HUL,Haas Ferrari,52.0,+1 lap,0,2024,16,2024-16
+18,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,52.0,+1 lap,0,2024,16,2024-16
+19,18,Lance Stroll STR,Aston Martin Aramco Mercedes,52.0,+1 lap,0,2024,16,2024-16
+NC,22,Yuki Tsunoda TSU,RB Honda RBPT,7.0,DNF,0,2024,16,2024-16
+1,81,Oscar Piastri PIA,McLaren Mercedes,51.0,1:32:58.007,25,2024,17,2024-17
+2,16,Charles Leclerc LEC,Ferrari,51.0,+10.910s,18,2024,17,2024-17
+3,63,George Russell RUS,Mercedes,51.0,+31.328s,15,2024,17,2024-17
+4,4,Lando Norris NOR,McLaren Mercedes,51.0,+36.143s,13,2024,17,2024-17
+5,1,Max Verstappen VER,Red Bull Racing Honda RBPT,51.0,+77.098s,10,2024,17,2024-17
+6,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,51.0,+85.468s,8,2024,17,2024-17
+7,23,Alexander Albon ALB,Williams Mercedes,51.0,+87.396s,6,2024,17,2024-17
+8,43,Franco Colapinto COL,Williams Mercedes,51.0,+89.541s,4,2024,17,2024-17
+9,44,Lewis Hamilton HAM,Mercedes,51.0,+92.401s,2,2024,17,2024-17
+10,50,Oliver Bearman BEA,Haas Ferrari,51.0,+93.127s,1,2024,17,2024-17
+11,27,Nico Hulkenberg HUL,Haas Ferrari,51.0,+93.465s,0,2024,17,2024-17
+12,10,Pierre Gasly GAS,Alpine Renault,51.0,+117.189s,0,2024,17,2024-17
+13,3,Daniel Ricciardo RIC,RB Honda RBPT,51.0,+146.907s,0,2024,17,2024-17
+14,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,51.0,+148.841s,0,2024,17,2024-17
+15,31,Esteban Ocon OCO,Alpine Renault,50.0,+1 lap,0,2024,17,2024-17
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,50.0,+1 lap,0,2024,17,2024-17
+17,11,Sergio Perez PER,Red Bull Racing Honda RBPT,49.0,DNF,0,2024,17,2024-17
+18,55,Carlos Sainz SAI,Ferrari,49.0,DNF,0,2024,17,2024-17
+19,18,Lance Stroll STR,Aston Martin Aramco Mercedes,45.0,DNF,0,2024,17,2024-17
+NC,22,Yuki Tsunoda TSU,RB Honda RBPT,14.0,DNF,0,2024,17,2024-17
+1,4,Lando Norris NOR,McLaren Mercedes,62.0,1:40:52.571,25,2024,18,2024-18
+2,1,Max Verstappen VER,Red Bull Racing Honda RBPT,62.0,+20.945s,18,2024,18,2024-18
+3,81,Oscar Piastri PIA,McLaren Mercedes,62.0,+41.823s,15,2024,18,2024-18
+4,63,George Russell RUS,Mercedes,62.0,+61.040s,12,2024,18,2024-18
+5,16,Charles Leclerc LEC,Ferrari,62.0,+62.430s,10,2024,18,2024-18
+6,44,Lewis Hamilton HAM,Mercedes,62.0,+85.248s,8,2024,18,2024-18
+7,55,Carlos Sainz SAI,Ferrari,62.0,+96.039s,6,2024,18,2024-18
+8,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,61.0,+1 lap,4,2024,18,2024-18
+9,27,Nico Hulkenberg HUL,Haas Ferrari,61.0,+1 lap,2,2024,18,2024-18
+10,11,Sergio Perez PER,Red Bull Racing Honda RBPT,61.0,+1 lap,1,2024,18,2024-18
+11,43,Franco Colapinto COL,Williams Mercedes,61.0,+1 lap,0,2024,18,2024-18
+12,22,Yuki Tsunoda TSU,RB Honda RBPT,61.0,+1 lap,0,2024,18,2024-18
+13,31,Esteban Ocon OCO,Alpine Renault,61.0,+1 lap,0,2024,18,2024-18
+14,18,Lance Stroll STR,Aston Martin Aramco Mercedes,61.0,+1 lap,0,2024,18,2024-18
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,61.0,+1 lap,0,2024,18,2024-18
+16,77,Valtteri Bottas BOT,Kick Sauber Ferrari,61.0,+1 lap,0,2024,18,2024-18
+17,10,Pierre Gasly GAS,Alpine Renault,61.0,+1 lap,0,2024,18,2024-18
+18,3,Daniel Ricciardo RIC,RB Honda RBPT,61.0,+1 lap,0,2024,18,2024-18
+19,20,Kevin Magnussen MAG,Haas Ferrari,57.0,DNF,0,2024,18,2024-18
+NC,23,Alexander Albon ALB,Williams Mercedes,15.0,DNF,0,2024,18,2024-18
+1,16,Charles Leclerc LEC,Ferrari,56.0,1:35:09.639,25,2024,19,2024-19
+2,55,Carlos Sainz SAI,Ferrari,56.0,+8.562s,18,2024,19,2024-19
+3,1,Max Verstappen VER,Red Bull Racing Honda RBPT,56.0,+19.412s,15,2024,19,2024-19
+4,4,Lando Norris NOR,McLaren Mercedes,56.0,+20.354s,12,2024,19,2024-19
+5,81,Oscar Piastri PIA,McLaren Mercedes,56.0,+21.921s,10,2024,19,2024-19
+6,63,George Russell RUS,Mercedes,56.0,+56.295s,8,2024,19,2024-19
+7,11,Sergio Perez PER,Red Bull Racing Honda RBPT,56.0,+59.072s,6,2024,19,2024-19
+8,27,Nico Hulkenberg HUL,Haas Ferrari,56.0,+62.957s,4,2024,19,2024-19
+9,30,Liam Lawson LAW,RB Honda RBPT,56.0,+70.563s,2,2024,19,2024-19
+10,43,Franco Colapinto COL,Williams Mercedes,56.0,+71.979s,1,2024,19,2024-19
+11,20,Kevin Magnussen MAG,Haas Ferrari,56.0,+79.782s,0,2024,19,2024-19
+12,10,Pierre Gasly GAS,Alpine Renault,56.0,+90.558s,0,2024,19,2024-19
+13,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,55.0,+1 lap,0,2024,19,2024-19
+14,22,Yuki Tsunoda TSU,RB Honda RBPT,55.0,+1 lap,0,2024,19,2024-19
+15,18,Lance Stroll STR,Aston Martin Aramco Mercedes,55.0,+1 lap,0,2024,19,2024-19
+16,23,Alexander Albon ALB,Williams Mercedes,55.0,+1 lap,0,2024,19,2024-19
+17,77,Valtteri Bottas BOT,Kick Sauber Ferrari,55.0,+1 lap,0,2024,19,2024-19
+18,31,Esteban Ocon OCO,Alpine Renault,55.0,+1 lap,0,2024,19,2024-19
+19,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,55.0,+1 lap,0,2024,19,2024-19
+NC,44,Lewis Hamilton HAM,Mercedes,1.0,DNF,0,2024,19,2024-19
+1,55,Carlos Sainz SAI,Ferrari,71.0,1:40:55.800,25,2024,20,2024-20
+2,4,Lando Norris NOR,McLaren Mercedes,71.0,+4.705s,18,2024,20,2024-20
+3,16,Charles Leclerc LEC,Ferrari,71.0,+34.387s,16,2024,20,2024-20
+4,44,Lewis Hamilton HAM,Mercedes,71.0,+44.780s,12,2024,20,2024-20
+5,63,George Russell RUS,Mercedes,71.0,+48.536s,10,2024,20,2024-20
+6,1,Max Verstappen VER,Red Bull Racing Honda RBPT,71.0,+59.558s,8,2024,20,2024-20
+7,20,Kevin Magnussen MAG,Haas Ferrari,71.0,+63.642s,6,2024,20,2024-20
+8,81,Oscar Piastri PIA,McLaren Mercedes,71.0,+64.928s,4,2024,20,2024-20
+9,27,Nico Hulkenberg HUL,Haas Ferrari,70.0,+1 lap,2,2024,20,2024-20
+10,10,Pierre Gasly GAS,Alpine Renault,70.0,+1 lap,1,2024,20,2024-20
+11,18,Lance Stroll STR,Aston Martin Aramco Mercedes,70.0,+1 lap,0,2024,20,2024-20
+12,43,Franco Colapinto COL,Williams Mercedes,70.0,+1 lap,0,2024,20,2024-20
+13,31,Esteban Ocon OCO,Alpine Renault,70.0,+1 lap,0,2024,20,2024-20
+14,77,Valtteri Bottas BOT,Kick Sauber Ferrari,70.0,+1 lap,0,2024,20,2024-20
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,70.0,+1 lap,0,2024,20,2024-20
+16,30,Liam Lawson LAW,RB Honda RBPT,70.0,+1 lap,0,2024,20,2024-20
+17,11,Sergio Perez PER,Red Bull Racing Honda RBPT,70.0,+1 lap,0,2024,20,2024-20
+NC,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,15.0,DNF,0,2024,20,2024-20
+NC,23,Alexander Albon ALB,Williams Mercedes,0.0,DNF,0,2024,20,2024-20
+NC,22,Yuki Tsunoda TSU,RB Honda RBPT,0.0,DNF,0,2024,20,2024-20
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,69.0,2:06:54.430,26,2024,21,2024-21
+2,31,Esteban Ocon OCO,Alpine Renault,69.0,+19.477s,18,2024,21,2024-21
+3,10,Pierre Gasly GAS,Alpine Renault,69.0,+22.532s,15,2024,21,2024-21
+4,63,George Russell RUS,Mercedes,69.0,+23.265s,12,2024,21,2024-21
+5,16,Charles Leclerc LEC,Ferrari,69.0,+30.177s,10,2024,21,2024-21
+6,4,Lando Norris NOR,McLaren Mercedes,69.0,+31.372s,8,2024,21,2024-21
+7,22,Yuki Tsunoda TSU,RB Honda RBPT,69.0,+42.056s,6,2024,21,2024-21
+8,81,Oscar Piastri PIA,McLaren Mercedes,69.0,+44.943s,4,2024,21,2024-21
+9,30,Liam Lawson LAW,RB Honda RBPT,69.0,+50.452s,2,2024,21,2024-21
+10,44,Lewis Hamilton HAM,Mercedes,69.0,+50.753s,1,2024,21,2024-21
+11,11,Sergio Perez PER,Red Bull Racing Honda RBPT,69.0,+51.531s,0,2024,21,2024-21
+12,50,Oliver Bearman BEA,Haas Ferrari,69.0,+57.085s,0,2024,21,2024-21
+13,77,Valtteri Bottas BOT,Kick Sauber Ferrari,69.0,+63.588s,0,2024,21,2024-21
+14,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,69.0,+78.049s,0,2024,21,2024-21
+15,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,69.0,+79.649s,0,2024,21,2024-21
+NC,55,Carlos Sainz SAI,Ferrari,38.0,DNF,0,2024,21,2024-21
+NC,43,Franco Colapinto COL,Williams Mercedes,30.0,DNF,0,2024,21,2024-21
+NC,23,Alexander Albon ALB,Williams Mercedes,0.0,DNS,0,2024,21,2024-21
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,0.0,DNS,0,2024,21,2024-21
+DQ,27,Nico Hulkenberg HUL,Haas Ferrari,,DSQ,0,2024,21,2024-21
+1,63,George Russell RUS,Mercedes,50.0,1:22:05.969,25,2024,22,2024-22
+2,44,Lewis Hamilton HAM,Mercedes,50.0,+7.313s,18,2024,22,2024-22
+3,55,Carlos Sainz SAI,Ferrari,50.0,+11.906s,15,2024,22,2024-22
+4,16,Charles Leclerc LEC,Ferrari,50.0,+14.283s,12,2024,22,2024-22
+5,1,Max Verstappen VER,Red Bull Racing Honda RBPT,50.0,+16.582s,10,2024,22,2024-22
+6,4,Lando Norris NOR,McLaren Mercedes,50.0,+43.385s,9,2024,22,2024-22
+7,81,Oscar Piastri PIA,McLaren Mercedes,50.0,+51.365s,6,2024,22,2024-22
+8,27,Nico Hulkenberg HUL,Haas Ferrari,50.0,+59.808s,4,2024,22,2024-22
+9,22,Yuki Tsunoda TSU,RB Honda RBPT,50.0,+62.808s,2,2024,22,2024-22
+10,11,Sergio Perez PER,Red Bull Racing Honda RBPT,50.0,+63.114s,1,2024,22,2024-22
+11,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,50.0,+69.195s,0,2024,22,2024-22
+12,20,Kevin Magnussen MAG,Haas Ferrari,50.0,+69.803s,0,2024,22,2024-22
+13,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,50.0,+74.085s,0,2024,22,2024-22
+14,43,Franco Colapinto COL,Williams Mercedes,50.0,+75.172s,0,2024,22,2024-22
+15,18,Lance Stroll STR,Aston Martin Aramco Mercedes,50.0,+84.102s,0,2024,22,2024-22
+16,30,Liam Lawson LAW,RB Honda RBPT,50.0,+91.005s,0,2024,22,2024-22
+17,31,Esteban Ocon OCO,Alpine Renault,49.0,+1 lap,0,2024,22,2024-22
+18,77,Valtteri Bottas BOT,Kick Sauber Ferrari,49.0,+1 lap,0,2024,22,2024-22
+NC,23,Alexander Albon ALB,Williams Mercedes,25.0,DNF,0,2024,22,2024-22
+NC,10,Pierre Gasly GAS,Alpine Renault,15.0,DNF,0,2024,22,2024-22
+1,1,Max Verstappen VER,Red Bull Racing Honda RBPT,57.0,1:31:05.323,25,2024,23,2024-23
+2,16,Charles Leclerc LEC,Ferrari,57.0,+6.031s,18,2024,23,2024-23
+3,81,Oscar Piastri PIA,McLaren Mercedes,57.0,+6.819s,15,2024,23,2024-23
+4,63,George Russell RUS,Mercedes,57.0,+14.104s,12,2024,23,2024-23
+5,10,Pierre Gasly GAS,Alpine Renault,57.0,+16.782s,10,2024,23,2024-23
+6,55,Carlos Sainz SAI,Ferrari,57.0,+17.476s,8,2024,23,2024-23
+7,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,57.0,+19.867s,6,2024,23,2024-23
+8,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,57.0,+25.360s,4,2024,23,2024-23
+9,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+32.177s,2,2024,23,2024-23
+10,4,Lando Norris NOR,McLaren Mercedes,57.0,+35.762s,2,2024,23,2024-23
+11,77,Valtteri Bottas BOT,Kick Sauber Ferrari,57.0,+50.243s,0,2024,23,2024-23
+12,44,Lewis Hamilton HAM,Mercedes,57.0,+56.122s,0,2024,23,2024-23
+13,22,Yuki Tsunoda TSU,RB Honda RBPT,57.0,+61.100s,0,2024,23,2024-23
+14,30,Liam Lawson LAW,RB Honda RBPT,57.0,+62.656s,0,2024,23,2024-23
+15,23,Alexander Albon ALB,Williams Mercedes,56.0,+1 lap,0,2024,23,2024-23
+NC,27,Nico Hulkenberg HUL,Haas Ferrari,39.0,DNF,0,2024,23,2024-23
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,38.0,DNF,0,2024,23,2024-23
+NC,18,Lance Stroll STR,Aston Martin Aramco Mercedes,8.0,DNF,0,2024,23,2024-23
+NC,43,Franco Colapinto COL,Williams Mercedes,0.0,DNF,0,2024,23,2024-23
+NC,31,Esteban Ocon OCO,Alpine Renault,0.0,DNF,0,2024,23,2024-23
+1,4,Lando Norris NOR,McLaren Mercedes,58.0,1:26:33.291,25,2024,24,2024-24
+2,55,Carlos Sainz SAI,Ferrari,58.0,+5.832s,18,2024,24,2024-24
+3,16,Charles Leclerc LEC,Ferrari,58.0,+31.928s,15,2024,24,2024-24
+4,44,Lewis Hamilton HAM,Mercedes,58.0,+36.483s,12,2024,24,2024-24
+5,63,George Russell RUS,Mercedes,58.0,+37.538s,10,2024,24,2024-24
+6,1,Max Verstappen VER,Red Bull Racing Honda RBPT,58.0,+49.847s,8,2024,24,2024-24
+7,10,Pierre Gasly GAS,Alpine Renault,58.0,+72.560s,6,2024,24,2024-24
+8,27,Nico Hulkenberg HUL,Haas Ferrari,58.0,+75.554s,4,2024,24,2024-24
+9,14,Fernando Alonso ALO,Aston Martin Aramco Mercedes,58.0,+82.373s,2,2024,24,2024-24
+10,81,Oscar Piastri PIA,McLaren Mercedes,58.0,+83.821s,1,2024,24,2024-24
+11,23,Alexander Albon ALB,Williams Mercedes,57.0,+1 lap,0,2024,24,2024-24
+12,22,Yuki Tsunoda TSU,RB Honda RBPT,57.0,+1 lap,0,2024,24,2024-24
+13,24,Zhou Guanyu ZHO,Kick Sauber Ferrari,57.0,+1 lap,0,2024,24,2024-24
+14,18,Lance Stroll STR,Aston Martin Aramco Mercedes,57.0,+1 lap,0,2024,24,2024-24
+15,61,Jack Doohan DOO,Alpine Renault,57.0,+1 lap,0,2024,24,2024-24
+16,20,Kevin Magnussen MAG,Haas Ferrari,57.0,+1 lap,0,2024,24,2024-24
+17,30,Liam Lawson LAW,RB Honda RBPT,55.0,DNF,0,2024,24,2024-24
+NC,77,Valtteri Bottas BOT,Kick Sauber Ferrari,30.0,DNF,0,2024,24,2024-24
+NC,43,Franco Colapinto COL,Williams Mercedes,26.0,DNF,0,2024,24,2024-24
+NC,11,Sergio Perez PER,Red Bull Racing Honda RBPT,0.0,DNF,0,2024,24,2024-24
+1,4,Lando Norris NOR,McLaren,57.0,1:42:06.304,25,2025,1,2025-01
+2,1,Max Verstappen VER,Red Bull Racing,57.0,+0.895s,18,2025,1,2025-01
+3,63,George Russell RUS,Mercedes,57.0,+8.481s,15,2025,1,2025-01
+4,12,Kimi Antonelli ANT,Mercedes,57.0,+10.135s,12,2025,1,2025-01
+5,23,Alexander Albon ALB,Williams,57.0,+12.773s,10,2025,1,2025-01
+6,18,Lance Stroll STR,Aston Martin,57.0,+17.413s,8,2025,1,2025-01
+7,27,Nico Hulkenberg HUL,Kick Sauber,57.0,+18.423s,6,2025,1,2025-01
+8,16,Charles Leclerc LEC,Ferrari,57.0,+19.826s,4,2025,1,2025-01
+9,81,Oscar Piastri PIA,McLaren,57.0,+20.448s,2,2025,1,2025-01
+10,44,Lewis Hamilton HAM,Ferrari,57.0,+22.473s,1,2025,1,2025-01
+11,10,Pierre Gasly GAS,Alpine,57.0,+26.502s,0,2025,1,2025-01
+12,22,Yuki Tsunoda TSU,Racing Bulls,57.0,+29.884s,0,2025,1,2025-01
+13,31,Esteban Ocon OCO,Haas F1 Team,57.0,+33.161s,0,2025,1,2025-01
+14,87,Oliver Bearman BEA,Haas F1 Team,57.0,+40.351s,0,2025,1,2025-01
+NC,30,Liam Lawson LAW,Red Bull Racing,46.0,DNF,0,2025,1,2025-01
+NC,5,Gabriel Bortoleto BOR,Kick Sauber,45.0,DNF,0,2025,1,2025-01
+NC,14,Fernando Alonso ALO,Aston Martin,32.0,DNF,0,2025,1,2025-01
+NC,55,Carlos Sainz SAI,Williams,0.0,DNF,0,2025,1,2025-01
+NC,7,Jack Doohan DOO,Alpine,0.0,DNF,0,2025,1,2025-01
+NC,6,Isack Hadjar HAD,Racing Bulls,0.0,DNS,0,2025,1,2025-01
+1,81,Oscar Piastri PIA,McLaren,56.0,1:30:55.026,25,2025,2,2025-02
+2,4,Lando Norris NOR,McLaren,56.0,+9.748s,18,2025,2,2025-02
+3,63,George Russell RUS,Mercedes,56.0,+11.097s,15,2025,2,2025-02
+4,1,Max Verstappen VER,Red Bull Racing,56.0,+16.656s,12,2025,2,2025-02
+5,31,Esteban Ocon OCO,Haas F1 Team,56.0,+49.969s,10,2025,2,2025-02
+6,12,Kimi Antonelli ANT,Mercedes,56.0,+53.748s,8,2025,2,2025-02
+7,23,Alexander Albon ALB,Williams,56.0,+56.321s,6,2025,2,2025-02
+8,87,Oliver Bearman BEA,Haas F1 Team,56.0,+61.303s,4,2025,2,2025-02
+9,18,Lance Stroll STR,Aston Martin,56.0,+70.204s,2,2025,2,2025-02
+10,55,Carlos Sainz SAI,Williams,56.0,+76.387s,1,2025,2,2025-02
+11,6,Isack Hadjar HAD,Racing Bulls,56.0,+78.875s,0,2025,2,2025-02
+12,30,Liam Lawson LAW,Red Bull Racing,56.0,+81.147s,0,2025,2,2025-02
+13,7,Jack Doohan DOO,Alpine,56.0,+88.401s,0,2025,2,2025-02
+14,5,Gabriel Bortoleto BOR,Kick Sauber,55.0,+1 lap,0,2025,2,2025-02
+15,27,Nico Hulkenberg HUL,Kick Sauber,55.0,+1 lap,0,2025,2,2025-02
+16,22,Yuki Tsunoda TSU,Racing Bulls,55.0,+1 lap,0,2025,2,2025-02
+NC,14,Fernando Alonso ALO,Aston Martin,4.0,DNF,0,2025,2,2025-02
+DQ,16,Charles Leclerc LEC,Ferrari,,DSQ,0,2025,2,2025-02
+DQ,44,Lewis Hamilton HAM,Ferrari,,DSQ,0,2025,2,2025-02
+DQ,10,Pierre Gasly GAS,Alpine,,DSQ,0,2025,2,2025-02
+1,1,Max Verstappen VER,Red Bull Racing,53.0,1:22:06.983,25,2025,3,2025-03
+2,4,Lando Norris NOR,McLaren,53.0,+1.423s,18,2025,3,2025-03
+3,81,Oscar Piastri PIA,McLaren,53.0,+2.129s,15,2025,3,2025-03
+4,16,Charles Leclerc LEC,Ferrari,53.0,+16.097s,12,2025,3,2025-03
+5,63,George Russell RUS,Mercedes,53.0,+17.362s,10,2025,3,2025-03
+6,12,Kimi Antonelli ANT,Mercedes,53.0,+18.671s,8,2025,3,2025-03
+7,44,Lewis Hamilton HAM,Ferrari,53.0,+29.182s,6,2025,3,2025-03
+8,6,Isack Hadjar HAD,Racing Bulls,53.0,+37.134s,4,2025,3,2025-03
+9,23,Alexander Albon ALB,Williams,53.0,+40.367s,2,2025,3,2025-03
+10,87,Oliver Bearman BEA,Haas F1 Team,53.0,+54.529s,1,2025,3,2025-03
+11,14,Fernando Alonso ALO,Aston Martin,53.0,+57.333s,0,2025,3,2025-03
+12,22,Yuki Tsunoda TSU,Red Bull Racing,53.0,+58.401s,0,2025,3,2025-03
+13,10,Pierre Gasly GAS,Alpine,53.0,+62.122s,0,2025,3,2025-03
+14,55,Carlos Sainz SAI,Williams,53.0,+74.129s,0,2025,3,2025-03
+15,7,Jack Doohan DOO,Alpine,53.0,+81.314s,0,2025,3,2025-03
+16,27,Nico Hulkenberg HUL,Kick Sauber,53.0,+81.957s,0,2025,3,2025-03
+17,30,Liam Lawson LAW,Racing Bulls,53.0,+82.734s,0,2025,3,2025-03
+18,31,Esteban Ocon OCO,Haas F1 Team,53.0,+83.438s,0,2025,3,2025-03
+19,5,Gabriel Bortoleto BOR,Kick Sauber,53.0,+83.897s,0,2025,3,2025-03
+20,18,Lance Stroll STR,Aston Martin,52.0,+1 lap,0,2025,3,2025-03
+1,81,Oscar Piastri PIA,McLaren,57.0,1:35:39.435,25,2025,4,2025-04
+2,63,George Russell RUS,Mercedes,57.0,+15.499s,18,2025,4,2025-04
+3,4,Lando Norris NOR,McLaren,57.0,+16.273s,15,2025,4,2025-04
+4,16,Charles Leclerc LEC,Ferrari,57.0,+19.679s,12,2025,4,2025-04
+5,44,Lewis Hamilton HAM,Ferrari,57.0,+27.993s,10,2025,4,2025-04
+6,1,Max Verstappen VER,Red Bull Racing,57.0,+34.395s,8,2025,4,2025-04
+7,10,Pierre Gasly GAS,Alpine,57.0,+36.002s,6,2025,4,2025-04
+8,31,Esteban Ocon OCO,Haas F1 Team,57.0,+44.244s,4,2025,4,2025-04
+9,22,Yuki Tsunoda TSU,Red Bull Racing,57.0,+45.061s,2,2025,4,2025-04
+10,87,Oliver Bearman BEA,Haas F1 Team,57.0,+47.594s,1,2025,4,2025-04
+11,12,Kimi Antonelli ANT,Mercedes,57.0,+48.016s,0,2025,4,2025-04
+12,23,Alexander Albon ALB,Williams,57.0,+48.839s,0,2025,4,2025-04
+13,6,Isack Hadjar HAD,Racing Bulls,57.0,+56.314s,0,2025,4,2025-04
+14,7,Jack Doohan DOO,Alpine,57.0,+57.806s,0,2025,4,2025-04
+15,14,Fernando Alonso ALO,Aston Martin,57.0,+60.340s,0,2025,4,2025-04
+16,30,Liam Lawson LAW,Racing Bulls,57.0,+64.435s,0,2025,4,2025-04
+17,18,Lance Stroll STR,Aston Martin,57.0,+65.489s,0,2025,4,2025-04
+18,5,Gabriel Bortoleto BOR,Kick Sauber,57.0,+66.872s,0,2025,4,2025-04
+NC,55,Carlos Sainz SAI,Williams,45.0,DNF,0,2025,4,2025-04
+DQ,27,Nico Hulkenberg HUL,Kick Sauber,,DSQ,0,2025,4,2025-04
+1,81,Oscar Piastri PIA,McLaren,50.0,1:21:06.758,25,2025,5,2025-05
+2,1,Max Verstappen VER,Red Bull Racing,50.0,+2.843s,18,2025,5,2025-05
+3,16,Charles Leclerc LEC,Ferrari,50.0,+8.104s,15,2025,5,2025-05
+4,4,Lando Norris NOR,McLaren,50.0,+9.196s,12,2025,5,2025-05
+5,63,George Russell RUS,Mercedes,50.0,+27.236s,10,2025,5,2025-05
+6,12,Kimi Antonelli ANT,Mercedes,50.0,+34.688s,8,2025,5,2025-05
+7,44,Lewis Hamilton HAM,Ferrari,50.0,+39.073s,6,2025,5,2025-05
+8,55,Carlos Sainz SAI,Williams,50.0,+64.630s,4,2025,5,2025-05
+9,23,Alexander Albon ALB,Williams,50.0,+66.515s,2,2025,5,2025-05
+10,6,Isack Hadjar HAD,Racing Bulls,50.0,+67.091s,1,2025,5,2025-05
+11,14,Fernando Alonso ALO,Aston Martin,50.0,+75.917s,0,2025,5,2025-05
+12,30,Liam Lawson LAW,Racing Bulls,50.0,+78.451s,0,2025,5,2025-05
+13,87,Oliver Bearman BEA,Haas F1 Team,50.0,+79.194s,0,2025,5,2025-05
+14,31,Esteban Ocon OCO,Haas F1 Team,50.0,+99.723s,0,2025,5,2025-05
+15,27,Nico Hulkenberg HUL,Kick Sauber,49.0,+1 lap,0,2025,5,2025-05
+16,18,Lance Stroll STR,Aston Martin,49.0,+1 lap,0,2025,5,2025-05
+17,7,Jack Doohan DOO,Alpine,49.0,+1 lap,0,2025,5,2025-05
+18,5,Gabriel Bortoleto BOR,Kick Sauber,49.0,+1 lap,0,2025,5,2025-05
+NC,22,Yuki Tsunoda TSU,Red Bull Racing,1.0,DNF,0,2025,5,2025-05
+NC,10,Pierre Gasly GAS,Alpine,0.0,DNF,0,2025,5,2025-05
+1,81,Oscar Piastri PIA,McLaren,57.0,1:28:51.587,25,2025,6,2025-06
+2,4,Lando Norris NOR,McLaren,57.0,+4.630s,18,2025,6,2025-06
+3,63,George Russell RUS,Mercedes,57.0,+37.644s,15,2025,6,2025-06
+4,1,Max Verstappen VER,Red Bull Racing,57.0,+39.956s,12,2025,6,2025-06
+5,23,Alexander Albon ALB,Williams,57.0,+48.067s,10,2025,6,2025-06
+6,12,Kimi Antonelli ANT,Mercedes,57.0,+55.502s,8,2025,6,2025-06
+7,16,Charles Leclerc LEC,Ferrari,57.0,+57.036s,6,2025,6,2025-06
+8,44,Lewis Hamilton HAM,Ferrari,57.0,+60.186s,4,2025,6,2025-06
+9,55,Carlos Sainz SAI,Williams,57.0,+60.577s,2,2025,6,2025-06
+10,22,Yuki Tsunoda TSU,Red Bull Racing,57.0,+74.434s,1,2025,6,2025-06
+11,6,Isack Hadjar HAD,Racing Bulls,57.0,+74.602s,0,2025,6,2025-06
+12,31,Esteban Ocon OCO,Haas F1 Team,57.0,+82.006s,0,2025,6,2025-06
+13,10,Pierre Gasly GAS,Alpine,57.0,+90.445s,0,2025,6,2025-06
+14,27,Nico Hulkenberg HUL,Kick Sauber,56.0,+1 lap,0,2025,6,2025-06
+15,14,Fernando Alonso ALO,Aston Martin,56.0,+1 lap,0,2025,6,2025-06
+16,18,Lance Stroll STR,Aston Martin,56.0,+1 lap,0,2025,6,2025-06
+NC,30,Liam Lawson LAW,Racing Bulls,36.0,DNF,0,2025,6,2025-06
+NC,5,Gabriel Bortoleto BOR,Kick Sauber,30.0,DNF,0,2025,6,2025-06
+NC,87,Oliver Bearman BEA,Haas F1 Team,27.0,DNF,0,2025,6,2025-06
+NC,7,Jack Doohan DOO,Alpine,0.0,DNF,0,2025,6,2025-06
+1,1,Max Verstappen VER,Red Bull Racing,63.0,1:31:33.199,25,2025,7,2025-07
+2,4,Lando Norris NOR,McLaren,63.0,+6.109s,18,2025,7,2025-07
+3,81,Oscar Piastri PIA,McLaren,63.0,+12.956s,15,2025,7,2025-07
+4,44,Lewis Hamilton HAM,Ferrari,63.0,+14.356s,12,2025,7,2025-07
+5,23,Alexander Albon ALB,Williams,63.0,+17.945s,10,2025,7,2025-07
+6,16,Charles Leclerc LEC,Ferrari,63.0,+20.774s,8,2025,7,2025-07
+7,63,George Russell RUS,Mercedes,63.0,+22.034s,6,2025,7,2025-07
+8,55,Carlos Sainz SAI,Williams,63.0,+22.898s,4,2025,7,2025-07
+9,6,Isack Hadjar HAD,Racing Bulls,63.0,+23.586s,2,2025,7,2025-07
+10,22,Yuki Tsunoda TSU,Red Bull Racing,63.0,+26.446s,1,2025,7,2025-07
+11,14,Fernando Alonso ALO,Aston Martin,63.0,+27.250s,0,2025,7,2025-07
+12,27,Nico Hulkenberg HUL,Kick Sauber,63.0,+30.296s,0,2025,7,2025-07
+13,10,Pierre Gasly GAS,Alpine,63.0,+31.424s,0,2025,7,2025-07
+14,30,Liam Lawson LAW,Racing Bulls,63.0,+32.511s,0,2025,7,2025-07
+15,18,Lance Stroll STR,Aston Martin,63.0,+32.993s,0,2025,7,2025-07
+16,43,Franco Colapinto COL,Alpine,63.0,+33.411s,0,2025,7,2025-07
+17,87,Oliver Bearman BEA,Haas F1 Team,63.0,+33.808s,0,2025,7,2025-07
+18,5,Gabriel Bortoleto BOR,Kick Sauber,63.0,+38.572s,0,2025,7,2025-07
+NC,12,Kimi Antonelli ANT,Mercedes,44.0,DNF,0,2025,7,2025-07
+NC,31,Esteban Ocon OCO,Haas F1 Team,27.0,DNF,0,2025,7,2025-07
+1,4,Lando Norris NOR,McLaren,78.0,1:40:33.843,25,2025,8,2025-08
+2,16,Charles Leclerc LEC,Ferrari,78.0,+3.131s,18,2025,8,2025-08
+3,81,Oscar Piastri PIA,McLaren,78.0,+3.658s,15,2025,8,2025-08
+4,1,Max Verstappen VER,Red Bull Racing,78.0,+20.572s,12,2025,8,2025-08
+5,44,Lewis Hamilton HAM,Ferrari,78.0,+51.387s,10,2025,8,2025-08
+6,6,Isack Hadjar HAD,Racing Bulls,77.0,+1 lap,8,2025,8,2025-08
+7,31,Esteban Ocon OCO,Haas F1 Team,77.0,+1 lap,6,2025,8,2025-08
+8,30,Liam Lawson LAW,Racing Bulls,77.0,+1 lap,4,2025,8,2025-08
+9,23,Alexander Albon ALB,Williams,76.0,+2 laps,2,2025,8,2025-08
+10,55,Carlos Sainz SAI,Williams,76.0,+2 laps,1,2025,8,2025-08
+11,63,George Russell RUS,Mercedes,76.0,+2 laps,0,2025,8,2025-08
+12,87,Oliver Bearman BEA,Haas F1 Team,76.0,+2 laps,0,2025,8,2025-08
+13,43,Franco Colapinto COL,Alpine,76.0,+2 laps,0,2025,8,2025-08
+14,5,Gabriel Bortoleto BOR,Kick Sauber,76.0,+2 laps,0,2025,8,2025-08
+15,18,Lance Stroll STR,Aston Martin,76.0,+2 laps,0,2025,8,2025-08
+16,27,Nico Hulkenberg HUL,Kick Sauber,76.0,+2 laps,0,2025,8,2025-08
+17,22,Yuki Tsunoda TSU,Red Bull Racing,76.0,+2 laps,0,2025,8,2025-08
+18,12,Kimi Antonelli ANT,Mercedes,75.0,+3 laps,0,2025,8,2025-08
+NC,14,Fernando Alonso ALO,Aston Martin,36.0,DNF,0,2025,8,2025-08
+NC,10,Pierre Gasly GAS,Alpine,7.0,DNF,0,2025,8,2025-08
+1,81,Oscar Piastri PIA,McLaren,66.0,1:32:57.375,25,2025,9,2025-09
+2,4,Lando Norris NOR,McLaren,66.0,+2.471s,18,2025,9,2025-09
+3,16,Charles Leclerc LEC,Ferrari,66.0,+10.455s,15,2025,9,2025-09
+4,63,George Russell RUS,Mercedes,66.0,+11.359s,12,2025,9,2025-09
+5,27,Nico Hulkenberg HUL,Kick Sauber,66.0,+13.648s,10,2025,9,2025-09
+6,44,Lewis Hamilton HAM,Ferrari,66.0,+15.508s,8,2025,9,2025-09
+7,6,Isack Hadjar HAD,Racing Bulls,66.0,+16.022s,6,2025,9,2025-09
+8,10,Pierre Gasly GAS,Alpine,66.0,+17.882s,4,2025,9,2025-09
+9,14,Fernando Alonso ALO,Aston Martin,66.0,+21.564s,2,2025,9,2025-09
+10,1,Max Verstappen VER,Red Bull Racing,66.0,+21.826s,1,2025,9,2025-09
+11,30,Liam Lawson LAW,Racing Bulls,66.0,+25.532s,0,2025,9,2025-09
+12,5,Gabriel Bortoleto BOR,Kick Sauber,66.0,+25.996s,0,2025,9,2025-09
+13,22,Yuki Tsunoda TSU,Red Bull Racing,66.0,+28.822s,0,2025,9,2025-09
+14,55,Carlos Sainz SAI,Williams,66.0,+29.309s,0,2025,9,2025-09
+15,43,Franco Colapinto COL,Alpine,66.0,+31.381s,0,2025,9,2025-09
+16,31,Esteban Ocon OCO,Haas F1 Team,66.0,+32.197s,0,2025,9,2025-09
+17,87,Oliver Bearman BEA,Haas F1 Team,66.0,+37.065s,0,2025,9,2025-09
+NC,12,Kimi Antonelli ANT,Mercedes,53.0,DNF,0,2025,9,2025-09
+NC,23,Alexander Albon ALB,Williams,27.0,DNF,0,2025,9,2025-09
+1,63,George Russell RUS,Mercedes,70.0,1:31:52.688,25,2025,10,2025-10
+2,1,Max Verstappen VER,Red Bull Racing,70.0,+0.228s,18,2025,10,2025-10
+3,12,Kimi Antonelli ANT,Mercedes,70.0,+1.014s,15,2025,10,2025-10
+4,81,Oscar Piastri PIA,McLaren,70.0,+2.109s,12,2025,10,2025-10
+5,16,Charles Leclerc LEC,Ferrari,70.0,+3.442s,10,2025,10,2025-10
+6,44,Lewis Hamilton HAM,Ferrari,70.0,+10.713s,8,2025,10,2025-10
+7,14,Fernando Alonso ALO,Aston Martin,70.0,+10.972s,6,2025,10,2025-10
+8,27,Nico Hulkenberg HUL,Kick Sauber,70.0,+15.364s,4,2025,10,2025-10
+9,31,Esteban Ocon OCO,Haas F1 Team,69.0,+1 lap,2,2025,10,2025-10
+10,55,Carlos Sainz SAI,Williams,69.0,+1 lap,1,2025,10,2025-10
+11,87,Oliver Bearman BEA,Haas F1 Team,69.0,+1 lap,0,2025,10,2025-10
+12,22,Yuki Tsunoda TSU,Red Bull Racing,69.0,+1 lap,0,2025,10,2025-10
+13,43,Franco Colapinto COL,Alpine,69.0,+1 lap,0,2025,10,2025-10
+14,5,Gabriel Bortoleto BOR,Kick Sauber,69.0,+1 lap,0,2025,10,2025-10
+15,10,Pierre Gasly GAS,Alpine,69.0,+1 lap,0,2025,10,2025-10
+16,6,Isack Hadjar HAD,Racing Bulls,69.0,+1 lap,0,2025,10,2025-10
+17,18,Lance Stroll STR,Aston Martin,69.0,+1 lap,0,2025,10,2025-10
+18,4,Lando Norris NOR,McLaren,66.0,DNF,0,2025,10,2025-10
+NC,30,Liam Lawson LAW,Racing Bulls,53.0,DNF,0,2025,10,2025-10
+NC,23,Alexander Albon ALB,Williams,46.0,DNF,0,2025,10,2025-10
+1,4,Lando Norris NOR,McLaren,70.0,1:23:47.693,25,2025,11,2025-11
+2,81,Oscar Piastri PIA,McLaren,70.0,+2.695s,18,2025,11,2025-11
+3,16,Charles Leclerc LEC,Ferrari,70.0,+19.820s,15,2025,11,2025-11
+4,44,Lewis Hamilton HAM,Ferrari,70.0,+29.020s,12,2025,11,2025-11
+5,63,George Russell RUS,Mercedes,70.0,+62.396s,10,2025,11,2025-11
+6,30,Liam Lawson LAW,Racing Bulls,70.0,+67.754s,8,2025,11,2025-11
+7,14,Fernando Alonso ALO,Aston Martin,69.0,+1 lap,6,2025,11,2025-11
+8,5,Gabriel Bortoleto BOR,Kick Sauber,69.0,+1 lap,4,2025,11,2025-11
+9,27,Nico Hulkenberg HUL,Kick Sauber,69.0,+1 lap,2,2025,11,2025-11
+10,31,Esteban Ocon OCO,Haas F1 Team,69.0,+1 lap,1,2025,11,2025-11
+11,87,Oliver Bearman BEA,Haas F1 Team,69.0,+1 lap,0,2025,11,2025-11
+12,6,Isack Hadjar HAD,Racing Bulls,69.0,+1 lap,0,2025,11,2025-11
+13,10,Pierre Gasly GAS,Alpine,69.0,+1 lap,0,2025,11,2025-11
+14,18,Lance Stroll STR,Aston Martin,69.0,+1 lap,0,2025,11,2025-11
+15,43,Franco Colapinto COL,Alpine,69.0,+1 lap,0,2025,11,2025-11
+16,22,Yuki Tsunoda TSU,Red Bull Racing,68.0,+2 laps,0,2025,11,2025-11
+NC,23,Alexander Albon ALB,Williams,15.0,DNF,0,2025,11,2025-11
+NC,1,Max Verstappen VER,Red Bull Racing,0.0,DNF,0,2025,11,2025-11
+NC,12,Kimi Antonelli ANT,Mercedes,0.0,DNF,0,2025,11,2025-11
+NC,55,Carlos Sainz SAI,Williams,0.0,DNS,0,2025,11,2025-11
+1,4,Lando Norris NOR,McLaren,52.0,1:37:15.735,25,2025,12,2025-12
+2,81,Oscar Piastri PIA,McLaren,52.0,+6.812s,18,2025,12,2025-12
+3,27,Nico Hulkenberg HUL,Kick Sauber,52.0,+34.742s,15,2025,12,2025-12
+4,44,Lewis Hamilton HAM,Ferrari,52.0,+39.812s,12,2025,12,2025-12
+5,1,Max Verstappen VER,Red Bull Racing,52.0,+56.781s,10,2025,12,2025-12
+6,10,Pierre Gasly GAS,Alpine,52.0,+59.857s,8,2025,12,2025-12
+7,18,Lance Stroll STR,Aston Martin,52.0,+60.603s,6,2025,12,2025-12
+8,23,Alexander Albon ALB,Williams,52.0,+64.135s,4,2025,12,2025-12
+9,14,Fernando Alonso ALO,Aston Martin,52.0,+65.858s,2,2025,12,2025-12
+10,63,George Russell RUS,Mercedes,52.0,+70.674s,1,2025,12,2025-12
+11,87,Oliver Bearman BEA,Haas F1 Team,52.0,+72.095s,0,2025,12,2025-12
+12,55,Carlos Sainz SAI,Williams,52.0,+76.592s,0,2025,12,2025-12
+13,31,Esteban Ocon OCO,Haas F1 Team,52.0,+77.301s,0,2025,12,2025-12
+14,16,Charles Leclerc LEC,Ferrari,52.0,+84.477s,0,2025,12,2025-12
+15,22,Yuki Tsunoda TSU,Red Bull Racing,51.0,+1 lap,0,2025,12,2025-12
+NC,12,Kimi Antonelli ANT,Mercedes,23.0,DNF,0,2025,12,2025-12
+NC,6,Isack Hadjar HAD,Racing Bulls,17.0,DNF,0,2025,12,2025-12
+NC,5,Gabriel Bortoleto BOR,Kick Sauber,3.0,DNF,0,2025,12,2025-12
+NC,30,Liam Lawson LAW,Racing Bulls,0.0,DNF,0,2025,12,2025-12
+NC,43,Franco Colapinto COL,Alpine,0.0,DNS,0,2025,12,2025-12
+1,81,Oscar Piastri PIA,McLaren,44.0,1:25:22.601,25,2025,13,2025-13
+2,4,Lando Norris NOR,McLaren,44.0,+3.415s,18,2025,13,2025-13
+3,16,Charles Leclerc LEC,Ferrari,44.0,+20.185s,15,2025,13,2025-13
+4,1,Max Verstappen VER,Red Bull Racing,44.0,+21.731s,12,2025,13,2025-13
+5,63,George Russell RUS,Mercedes,44.0,+34.863s,10,2025,13,2025-13
+6,23,Alexander Albon ALB,Williams,44.0,+39.926s,8,2025,13,2025-13
+7,44,Lewis Hamilton HAM,Ferrari,44.0,+40.679s,6,2025,13,2025-13
+8,30,Liam Lawson LAW,Racing Bulls,44.0,+52.033s,4,2025,13,2025-13
+9,5,Gabriel Bortoleto BOR,Kick Sauber,44.0,+56.434s,2,2025,13,2025-13
+10,10,Pierre Gasly GAS,Alpine,44.0,+72.714s,1,2025,13,2025-13
+11,87,Oliver Bearman BEA,Haas F1 Team,44.0,+73.145s,0,2025,13,2025-13
+12,27,Nico Hulkenberg HUL,Kick Sauber,44.0,+73.628s,0,2025,13,2025-13
+13,22,Yuki Tsunoda TSU,Red Bull Racing,44.0,+75.395s,0,2025,13,2025-13
+14,18,Lance Stroll STR,Aston Martin,44.0,+79.831s,0,2025,13,2025-13
+15,31,Esteban Ocon OCO,Haas F1 Team,44.0,+86.063s,0,2025,13,2025-13
+16,12,Kimi Antonelli ANT,Mercedes,44.0,+86.721s,0,2025,13,2025-13
+17,14,Fernando Alonso ALO,Aston Martin,44.0,+87.924s,0,2025,13,2025-13
+18,55,Carlos Sainz SAI,Williams,44.0,+92.024s,0,2025,13,2025-13
+19,43,Franco Colapinto COL,Alpine,44.0,+95.250s,0,2025,13,2025-13
+20,6,Isack Hadjar HAD,Racing Bulls,43.0,+1 lap,0,2025,13,2025-13
+1,4,Lando Norris NOR,McLaren,70.0,1:35:21.231,25,2025,14,2025-14
+2,81,Oscar Piastri PIA,McLaren,70.0,+0.698s,18,2025,14,2025-14
+3,63,George Russell RUS,Mercedes,70.0,+21.916s,15,2025,14,2025-14
+4,16,Charles Leclerc LEC,Ferrari,70.0,+42.560s,12,2025,14,2025-14
+5,14,Fernando Alonso ALO,Aston Martin,70.0,+59.040s,10,2025,14,2025-14
+6,5,Gabriel Bortoleto BOR,Kick Sauber,70.0,+66.169s,8,2025,14,2025-14
+7,18,Lance Stroll STR,Aston Martin,70.0,+68.174s,6,2025,14,2025-14
+8,30,Liam Lawson LAW,Racing Bulls,70.0,+69.451s,4,2025,14,2025-14
+9,1,Max Verstappen VER,Red Bull Racing,70.0,+72.645s,2,2025,14,2025-14
+10,12,Kimi Antonelli ANT,Mercedes,69.0,+1 lap,1,2025,14,2025-14
+11,6,Isack Hadjar HAD,Racing Bulls,69.0,+1 lap,0,2025,14,2025-14
+12,44,Lewis Hamilton HAM,Ferrari,69.0,+1 lap,0,2025,14,2025-14
+13,27,Nico Hulkenberg HUL,Kick Sauber,69.0,+1 lap,0,2025,14,2025-14
+14,55,Carlos Sainz SAI,Williams,69.0,+1 lap,0,2025,14,2025-14
+15,23,Alexander Albon ALB,Williams,69.0,+1 lap,0,2025,14,2025-14
+16,31,Esteban Ocon OCO,Haas F1 Team,69.0,+1 lap,0,2025,14,2025-14
+17,22,Yuki Tsunoda TSU,Red Bull Racing,69.0,+1 lap,0,2025,14,2025-14
+18,43,Franco Colapinto COL,Alpine,69.0,+1 lap,0,2025,14,2025-14
+19,10,Pierre Gasly GAS,Alpine,69.0,+1 lap,0,2025,14,2025-14
+NC,87,Oliver Bearman BEA,Haas F1 Team,48.0,DNF,0,2025,14,2025-14
+1,81,Oscar Piastri PIA,McLaren,72.0,1:38:29.849,25,2025,15,2025-15
+2,1,Max Verstappen VER,Red Bull Racing,72.0,+1.271s,18,2025,15,2025-15
+3,6,Isack Hadjar HAD,Racing Bulls,72.0,+3.233s,15,2025,15,2025-15
+4,63,George Russell RUS,Mercedes,72.0,+5.654s,12,2025,15,2025-15
+5,23,Alexander Albon ALB,Williams,72.0,+6.327s,10,2025,15,2025-15
+6,87,Oliver Bearman BEA,Haas F1 Team,72.0,+9.044s,8,2025,15,2025-15
+7,18,Lance Stroll STR,Aston Martin,72.0,+9.497s,6,2025,15,2025-15
+8,14,Fernando Alonso ALO,Aston Martin,72.0,+11.709s,4,2025,15,2025-15
+9,22,Yuki Tsunoda TSU,Red Bull Racing,72.0,+13.597s,2,2025,15,2025-15
+10,31,Esteban Ocon OCO,Haas F1 Team,72.0,+14.063s,1,2025,15,2025-15
+11,43,Franco Colapinto COL,Alpine,72.0,+14.511s,0,2025,15,2025-15
+12,30,Liam Lawson LAW,Racing Bulls,72.0,+17.063s,0,2025,15,2025-15
+13,55,Carlos Sainz SAI,Williams,72.0,+17.376s,0,2025,15,2025-15
+14,27,Nico Hulkenberg HUL,Kick Sauber,72.0,+19.725s,0,2025,15,2025-15
+15,5,Gabriel Bortoleto BOR,Kick Sauber,72.0,+21.565s,0,2025,15,2025-15
+16,12,Kimi Antonelli ANT,Mercedes,72.0,+22.029s,0,2025,15,2025-15
+17,10,Pierre Gasly GAS,Alpine,72.0,+23.629s,0,2025,15,2025-15
+18,4,Lando Norris NOR,McLaren,64.0,DNF,0,2025,15,2025-15
+NC,16,Charles Leclerc LEC,Ferrari,52.0,DNF,0,2025,15,2025-15
+NC,44,Lewis Hamilton HAM,Ferrari,22.0,DNF,0,2025,15,2025-15
+1,1,Max Verstappen VER,Red Bull Racing,53.0,1:13:24.325,25,2025,16,2025-16
+2,4,Lando Norris NOR,McLaren,53.0,+19.207s,18,2025,16,2025-16
+3,81,Oscar Piastri PIA,McLaren,53.0,+21.351s,15,2025,16,2025-16
+4,16,Charles Leclerc LEC,Ferrari,53.0,+25.624s,12,2025,16,2025-16
+5,63,George Russell RUS,Mercedes,53.0,+32.881s,10,2025,16,2025-16
+6,44,Lewis Hamilton HAM,Ferrari,53.0,+37.449s,8,2025,16,2025-16
+7,23,Alexander Albon ALB,Williams,53.0,+50.537s,6,2025,16,2025-16
+8,5,Gabriel Bortoleto BOR,Kick Sauber,53.0,+58.484s,4,2025,16,2025-16
+9,12,Kimi Antonelli ANT,Mercedes,53.0,+59.762s,2,2025,16,2025-16
+10,6,Isack Hadjar HAD,Racing Bulls,53.0,+63.891s,1,2025,16,2025-16
+11,55,Carlos Sainz SAI,Williams,53.0,+64.469s,0,2025,16,2025-16
+12,87,Oliver Bearman BEA,Haas F1 Team,53.0,+79.288s,0,2025,16,2025-16
+13,22,Yuki Tsunoda TSU,Red Bull Racing,53.0,+80.701s,0,2025,16,2025-16
+14,30,Liam Lawson LAW,Racing Bulls,53.0,+82.351s,0,2025,16,2025-16
+15,31,Esteban Ocon OCO,Haas F1 Team,52.0,+1 lap,0,2025,16,2025-16
+16,10,Pierre Gasly GAS,Alpine,52.0,+1 lap,0,2025,16,2025-16
+17,43,Franco Colapinto COL,Alpine,52.0,+1 lap,0,2025,16,2025-16
+18,18,Lance Stroll STR,Aston Martin,52.0,+1 lap,0,2025,16,2025-16
+NC,14,Fernando Alonso ALO,Aston Martin,24.0,DNF,0,2025,16,2025-16
+NC,27,Nico Hulkenberg HUL,Kick Sauber,0.0,DNS,0,2025,16,2025-16
+1,1,Max Verstappen VER,Red Bull Racing,51.0,1:33:26.408,25,2025,17,2025-17
+2,63,George Russell RUS,Mercedes,51.0,+14.609s,18,2025,17,2025-17
+3,55,Carlos Sainz SAI,Williams,51.0,+19.199s,15,2025,17,2025-17
+4,12,Kimi Antonelli ANT,Mercedes,51.0,+21.760s,12,2025,17,2025-17
+5,30,Liam Lawson LAW,Racing Bulls,51.0,+33.290s,10,2025,17,2025-17
+6,22,Yuki Tsunoda TSU,Red Bull Racing,51.0,+33.808s,8,2025,17,2025-17
+7,4,Lando Norris NOR,McLaren,51.0,+34.227s,6,2025,17,2025-17
+8,44,Lewis Hamilton HAM,Ferrari,51.0,+36.310s,4,2025,17,2025-17
+9,16,Charles Leclerc LEC,Ferrari,51.0,+36.774s,2,2025,17,2025-17
+10,6,Isack Hadjar HAD,Racing Bulls,51.0,+38.982s,1,2025,17,2025-17
+11,5,Gabriel Bortoleto BOR,Kick Sauber,51.0,+67.606s,0,2025,17,2025-17
+12,87,Oliver Bearman BEA,Haas F1 Team,51.0,+68.262s,0,2025,17,2025-17
+13,23,Alexander Albon ALB,Williams,51.0,+72.870s,0,2025,17,2025-17
+14,31,Esteban Ocon OCO,Haas F1 Team,51.0,+77.580s,0,2025,17,2025-17
+15,14,Fernando Alonso ALO,Aston Martin,51.0,+78.707s,0,2025,17,2025-17
+16,27,Nico Hulkenberg HUL,Kick Sauber,51.0,+80.237s,0,2025,17,2025-17
+17,18,Lance Stroll STR,Aston Martin,51.0,+96.392s,0,2025,17,2025-17
+18,10,Pierre Gasly GAS,Alpine,50.0,+1 lap,0,2025,17,2025-17
+19,43,Franco Colapinto COL,Alpine,50.0,+1 lap,0,2025,17,2025-17
+NC,81,Oscar Piastri PIA,McLaren,0.0,DNF,0,2025,17,2025-17
+1,63,George Russell RUS,Mercedes,62.0,1:40:22.367,25,2025,18,2025-18
+2,1,Max Verstappen VER,Red Bull Racing,62.0,+5.430s,18,2025,18,2025-18
+3,4,Lando Norris NOR,McLaren,62.0,+6.066s,15,2025,18,2025-18
+4,81,Oscar Piastri PIA,McLaren,62.0,+8.146s,12,2025,18,2025-18
+5,12,Kimi Antonelli ANT,Mercedes,62.0,+33.681s,10,2025,18,2025-18
+6,16,Charles Leclerc LEC,Ferrari,62.0,+45.996s,8,2025,18,2025-18
+7,14,Fernando Alonso ALO,Aston Martin,62.0,+80.667s,6,2025,18,2025-18
+8,44,Lewis Hamilton HAM,Ferrari,62.0,+85.251s,4,2025,18,2025-18
+9,87,Oliver Bearman BEA,Haas F1 Team,62.0,+93.527s,2,2025,18,2025-18
+10,55,Carlos Sainz SAI,Williams,61.0,+1 lap,1,2025,18,2025-18
+11,6,Isack Hadjar HAD,Racing Bulls,61.0,+1 lap,0,2025,18,2025-18
+12,22,Yuki Tsunoda TSU,Red Bull Racing,61.0,+1 lap,0,2025,18,2025-18
+13,18,Lance Stroll STR,Aston Martin,61.0,+1 lap,0,2025,18,2025-18
+14,23,Alexander Albon ALB,Williams,61.0,+1 lap,0,2025,18,2025-18
+15,30,Liam Lawson LAW,Racing Bulls,61.0,+1 lap,0,2025,18,2025-18
+16,43,Franco Colapinto COL,Alpine,61.0,+1 lap,0,2025,18,2025-18
+17,5,Gabriel Bortoleto BOR,Kick Sauber,61.0,+1 lap,0,2025,18,2025-18
+18,31,Esteban Ocon OCO,Haas F1 Team,61.0,+1 lap,0,2025,18,2025-18
+19,10,Pierre Gasly GAS,Alpine,61.0,+1 lap,0,2025,18,2025-18
+20,27,Nico Hulkenberg HUL,Kick Sauber,61.0,+1 lap,0,2025,18,2025-18
+1,1,Max Verstappen VER,Red Bull Racing,56.0,1:34:00.161,25,2025,19,2025-19
+2,4,Lando Norris NOR,McLaren,56.0,+7.959s,18,2025,19,2025-19
+3,16,Charles Leclerc LEC,Ferrari,56.0,+15.373s,15,2025,19,2025-19
+4,44,Lewis Hamilton HAM,Ferrari,56.0,+28.536s,12,2025,19,2025-19
+5,81,Oscar Piastri PIA,McLaren,56.0,+29.678s,10,2025,19,2025-19
+6,63,George Russell RUS,Mercedes,56.0,+33.456s,8,2025,19,2025-19
+7,22,Yuki Tsunoda TSU,Red Bull Racing,56.0,+52.714s,6,2025,19,2025-19
+8,27,Nico Hulkenberg HUL,Kick Sauber,56.0,+57.249s,4,2025,19,2025-19
+9,87,Oliver Bearman BEA,Haas F1 Team,56.0,+64.722s,2,2025,19,2025-19
+10,14,Fernando Alonso ALO,Aston Martin,56.0,+70.001s,1,2025,19,2025-19
+11,30,Liam Lawson LAW,Racing Bulls,56.0,+73.209s,0,2025,19,2025-19
+12,18,Lance Stroll STR,Aston Martin,56.0,+74.778s,0,2025,19,2025-19
+13,12,Kimi Antonelli ANT,Mercedes,56.0,+75.746s,0,2025,19,2025-19
+14,23,Alexander Albon ALB,Williams,56.0,+80.000s,0,2025,19,2025-19
+15,31,Esteban Ocon OCO,Haas F1 Team,56.0,+83.043s,0,2025,19,2025-19
+16,6,Isack Hadjar HAD,Racing Bulls,56.0,+92.807s,0,2025,19,2025-19
+17,43,Franco Colapinto COL,Alpine,55.0,+1 lap,0,2025,19,2025-19
+18,5,Gabriel Bortoleto BOR,Kick Sauber,55.0,+1 lap,0,2025,19,2025-19
+19,10,Pierre Gasly GAS,Alpine,55.0,+1 lap,0,2025,19,2025-19
+NC,55,Carlos Sainz SAI,Williams,5.0,DNF,0,2025,19,2025-19
+1,4,Lando Norris NOR,McLaren,71.0,1:37:58.574,25,2025,20,2025-20
+2,16,Charles Leclerc LEC,Ferrari,71.0,+30.324s,18,2025,20,2025-20
+3,1,Max Verstappen VER,Red Bull Racing,71.0,+31.049s,15,2025,20,2025-20
+4,87,Oliver Bearman BEA,Haas F1 Team,71.0,+40.955s,12,2025,20,2025-20
+5,81,Oscar Piastri PIA,McLaren,71.0,+42.065s,10,2025,20,2025-20
+6,12,Kimi Antonelli ANT,Mercedes,71.0,+47.837s,8,2025,20,2025-20
+7,63,George Russell RUS,Mercedes,71.0,+50.287s,6,2025,20,2025-20
+8,44,Lewis Hamilton HAM,Ferrari,71.0,+56.446s,4,2025,20,2025-20
+9,31,Esteban Ocon OCO,Haas F1 Team,71.0,+75.464s,2,2025,20,2025-20
+10,5,Gabriel Bortoleto BOR,Kick Sauber,71.0,+76.863s,1,2025,20,2025-20
+11,22,Yuki Tsunoda TSU,Red Bull Racing,71.0,+79.048s,0,2025,20,2025-20
+12,23,Alexander Albon ALB,Williams,70.0,+1 lap,0,2025,20,2025-20
+13,6,Isack Hadjar HAD,Racing Bulls,70.0,+1 lap,0,2025,20,2025-20
+14,18,Lance Stroll STR,Aston Martin,70.0,+1 lap,0,2025,20,2025-20
+15,10,Pierre Gasly GAS,Alpine,70.0,+1 lap,0,2025,20,2025-20
+16,43,Franco Colapinto COL,Alpine,70.0,+1 lap,0,2025,20,2025-20
+17,55,Carlos Sainz SAI,Williams,67.0,DNF,0,2025,20,2025-20
+NC,14,Fernando Alonso ALO,Aston Martin,34.0,DNF,0,2025,20,2025-20
+NC,27,Nico Hulkenberg HUL,Kick Sauber,25.0,DNF,0,2025,20,2025-20
+NC,30,Liam Lawson LAW,Racing Bulls,5.0,DNF,0,2025,20,2025-20
+1,4,Lando Norris NOR,McLaren,71.0,1:32:01.596,25,2025,21,2025-21
+2,12,Kimi Antonelli ANT,Mercedes,71.0,+10.388s,18,2025,21,2025-21
+3,1,Max Verstappen VER,Red Bull Racing,71.0,+10.750s,15,2025,21,2025-21
+4,63,George Russell RUS,Mercedes,71.0,+15.267s,12,2025,21,2025-21
+5,81,Oscar Piastri PIA,McLaren,71.0,+15.749s,10,2025,21,2025-21
+6,87,Oliver Bearman BEA,Haas F1 Team,71.0,+29.630s,8,2025,21,2025-21
+7,30,Liam Lawson LAW,Racing Bulls,71.0,+52.642s,6,2025,21,2025-21
+8,6,Isack Hadjar HAD,Racing Bulls,71.0,+52.873s,4,2025,21,2025-21
+9,27,Nico Hulkenberg HUL,Kick Sauber,71.0,+53.324s,2,2025,21,2025-21
+10,10,Pierre Gasly GAS,Alpine,71.0,+53.914s,1,2025,21,2025-21
+11,23,Alexander Albon ALB,Williams,71.0,+54.184s,0,2025,21,2025-21
+12,31,Esteban Ocon OCO,Haas F1 Team,71.0,+54.696s,0,2025,21,2025-21
+13,55,Carlos Sainz SAI,Williams,71.0,+55.420s,0,2025,21,2025-21
+14,14,Fernando Alonso ALO,Aston Martin,71.0,+55.766s,0,2025,21,2025-21
+15,43,Franco Colapinto COL,Alpine,71.0,+57.777s,0,2025,21,2025-21
+16,18,Lance Stroll STR,Aston Martin,71.0,+58.247s,0,2025,21,2025-21
+17,22,Yuki Tsunoda TSU,Red Bull Racing,71.0,+69.176s,0,2025,21,2025-21
+NC,44,Lewis Hamilton HAM,Ferrari,37.0,DNF,0,2025,21,2025-21
+NC,16,Charles Leclerc LEC,Ferrari,5.0,DNF,0,2025,21,2025-21
+NC,5,Gabriel Bortoleto BOR,Kick Sauber,0.0,DNF,0,2025,21,2025-21
+1,1,Max Verstappen VER,Red Bull Racing,50.0,1:21:08.429,25,2025,22,2025-22
+2,63,George Russell RUS,Mercedes,50.0,+23.546s,18,2025,22,2025-22
+3,12,Kimi Antonelli ANT,Mercedes,50.0,+30.488s,15,2025,22,2025-22
+4,16,Charles Leclerc LEC,Ferrari,50.0,+30.678s,12,2025,22,2025-22
+5,55,Carlos Sainz SAI,Williams,50.0,+34.924s,10,2025,22,2025-22
+6,6,Isack Hadjar HAD,Racing Bulls,50.0,+45.257s,8,2025,22,2025-22
+7,27,Nico Hulkenberg HUL,Kick Sauber,50.0,+51.134s,6,2025,22,2025-22
+8,44,Lewis Hamilton HAM,Ferrari,50.0,+59.369s,4,2025,22,2025-22
+9,31,Esteban Ocon OCO,Haas F1 Team,50.0,+60.635s,2,2025,22,2025-22
+10,87,Oliver Bearman BEA,Haas F1 Team,50.0,+70.549s,1,2025,22,2025-22
+11,14,Fernando Alonso ALO,Aston Martin,50.0,+85.308s,0,2025,22,2025-22
+12,22,Yuki Tsunoda TSU,Red Bull Racing,50.0,+86.974s,0,2025,22,2025-22
+13,10,Pierre Gasly GAS,Alpine,50.0,+91.702s,0,2025,22,2025-22
+14,30,Liam Lawson LAW,Racing Bulls,49.0,+1 lap,0,2025,22,2025-22
+15,43,Franco Colapinto COL,Alpine,49.0,+1 lap,0,2025,22,2025-22
+NC,23,Alexander Albon ALB,Williams,35.0,DNF,0,2025,22,2025-22
+NC,5,Gabriel Bortoleto BOR,Kick Sauber,2.0,DNF,0,2025,22,2025-22
+NC,18,Lance Stroll STR,Aston Martin,0.0,DNF,0,2025,22,2025-22
+DQ,4,Lando Norris NOR,McLaren,,DSQ,0,2025,22,2025-22
+DQ,81,Oscar Piastri PIA,McLaren,,DSQ,0,2025,22,2025-22
+1,1,Max Verstappen VER,Red Bull Racing,57.0,1:24:38.241,25,2025,23,2025-23
+2,81,Oscar Piastri PIA,McLaren,57.0,+7.995s,18,2025,23,2025-23
+3,55,Carlos Sainz SAI,Williams,57.0,+22.665s,15,2025,23,2025-23
+4,4,Lando Norris NOR,McLaren,57.0,+23.315s,12,2025,23,2025-23
+5,12,Kimi Antonelli ANT,Mercedes,57.0,+28.317s,10,2025,23,2025-23
+6,63,George Russell RUS,Mercedes,57.0,+48.599s,8,2025,23,2025-23
+7,14,Fernando Alonso ALO,Aston Martin,57.0,+54.045s,6,2025,23,2025-23
+8,16,Charles Leclerc LEC,Ferrari,57.0,+56.785s,4,2025,23,2025-23
+9,30,Liam Lawson LAW,Racing Bulls,57.0,+60.073s,2,2025,23,2025-23
+10,22,Yuki Tsunoda TSU,Red Bull Racing,57.0,+61.770s,1,2025,23,2025-23
+11,23,Alexander Albon ALB,Williams,57.0,+66.931s,0,2025,23,2025-23
+12,44,Lewis Hamilton HAM,Ferrari,57.0,+77.730s,0,2025,23,2025-23
+13,5,Gabriel Bortoleto BOR,Kick Sauber,57.0,+84.812s,0,2025,23,2025-23
+14,43,Franco Colapinto COL,Alpine,56.0,+1 lap,0,2025,23,2025-23
+15,31,Esteban Ocon OCO,Haas F1 Team,56.0,+1 lap,0,2025,23,2025-23
+16,10,Pierre Gasly GAS,Alpine,56.0,+1 lap,0,2025,23,2025-23
+17,18,Lance Stroll STR,Aston Martin,55.0,DNF,0,2025,23,2025-23
+18,6,Isack Hadjar HAD,Racing Bulls,55.0,DNF,0,2025,23,2025-23
+NC,87,Oliver Bearman BEA,Haas F1 Team,41.0,DNF,0,2025,23,2025-23
+NC,27,Nico Hulkenberg HUL,Kick Sauber,6.0,DNF,0,2025,23,2025-23
+1,1,Max Verstappen VER,Red Bull Racing,58.0,1:26:07.469,25,2025,24,2025-24
+2,81,Oscar Piastri PIA,McLaren,58.0,+12.594s,18,2025,24,2025-24
+3,4,Lando Norris NOR,McLaren,58.0,+16.572s,15,2025,24,2025-24
+4,16,Charles Leclerc LEC,Ferrari,58.0,+23.279s,12,2025,24,2025-24
+5,63,George Russell RUS,Mercedes,58.0,+48.563s,10,2025,24,2025-24
+6,14,Fernando Alonso ALO,Aston Martin,58.0,+67.562s,8,2025,24,2025-24
+7,31,Esteban Ocon OCO,Haas F1 Team,58.0,+69.876s,6,2025,24,2025-24
+8,44,Lewis Hamilton HAM,Ferrari,58.0,+72.670s,4,2025,24,2025-24
+9,27,Nico Hulkenberg HUL,Kick Sauber,58.0,+79.014s,2,2025,24,2025-24
+10,18,Lance Stroll STR,Aston Martin,58.0,+79.523s,1,2025,24,2025-24
+11,5,Gabriel Bortoleto BOR,Kick Sauber,58.0,+81.043s,0,2025,24,2025-24
+12,87,Oliver Bearman BEA,Haas F1 Team,58.0,+81.166s,0,2025,24,2025-24
+13,55,Carlos Sainz SAI,Williams,58.0,+82.158s,0,2025,24,2025-24
+14,22,Yuki Tsunoda TSU,Red Bull Racing,58.0,+83.794s,0,2025,24,2025-24
+15,12,Kimi Antonelli ANT,Mercedes,58.0,+84.399s,0,2025,24,2025-24
+16,23,Alexander Albon ALB,Williams,58.0,+90.327s,0,2025,24,2025-24
+17,6,Isack Hadjar HAD,Racing Bulls,57.0,+1 lap,0,2025,24,2025-24
+18,30,Liam Lawson LAW,Racing Bulls,57.0,+1 lap,0,2025,24,2025-24
+19,10,Pierre Gasly GAS,Alpine,57.0,+1 lap,0,2025,24,2025-24
+20,43,Franco Colapinto COL,Alpine,57.0,+1 lap,0,2025,24,2025-24

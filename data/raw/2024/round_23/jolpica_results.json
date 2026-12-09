@@ -1,0 +1,560 @@
+[
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 1,
+    "driver_id": "max_verstappen",
+    "driver_code": "VER",
+    "team_id": "red_bull",
+    "position": "1",
+    "positionText": "1",
+    "points": "25",
+    "grid": "2",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5465323",
+      "time": "1:31:05.323"
+    },
+    "FastestLap": {
+      "rank": "2",
+      "lap": "55",
+      "Time": {
+        "time": "1:22.905"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "235.310"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 16,
+    "driver_id": "leclerc",
+    "driver_code": "LEC",
+    "team_id": "ferrari",
+    "position": "2",
+    "positionText": "2",
+    "points": "18",
+    "grid": "5",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5471354",
+      "time": "+6.031"
+    },
+    "FastestLap": {
+      "rank": "4",
+      "lap": "53",
+      "Time": {
+        "time": "1:23.242"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.357"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 81,
+    "driver_id": "piastri",
+    "driver_code": "PIA",
+    "team_id": "mclaren",
+    "position": "3",
+    "positionText": "3",
+    "points": "15",
+    "grid": "4",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5472142",
+      "time": "+6.819"
+    },
+    "FastestLap": {
+      "rank": "3",
+      "lap": "51",
+      "Time": {
+        "time": "1:23.218"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.425"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 63,
+    "driver_id": "russell",
+    "driver_code": "RUS",
+    "team_id": "mercedes",
+    "position": "4",
+    "positionText": "4",
+    "points": "12",
+    "grid": "1",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5479427",
+      "time": "+14.104"
+    },
+    "FastestLap": {
+      "rank": "5",
+      "lap": "50",
+      "Time": {
+        "time": "1:23.355"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "234.039"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 10,
+    "driver_id": "gasly",
+    "driver_code": "GAS",
+    "team_id": "alpine",
+    "position": "5",
+    "positionText": "5",
+    "points": "10",
+    "grid": "11",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5482105",
+      "time": "+16.782"
+    },
+    "FastestLap": {
+      "rank": "8",
+      "lap": "56",
+      "Time": {
+        "time": "1:23.705"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "233.061"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 55,
+    "driver_id": "sainz",
+    "driver_code": "SAI",
+    "team_id": "ferrari",
+    "position": "6",
+    "positionText": "6",
+    "points": "8",
+    "grid": "7",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5482799",
+      "time": "+17.476"
+    },
+    "FastestLap": {
+      "rank": "6",
+      "lap": "52",
+      "Time": {
+        "time": "1:23.465"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "233.731"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 14,
+    "driver_id": "alonso",
+    "driver_code": "ALO",
+    "team_id": "aston_martin",
+    "position": "7",
+    "positionText": "7",
+    "points": "6",
+    "grid": "8",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5485190",
+      "time": "+19.867"
+    },
+    "FastestLap": {
+      "rank": "7",
+      "lap": "57",
+      "Time": {
+        "time": "1:23.667"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "233.167"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 24,
+    "driver_id": "zhou",
+    "driver_code": "ZHO",
+    "team_id": "sauber",
+    "position": "8",
+    "positionText": "8",
+    "points": "4",
+    "grid": "12",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5490683",
+      "time": "+25.360"
+    },
+    "FastestLap": {
+      "rank": "10",
+      "lap": "57",
+      "Time": {
+        "time": "1:23.889"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.550"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 20,
+    "driver_id": "kevin_magnussen",
+    "driver_code": "MAG",
+    "team_id": "haas",
+    "position": "9",
+    "positionText": "9",
+    "points": "2",
+    "grid": "10",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5497500",
+      "time": "+32.177"
+    },
+    "FastestLap": {
+      "rank": "11",
+      "lap": "55",
+      "Time": {
+        "time": "1:24.259"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "231.528"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 4,
+    "driver_id": "norris",
+    "driver_code": "NOR",
+    "team_id": "mclaren",
+    "position": "10",
+    "positionText": "10",
+    "points": "2",
+    "grid": "3",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5501085",
+      "time": "+35.762"
+    },
+    "FastestLap": {
+      "rank": "1",
+      "lap": "56",
+      "Time": {
+        "time": "1:22.384"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "236.798"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 77,
+    "driver_id": "bottas",
+    "driver_code": "BOT",
+    "team_id": "sauber",
+    "position": "11",
+    "positionText": "11",
+    "points": "0",
+    "grid": "13",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5515566",
+      "time": "+50.243"
+    },
+    "FastestLap": {
+      "rank": "13",
+      "lap": "53",
+      "Time": {
+        "time": "1:25.533"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "228.080"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 44,
+    "driver_id": "hamilton",
+    "driver_code": "HAM",
+    "team_id": "mercedes",
+    "position": "12",
+    "positionText": "12",
+    "points": "0",
+    "grid": "6",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5521445",
+      "time": "+56.122"
+    },
+    "FastestLap": {
+      "rank": "9",
+      "lap": "52",
+      "Time": {
+        "time": "1:23.865"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "232.616"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 22,
+    "driver_id": "tsunoda",
+    "driver_code": "TSU",
+    "team_id": "rb",
+    "position": "13",
+    "positionText": "13",
+    "points": "0",
+    "grid": "14",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5526423",
+      "time": "+1:01.100"
+    },
+    "FastestLap": {
+      "rank": "17",
+      "lap": "47",
+      "Time": {
+        "time": "1:26.144"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "226.462"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 30,
+    "driver_id": "lawson",
+    "driver_code": "LAW",
+    "team_id": "rb",
+    "position": "14",
+    "positionText": "14",
+    "points": "0",
+    "grid": "17",
+    "laps": "57",
+    "status": "Finished",
+    "Time": {
+      "millis": "5527979",
+      "time": "+1:02.656"
+    },
+    "FastestLap": {
+      "rank": "16",
+      "lap": "46",
+      "Time": {
+        "time": "1:26.076"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "226.641"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 23,
+    "driver_id": "albon",
+    "driver_code": "ALB",
+    "team_id": "williams",
+    "position": "15",
+    "positionText": "15",
+    "points": "0",
+    "grid": "16",
+    "laps": "56",
+    "status": "Lapped",
+    "Time": {
+      "millis": "5478292",
+      "time": "+12.969"
+    },
+    "FastestLap": {
+      "rank": "14",
+      "lap": "47",
+      "Time": {
+        "time": "1:25.559"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "228.011"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 27,
+    "driver_id": "hulkenberg",
+    "driver_code": "HUL",
+    "team_id": "haas",
+    "position": "16",
+    "positionText": "R",
+    "points": "0",
+    "grid": "18",
+    "laps": "39",
+    "status": "Retired",
+    "FastestLap": {
+      "rank": "15",
+      "lap": "33",
+      "Time": {
+        "time": "1:25.767"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "227.458"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 11,
+    "driver_id": "perez",
+    "driver_code": "PER",
+    "team_id": "red_bull",
+    "position": "17",
+    "positionText": "R",
+    "points": "0",
+    "grid": "9",
+    "laps": "38",
+    "status": "Retired",
+    "FastestLap": {
+      "rank": "12",
+      "lap": "31",
+      "Time": {
+        "time": "1:25.288"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "228.735"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 18,
+    "driver_id": "stroll",
+    "driver_code": "STR",
+    "team_id": "aston_martin",
+    "position": "18",
+    "positionText": "R",
+    "points": "0",
+    "grid": "15",
+    "laps": "8",
+    "status": "Retired",
+    "FastestLap": {
+      "rank": "18",
+      "lap": "6",
+      "Time": {
+        "time": "1:30.935"
+      },
+      "AverageSpeed": {
+        "units": "kph",
+        "speed": "214.531"
+      }
+    }
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 43,
+    "driver_id": "colapinto",
+    "driver_code": "COL",
+    "team_id": "williams",
+    "position": "19",
+    "positionText": "R",
+    "points": "0",
+    "grid": "19",
+    "laps": "0",
+    "status": "Retired"
+  },
+  {
+    "year": 2024,
+    "round": 23,
+    "date": "2024-12-01",
+    "driver_number": 31,
+    "driver_id": "ocon",
+    "driver_code": "OCO",
+    "team_id": "alpine",
+    "position": "20",
+    "positionText": "R",
+    "points": "0",
+    "grid": "20",
+    "laps": "0",
+    "status": "Retired"
+  }
+]

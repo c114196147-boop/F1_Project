@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BEYOND THE MACHINE
+f1_probe_output/
+*.zip
+*.db-journal
+*.db-wal
+*.db-shm
+BTM_dashboard.html
+BTM_preview.html
+assets/

@@ -1,0 +1,21 @@
+﻿year,round,date,driver_number,driver_id,driver_code,team_id,position,positionText,points,grid,laps,status,Time,FastestLap
+2024,23,2024-12-01,1,max_verstappen,VER,red_bull,1,1,25,2,57,Finished,"{'millis': '5465323', 'time': '1:31:05.323'}","{'rank': '2', 'lap': '55', 'Time': {'time': '1:22.905'}, 'AverageSpeed': {'units': 'kph', 'speed': '235.310'}}"
+2024,23,2024-12-01,16,leclerc,LEC,ferrari,2,2,18,5,57,Finished,"{'millis': '5471354', 'time': '+6.031'}","{'rank': '4', 'lap': '53', 'Time': {'time': '1:23.242'}, 'AverageSpeed': {'units': 'kph', 'speed': '234.357'}}"
+2024,23,2024-12-01,81,piastri,PIA,mclaren,3,3,15,4,57,Finished,"{'millis': '5472142', 'time': '+6.819'}","{'rank': '3', 'lap': '51', 'Time': {'time': '1:23.218'}, 'AverageSpeed': {'units': 'kph', 'speed': '234.425'}}"
+2024,23,2024-12-01,63,russell,RUS,mercedes,4,4,12,1,57,Finished,"{'millis': '5479427', 'time': '+14.104'}","{'rank': '5', 'lap': '50', 'Time': {'time': '1:23.355'}, 'AverageSpeed': {'units': 'kph', 'speed': '234.039'}}"
+2024,23,2024-12-01,10,gasly,GAS,alpine,5,5,10,11,57,Finished,"{'millis': '5482105', 'time': '+16.782'}","{'rank': '8', 'lap': '56', 'Time': {'time': '1:23.705'}, 'AverageSpeed': {'units': 'kph', 'speed': '233.061'}}"
+2024,23,2024-12-01,55,sainz,SAI,ferrari,6,6,8,7,57,Finished,"{'millis': '5482799', 'time': '+17.476'}","{'rank': '6', 'lap': '52', 'Time': {'time': '1:23.465'}, 'AverageSpeed': {'units': 'kph', 'speed': '233.731'}}"
+2024,23,2024-12-01,14,alonso,ALO,aston_martin,7,7,6,8,57,Finished,"{'millis': '5485190', 'time': '+19.867'}","{'rank': '7', 'lap': '57', 'Time': {'time': '1:23.667'}, 'AverageSpeed': {'units': 'kph', 'speed': '233.167'}}"
+2024,23,2024-12-01,24,zhou,ZHO,sauber,8,8,4,12,57,Finished,"{'millis': '5490683', 'time': '+25.360'}","{'rank': '10', 'lap': '57', 'Time': {'time': '1:23.889'}, 'AverageSpeed': {'units': 'kph', 'speed': '232.550'}}"
+2024,23,2024-12-01,20,kevin_magnussen,MAG,haas,9,9,2,10,57,Finished,"{'millis': '5497500', 'time': '+32.177'}","{'rank': '11', 'lap': '55', 'Time': {'time': '1:24.259'}, 'AverageSpeed': {'units': 'kph', 'speed': '231.528'}}"
+2024,23,2024-12-01,4,norris,NOR,mclaren,10,10,2,3,57,Finished,"{'millis': '5501085', 'time': '+35.762'}","{'rank': '1', 'lap': '56', 'Time': {'time': '1:22.384'}, 'AverageSpeed': {'units': 'kph', 'speed': '236.798'}}"
+2024,23,2024-12-01,77,bottas,BOT,sauber,11,11,0,13,57,Finished,"{'millis': '5515566', 'time': '+50.243'}","{'rank': '13', 'lap': '53', 'Time': {'time': '1:25.533'}, 'AverageSpeed': {'units': 'kph', 'speed': '228.080'}}"
+2024,23,2024-12-01,44,hamilton,HAM,mercedes,12,12,0,6,57,Finished,"{'millis': '5521445', 'time': '+56.122'}","{'rank': '9', 'lap': '52', 'Time': {'time': '1:23.865'}, 'AverageSpeed': {'units': 'kph', 'speed': '232.616'}}"
+2024,23,2024-12-01,22,tsunoda,TSU,rb,13,13,0,14,57,Finished,"{'millis': '5526423', 'time': '+1:01.100'}","{'rank': '17', 'lap': '47', 'Time': {'time': '1:26.144'}, 'AverageSpeed': {'units': 'kph', 'speed': '226.462'}}"
+2024,23,2024-12-01,30,lawson,LAW,rb,14,14,0,17,57,Finished,"{'millis': '5527979', 'time': '+1:02.656'}","{'rank': '16', 'lap': '46', 'Time': {'time': '1:26.076'}, 'AverageSpeed': {'units': 'kph', 'speed': '226.641'}}"
+2024,23,2024-12-01,23,albon,ALB,williams,15,15,0,16,56,Lapped,"{'millis': '5478292', 'time': '+12.969'}","{'rank': '14', 'lap': '47', 'Time': {'time': '1:25.559'}, 'AverageSpeed': {'units': 'kph', 'speed': '228.011'}}"
+2024,23,2024-12-01,27,hulkenberg,HUL,haas,16,R,0,18,39,Retired,,"{'rank': '15', 'lap': '33', 'Time': {'time': '1:25.767'}, 'AverageSpeed': {'units': 'kph', 'speed': '227.458'}}"
+2024,23,2024-12-01,11,perez,PER,red_bull,17,R,0,9,38,Retired,,"{'rank': '12', 'lap': '31', 'Time': {'time': '1:25.288'}, 'AverageSpeed': {'units': 'kph', 'speed': '228.735'}}"
+2024,23,2024-12-01,18,stroll,STR,aston_martin,18,R,0,15,8,Retired,,"{'rank': '18', 'lap': '6', 'Time': {'time': '1:30.935'}, 'AverageSpeed': {'units': 'kph', 'speed': '214.531'}}"
+2024,23,2024-12-01,43,colapinto,COL,williams,19,R,0,19,0,Retired,,
+2024,23,2024-12-01,31,ocon,OCO,alpine,20,R,0,20,0,Retired,,
