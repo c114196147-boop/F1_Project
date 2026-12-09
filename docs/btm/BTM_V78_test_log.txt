@@ -1,0 +1,127 @@
+BEYOND THE MACHINE — V7.8 acceptance evidence
+Python 3.13.5 | isolated copy of project | existing raw data
+
+COMMAND: python -m py_compile main.py data_collector.py data_processor.py data_analysis.py
+RESULT: PASS
+
+COMMAND: python main.py --rebuild
+PASS read 2023-01
+PASS read 2023-02
+PASS read 2023-03
+PASS read 2023-04
+PASS read 2023-05
+PASS read 2023-06
+PASS read 2023-07
+PASS read 2023-08
+PASS read 2023-09
+PASS read 2023-10
+PASS read 2023-11
+PASS read 2023-12
+PASS read 2023-13
+PASS read 2023-14
+PASS read 2023-15
+PASS read 2023-16
+PASS read 2023-17
+PASS read 2023-18
+PASS read 2023-19
+PASS read 2023-20
+PASS read 2023-21
+PASS read 2023-22
+PASS read 2024-01
+PASS read 2024-02
+PASS read 2024-03
+PASS read 2024-04
+PASS read 2024-05
+PASS read 2024-06
+PASS read 2024-07
+PASS read 2024-08
+PASS read 2024-09
+PASS read 2024-10
+PASS read 2024-11
+PASS read 2024-12
+PASS read 2024-13
+PASS read 2024-14
+PASS read 2024-15
+PASS read 2024-16
+PASS read 2024-17
+PASS read 2024-18
+PASS read 2024-19
+PASS read 2024-20
+PASS read 2024-21
+PASS read 2024-22
+PASS read 2024-23
+PASS read 2024-24
+PASS read 2025-01
+PASS read 2025-02
+PASS read 2025-03
+PASS read 2025-04
+PASS read 2025-05
+PASS read 2025-06
+PASS read 2025-07
+PASS read 2025-08
+PASS read 2025-09
+PASS read 2025-10
+PASS read 2025-11
+PASS read 2025-12
+PASS read 2025-13
+PASS read 2025-14
+PASS read 2025-15
+PASS read 2025-16
+PASS read 2025-17
+PASS read 2025-18
+PASS read 2025-19
+PASS read 2025-20
+PASS read 2025-21
+PASS read 2025-22
+PASS read 2025-23
+PASS read 2025-24
+CHECK fact_lap unmatched driver: 0
+CHECK fact_stint unmatched driver: 0
+CHECK fact_pit unmatched driver: 0
+CHECK race_driver_metadata unmatched driver: 0
+PASS dim_race: 70 rows
+PASS fact_race_result: 1398 rows
+PASS fact_qualifying: 1398 rows
+PASS fact_lap: 77373 rows
+PASS fact_stint: 3977 rows
+PASS fact_weather: 11069 rows
+PASS fact_race_control: 6286 rows
+PASS race_driver_metadata: 1397 rows
+PASS official_result: 1397 rows
+PASS source_join_audit: 1398 rows
+PASS fact_pit: 2558 rows
+PASS dim_driver: 28 rows
+PASS dim_team: 12 rows
+WAREHOUSE READY: /tmp/btm_accept_Ah8h/database/f1_warehouse.db
+PASS driver_dpi: 67 rows
+PASS analysis_laps: 56829 rows
+PASS teammate_pace_by_race: 860 rows
+PASS tyre_stint_analysis: 2852 rows
+PASS pit_team_summary: 40 rows
+PASS analysis_audit: 6 rows
+PASS chart dpi_ranking
+PASS chart points_vs_dpi
+PASS chart driver_metrics
+PASS chart tyre_stint_slopes
+PASS chart pit_lane_duration
+CHECK 2023: 20/22 drivers eligible
+CHECK 2024: 20/24 drivers eligible
+CHECK 2025: 20/21 drivers eligible
+ANALYSIS READY: /tmp/btm_accept_Ah8h/analysis
+PASS full driver names: 28 drivers
+PASS 2023: 22 races | 20 eligible drivers | default and equal weights
+PASS 2024: 24 races | 20 eligible drivers | default and equal weights
+PASS 2025: 24 races | 20 eligible drivers | default and equal weights
+PASS database integrity and analysis outputs
+SYSTEM CHECK READY
+
+COMMAND: python main.py --check
+PASS full driver names: 28 drivers
+PASS 2023: 22 races | 20 eligible drivers | default and equal weights
+PASS 2024: 24 races | 20 eligible drivers | default and equal weights
+PASS 2025: 24 races | 20 eligible drivers | default and equal weights
+PASS database integrity and analysis outputs
+SYSTEM CHECK READY
+
+Additional actual checks: offline HTML export 70 races / 1398 results; 13 SQLite tables; 77373 lap rows; PRAGMA integrity_check = ok; all six regenerated CSV files match previous outputs; zero weight rejected; HTML parsing fixture, time conversion and missing field rejection passed.
+Not tested in this run: live API requests, external portraits/circuit downloads, Windows runtime, GitHub collaboration.
